@@ -1,0 +1,108 @@
+# Unit RootAtlas.Descent (RootAtlas/Descent) — per-unit record
+unit: "RootAtlas.Descent"
+module_path: "RootAtlas/Descent"
+namespace: "RootAtlas.Descent"
+paper: "The Root Atlas of the Modular Neighborhood"
+pdf_sha256: "e08954fc5b5970ffdab42bd9ebd48fde40cab7ec418052230e9ffc07a3e2e00f"
+pdf_note: "served file qriemannian-site/public/pdfs/root-atlas-modular-neighborhood.pdf, read 2026-11-23T15:08:13Z by shasum -a 256, equal to the brief's digest"
+source_sha256: "4467dd959a8a030d1a840fa751ebdba450048ac1cbf45767f4cb07e09daa1dc5"
+scope: beyond-agreed
+mathlib_rev: "db584cd6d46c92f209a44c0f1c829460d327499d"
+toolchain: "leanprover/lean4:v4.33.0"
+definitions:
+  - name: "RootAtlas.Descent.gamma0R"
+    locus: "Γ0(p) in SL(2, ℝ), §3.1, B1-PUB.md l. 726; text from specs/RA-025.md §3 (body byte-identical to RootAtlas.Floors.gamma0R, RootAtlas/Floors/Challenge.lean:46; restated, not imported)"
+  - name: "RootAtlas.Descent.wMat"
+    locus: "the Fricke involution w_p, (3.1), B1-PUB.md l. 729; text from specs/RA-025.md §3 (body byte-identical to RootAtlas.Floors.wMat, RootAtlas/Floors/Challenge.lean:53; restated, not imported)"
+  - name: "RootAtlas.Descent.frickeCoset"
+    locus: "the Fricke coset Γ0(p) w_p, §3.1, B1-PUB.md l. 735; text from specs/RA-025.md §3 (body byte-identical to RootAtlas.Floors.frickeCoset, RootAtlas/Floors/Challenge.lean:66; restated, not imported)"
+  - name: "RootAtlas.Descent.BinForm"
+    locus: "the integral binary quadratic form as the triple (A, B, C), (3.3), B1-PUB.md l. 743-746; Theorem 3.6, l. 857; text from specs/RA-025.md §3"
+  - name: "RootAtlas.Descent.BinForm.disc"
+    locus: "the discriminant B² − 4AC, B1-PUB.md l. 746-748; (3.24), l. 895; text from specs/RA-025.md §3"
+  - name: "RootAtlas.Descent.BinForm.content"
+    locus: "the content, gcd of the coefficients, B1-PUB.md l. 748-749; §1.5 l. 288-289; text from specs/RA-025.md §3"
+  - name: "RootAtlas.Descent.BinForm.comp"
+    locus: "the SL(2, ℤ) action q ↦ q ∘ g, \"class\", B1-PUB.md l. 748, l. 857; Step 2's transformed form, l. 909-910; text from specs/RA-025.md §3"
+  - name: "RootAtlas.Descent.BinForm.ProperEquiv"
+    locus: "proper equivalence q' = q ∘ g, \"class\", B1-PUB.md l. 748, l. 857; proper by Example 3.7's count, l. 960-968; text from specs/RA-025.md §3"
+  - name: "RootAtlas.Descent.fixedForm"
+    locus: "the fixed-point form (C, D − A, −B), (3.3), B1-PUB.md l. 743-746; text from specs/RA-025.md §3"
+  - name: "RootAtlas.Descent.attach"
+    locus: "the trace-t matrix attached to a form, (3.3) read backwards, B1-PUB.md l. 743-749; text from specs/RA-025.md §3"
+  - name: "RootAtlas.Descent.ClassDescends"
+    locus: "a PSL(2, ℤ) conjugacy class descends from Γ0(p)⁺ (contains N² for N in the Fricke coset; both sign branches), B1-PUB.md l. 739-741; text from specs/RA-025.md §3"
+  - name: "RootAtlas.Descent.Descends"
+    locus: "a form class descends: its attached matrix's class does, B1-PUB.md l. 740-741 through (3.3), l. 748-749; text from specs/RA-025.md §3"
+  - name: "RootAtlas.Descent.tracesN1"
+    locus: "the set (3.34), B1-PUB.md l. 979 (17 traces); text from specs/RA-028.md §3"
+  - name: "RootAtlas.Descent.tracesN2"
+    locus: "the set (3.35), B1-PUB.md l. 981 (11 traces); text from specs/RA-028.md §3"
+rows:
+  - row: "RA-025"
+    theorems:
+      - "RootAtlas.Descent.ra_025_attach"
+      - "RootAtlas.Descent.ra_025_transport"
+      - "RootAtlas.Descent.ra_025_class_invariant"
+      - "RootAtlas.Descent.ra_025_necessity"
+    status: "PROVED"
+    status_note: "row status brought to the proofs-phase status of this same record at the 2026-11-23 record pass; the unit manifest axioms arm lists every theorem of the row"
+    route: printed
+    beyond: false
+    spec: "specs/RA-025.md"
+  - row: "RA-026"
+    theorems:
+      - "RootAtlas.Descent.ra_026_sufficiency"
+    status: "PROVED"
+    status_note: "row status brought to the proofs-phase status of this same record at the 2026-11-23 record pass; the unit manifest axioms arm lists every theorem of the row"
+    route: printed
+    beyond: false
+    spec: "specs/RA-026.md"
+    note: "the served lines (B1-PUB.md l. 886-958) carry the October correction CA-03, already applied; the served text is the statement read"
+  - row: "RA-028"
+    theorems:
+      - "RootAtlas.Descent.ra_028_level"
+      - "RootAtlas.Descent.ra_028_lists"
+      - "RootAtlas.Descent.ra_028_all_descend"
+      - "RootAtlas.Descent.ra_028_some_fails"
+      - "RootAtlas.Descent.ra_028_some_descends"
+    status: "PROVED"
+    status_note: "row status brought to the proofs-phase status of this same record at the 2026-11-23 record pass; the unit manifest axioms arm lists every theorem of the row"
+    route: printed
+    beyond: false
+    spec: "specs/RA-028.md"
+authors:
+  - "Andri Sigurgeirsson Vidalin"
+automation:
+  methods:
+    - "Claude models (Anthropic), as agents"
+statements_not_checked: []
+statement_sha256_draft: "10d4bcf2f27390a4c9a156545069612da12b0358e3d4a29037ec2aec30fd8d95"
+statement_sha256: "10d4bcf2f27390a4c9a156545069612da12b0358e3d4a29037ec2aec30fd8d95"
+v2_signed: "2026-11-23T15:18:06Z"
+proofs_phase:
+  seat: "L (proofs), part 1 of at most 6 — the closing part (all ten proved in part 1)"
+  brief_sha256: "2e8b7497f5364347c2e12ffad0966a7ba038b8458cc4ea8733d177c2b3391ef8"
+  prelude_rule: "Solution imports Mathlib only"
+  prelude_rule_clock: "2026-11-23T15:36:30Z"
+  solution_sha256: "fef2d2ba383f1ab2900b005b6f4388b4d1c4972783e287d71838f0546dc547ea"
+  build: "lake build RootAtlas.Descent.Solution 2026-11-23T15:36:30Z–15:36:49Z exit 0; sorry warnings 0 · statements phase read 10"
+  comparator: "bash tools/comparator.sh RootAtlas/Descent 2026-11-23T15:38:08Z–15:38:50Z exit 0, Your solution is okay! (landrun shim, not sandboxed)"
+  axioms: "all ten theorems: [propext, Classical.choice, Quot.sound]"
+  scope_label: "PROVED BEYOND THE AGREED SCOPE"
+  challenge_sha256_end: "10d4bcf2f27390a4c9a156545069612da12b0358e3d4a29037ec2aec30fd8d95"
+  legs:
+    - row: "RA-025"
+      status: "PROVED"
+      route: printed
+      note: "(3.20) both directions at every p ≥ 1 (ds_coset_iff), (3.21) (ds_fm_sq), (3.22) (ds_fixedForm_K); the −N² branch is empty at t ≥ 3 by the trace"
+    - row: "RA-026"
+      status: "PROVED"
+      route: printed
+      note: "Steps 1–4 as ds_local (the per-prime choice), ds_crt (CRT over prime powers and coprime products), ds_primitive (the primitive lift), ds_step2, ds_step34 ((3.27)–(3.30)); closing (3.32) through ra_025_attach's uniqueness and the class transport"
+    - row: "RA-028"
+      status: "PROVED"
+      route: printed
+      note: "the descent clauses from 3.6(a)/(b) with the explicit forms (1, t, 1) and n·(p, −n p, 1); ra_028_lists through n = 1 ⇔ t + 2 squarefree"
+  theorems_stated_open: []
+  rows_open: []

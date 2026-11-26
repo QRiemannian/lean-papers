@@ -1,0 +1,72 @@
+# Mon Nov 23 11:00:35 UTC 2026 · command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-064/impl-a && nice -n 10 /opt/homebrew/bin/python3 -I compute.py
+# interpreter: Python 3.14.4 at /opt/homebrew/opt/python@3.14/bin/python3.14 · mpmath 1.3.0
+RA-064 implementation A  (bead orders and pivots by scan, exact arithmetic in Q(sqrt p))
+python 3.14.4
+
+disc 8 (p = 2): beads in P1: k = -5..5 (11; off the ladder 0)
+  orders by k: [(-5, 4), (-4, 2), (-3, 4), (-2, 2), (-1, 4), (0, 2), (1, 4), (2, 2), (3, 4), (4, 2), (5, 4)]
+  visible by k (box-free): [(-5, 'v'), (-4, '-'), (-3, 'v'), (-2, '-'), (-1, 'v'), (0, '-'), (1, 'v'), (2, '-'), (3, 'v'), (4, '-'), (5, 'v')]
+  pivots, box P2 (|a| <= 60, c <= 60): k = [-3, -1, 1, 3, 5]
+  pivots, box W (|a| <= 1500, c <= 1500, 0.13 s): k = [-7, -5, -3, -1, 1, 3, 5, 7]; off the ladder 0
+  ADDENDUM pivots, scan D2 (|a| <= 80, b and c unbounded): k = [-3, -1, 1, 3, 5]; involutions [(-3, (17, -29, 10, -17)), (-1, (3, -5, 2, -3)), (1, (1, -1, 2, -1)), (3, (3, -1, 10, -3)), (5, (17, -5, 58, -17))]
+    the k = -5 pivot's involution is (99, -169, 58, -99) (|a| = 99), so it lies outside |a| <= 80 under the form ((a, b), (c, -a)) with fixed point (a + i)/c
+  pivot coordinates u (W): [(-7, '-239 + 169*sqrt2'), (-5, '-41 + 29*sqrt2'), (-3, '-7 + 5*sqrt2'), (-1, '-1 + 1*sqrt2'), (1, '1 + 1*sqrt2'), (3, '7 + 5*sqrt2'), (5, '41 + 29*sqrt2'), (7, '239 + 169*sqrt2')]
+  pivot involutions (W): [(-7, (577, -985, 338, -577)), (-5, (99, -169, 58, -99)), (-3, (17, -29, 10, -17)), (-1, (3, -5, 2, -3)), (1, (1, -1, 2, -1)), (3, (3, -1, 10, -3)), (5, (17, -5, 58, -17)), (7, (99, -29, 338, -99))]
+
+disc 5 (p = 5): beads in P1: k = -8..9 (18; off the ladder 0)
+  orders by k: [(-8, 2), (-7, 2), (-6, 2), (-5, 2), (-4, 2), (-3, 2), (-2, 2), (-1, 2), (0, 2), (1, 2), (2, 2), (3, 2), (4, 2), (5, 2), (6, 2), (7, 2), (8, 2), (9, 2)]
+  visible by k (box-free): [(-8, '-'), (-7, 'v'), (-6, '-'), (-5, 'v'), (-4, '-'), (-3, 'v'), (-2, '-'), (-1, 'v'), (0, '-'), (1, 'v'), (2, '-'), (3, 'v'), (4, '-'), (5, 'v'), (6, '-'), (7, 'v'), (8, '-'), (9, 'v')]
+  pivots, box P2 (|a| <= 60, c <= 60): k = [-5, -3, -1, 1, 3, 5]
+  pivots, box W (|a| <= 1500, c <= 1500, 0.13 s): k = [-13, -11, -9, -7, -5, -3, -1, 1, 3, 5, 7, 9, 11, 13]; off the ladder 0
+  ADDENDUM pivots, scan D2 (|a| <= 80, b and c unbounded): k = [-7, -5, -3, -1, 1, 3, 5, 7, 9]; involutions [(-7, (47, -34, 65, -47)), (-5, (18, -13, 25, -18)), (-3, (7, -5, 10, -7)), (-1, (3, -2, 5, -3)), (1, (2, -1, 5, -2)), (3, (3, -1, 10, -3)), (5, (7, -2, 25, -7)), (7, (18, -5, 65, -18)), (9, (47, -13, 170, -47))]
+  pivot coordinates u (W): [(-13, '-521/2 + 233/2*sqrt5'), (-11, '-199/2 + 89/2*sqrt5'), (-9, '-38 + 17*sqrt5'), (-7, '-29/2 + 13/2*sqrt5'), (-5, '-11/2 + 5/2*sqrt5'), (-3, '-2 + 1*sqrt5'), (-1, '-1/2 + 1/2*sqrt5'), (1, '1/2 + 1/2*sqrt5'), (3, '2 + 1*sqrt5'), (5, '11/2 + 5/2*sqrt5'), (7, '29/2 + 13/2*sqrt5'), (9, '38 + 17*sqrt5'), (11, '199/2 + 89/2*sqrt5'), (13, '521/2 + 233/2*sqrt5')]
+  pivot involutions (W): [(-13, (843, -610, 1165, -843)), (-11, (322, -233, 445, -322)), (-9, (123, -89, 170, -123)), (-7, (47, -34, 65, -47)), (-5, (18, -13, 25, -18)), (-3, (7, -5, 10, -7)), (-1, (3, -2, 5, -3)), (1, (2, -1, 5, -2)), (3, (3, -1, 10, -3)), (5, (7, -2, 25, -7)), (7, (18, -5, 65, -18)), (9, (47, -13, 170, -47)), (11, (123, -34, 445, -123)), (13, (322, -89, 1165, -322))]
+
+ADDENDUM 2, disc 8 pivots by k -- page frame (centre 1): [-3, -1, 1, 3, 5]; program frame (centre 0): [-5, -3, -1, 1, 3, 5]
+  program-frame involutions: [(-5, (41, -29, 58, -41)), (-3, (7, -5, 10, -7)), (-1, (1, -1, 2, -1)), (1, (-1, -1, 2, 1)), (3, (-7, -5, 10, 7)), (5, (-41, -29, 58, 41))]
+  VALUE: 6.6 disc 8 bead spacing Reg = ln(1+sqrt2)                      printed: Reg Q(sqrt2)                   computed: u_{k+1}/u_k = 1 + sqrt2 exactly          -> REPRODUCES
+  VALUE: 6.6 disc 5 bead spacing Reg = ln phi                           printed: Reg Q(sqrt5)                   computed: u_{k+1}/u_k = phi exactly                -> REPRODUCES
+  VALUE: 6.6 disc 8 positions k Reg, u = eps_8^k                        printed: eps_8^k                        computed: 11 beads, all eps^k                      -> REPRODUCES
+  VALUE: 6.6 disc 5 positions k Reg, u = phi^k                          printed: phi^k                          computed: 18 beads, all phi^k                      -> REPRODUCES
+  VALUE: 6.6 disc 8 odd k: order 4                                      printed: 4                              computed: [4]                                      -> REPRODUCES
+  VALUE: 6.6 disc 8 odd k: stabiliser meets Gamma_0(2)                  printed: yes                            computed: all                                      -> REPRODUCES
+  VALUE: 6.6 disc 5 odd k: order 2                                      printed: 2                              computed: [2]                                      -> REPRODUCES
+  VALUE: 6.6 disc 5 odd k: stabiliser in Gamma_0(5)                     printed: yes                            computed: all                                      -> REPRODUCES
+  VALUE: 6.6 disc 8 even k: order 2                                     printed: 2                              computed: [2]                                      -> REPRODUCES
+  VALUE: 6.6 disc 8 even k: stabiliser wholly Fricke (box)              printed: yes                            computed: no even-coset fixer in P1                -> REPRODUCES
+  VALUE: 6.6 disc 5 even k: order 2                                     printed: 2                              computed: [2]                                      -> REPRODUCES
+  VALUE: 6.6 disc 5 even k: stabiliser wholly Fricke (box)              printed: yes                            computed: no even-coset fixer in P1                -> REPRODUCES
+  VALUE: 6.6 disc 8 order pattern alternating 4/2                       printed: alternating                    computed: 4/2 by parity of k                       -> REPRODUCES
+  VALUE: 6.6 disc 5 order pattern uniform 2                             printed: uniform 2                      computed: all 2                                    -> REPRODUCES
+  VALUE: 6.6 disc 8 visibility alternating                              printed: alternating                    computed: visible iff k odd                        -> REPRODUCES
+  VALUE: 6.6 disc 5 visibility alternating                              printed: alternating                    computed: visible iff k odd                        -> REPRODUCES
+  VALUE: 6.6 disc 8 beads per X(1) period 4 Reg                         printed: 4                              computed: 4                                        -> REPRODUCES
+  VALUE: 6.6 disc 5 beads per X(1) period 4 Reg                         printed: 4                              computed: 4                                        -> REPRODUCES
+  VALUE: 6.6 disc 8 pivots seen from X(1) per period                    printed: 2                              computed: 2                                        -> REPRODUCES
+  VALUE: 6.6 disc 5 pivots seen from X(1) per period                    printed: 2                              computed: 2                                        -> REPRODUCES
+  VALUE: 6.6 disc 8: PSL2Z reaches the order-4 bead only via its square, an order-2 element of Gamma_0(2) printed: yes                            computed: pivot involution = (order-4 element)^2, lower-left even -> REPRODUCES
+  VALUE: 6.6 disc 5: an order-2 point outright (involution in Gamma_0(5)) printed: yes                            computed: pivot involutions have 5 | c             -> REPRODUCES
+  VALUE: 6.6 odd coset of Gamma_0(2)^+ has trace sqrt2 = 2cos(pi/4) < 2, order 4 printed: yes                            computed: (1/sqrt2)(0,1,-2,2), M^4 = -I            -> REPRODUCES
+  VALUE: 6.6 smallest nonzero odd-coset trace of Gamma_0(5)^+ is sqrt5 > 2 printed: yes                            computed: (1/sqrt5)(0,1,-5,5): det 1, trace sqrt5  -> REPRODUCES
+  VALUE: 6.6 its only elliptic odd-coset trace is 0                     printed: yes                            computed: k sqrt5 elliptic iff k = 0               -> REPRODUCES
+  VALUE: 6.7 disc 8: each listed k is a pivot                           printed: [-5, -3, -1, 1, 3, 5]          computed: all in W                                 -> REPRODUCES
+  VALUE: 6.7 disc 8: the scan returns exactly this list (|a| <= 80, program frame) printed: [-5, -3, -1, 1, 3, 5]          computed: [-5, -3, -1, 1, 3, 5] (page frame: [-3, -1, 1, 3, 5]) -> REPRODUCES
+  VALUE: 6.7 disc 8: spacing 2                                          printed: 2                              computed: consecutive odd k                        -> REPRODUCES
+  VALUE: 6.7 disc 8: per period                                         printed: 2                              computed: 2                                        -> REPRODUCES
+  VALUE: 6.7 disc 5: each listed k is a pivot                           printed: [-7, -5, -3, -1, 1, 3, 5, 7, 9] computed: all in W                                 -> REPRODUCES
+  VALUE: 6.7 disc 5: the scan returns exactly this list (D2, |a| <= 80) printed: [-7, -5, -3, -1, 1, 3, 5, 7, 9] computed: [-7, -5, -3, -1, 1, 3, 5, 7, 9] under D2 -> REPRODUCES
+  VALUE: 6.7 disc 5: spacing 2                                          printed: 2                              computed: consecutive odd k                        -> REPRODUCES
+  VALUE: 6.7 disc 5: per period                                         printed: 2                              computed: 2                                        -> REPRODUCES
+  VALUE: 6.7 disc 8: the pivots are precisely the odd-k beads           printed: yes                            computed: on k in [-5, 5]                          -> REPRODUCES
+  VALUE: 6.7 disc 5: the pivots are precisely the odd-k beads           printed: yes                            computed: on k in [-8, 9]                          -> REPRODUCES
+  VALUE: 6.7 Verif. disc 8 pivot at u = 1 + 1*sqrt2                     printed: 1 + 1*sqrt2                    computed: k = 1, (1, -1, 2, -1)                    -> REPRODUCES
+  VALUE: 6.7 Verif. disc 8 pivot at u = -1 + 1*sqrt2                    printed: -1 + 1*sqrt2                   computed: k = -1, (3, -5, 2, -3)                   -> REPRODUCES
+  VALUE: 6.7 Verif. disc 8 pivot at u = 7 + 5*sqrt2                     printed: 7 + 5*sqrt2                    computed: k = 3, (3, -1, 10, -3)                   -> REPRODUCES
+  VALUE: 6.7 Verif. disc 8 pivot at u = -7 + 5*sqrt2                    printed: -7 + 5*sqrt2                   computed: k = -3, (17, -29, 10, -17)               -> REPRODUCES
+  VALUE: 6.7 Verif. disc 8 pivot at u = 41 + 29*sqrt2                   printed: 41 + 29*sqrt2                  computed: k = 5, (17, -5, 58, -17)                 -> REPRODUCES
+  VALUE: 6.7 Verif. disc 8 pivot at u = -41 + 29*sqrt2                  printed: -41 + 29*sqrt2                 computed: k = -5, (99, -169, 58, -99)              -> REPRODUCES
+
+runtime: 0.28 s
+RA-064 impl-a: 41 values · 41 reproduce · 0 differ · 0 undetermined
+# exit status: 0
+# wall-clock seconds: 0.32

@@ -1,0 +1,55 @@
+# Unit RootAtlas.CorrectedSystole (RootAtlas/CorrectedSystole) — per-unit record
+unit: "RootAtlas.CorrectedSystole"
+module_path: "RootAtlas/CorrectedSystole"
+namespace: "RootAtlas.CorrectedSystole"
+paper: "The Root Atlas of the Modular Neighborhood"
+pdf_sha256: "cd949595e58ae4332828abff010b6f45c5867ebcedbcaa3d999d43cd2117f29a"
+pdf_note: "the corrected edition, served since 2026-11-24: served file qriemannian-site/public/pdfs/root-atlas-modular-neighborhood.pdf, read 2026-11-24T13:04:24Z by shasum -a 256, equal to the brief's digest"
+source_sha256: "4d107d3373891121afc8f5eeeeaf55d674928aefb41732d579668986316ea741"
+mathlib_rev: "db584cd6d46c92f209a44c0f1c829460d327499d"
+toolchain: "leanprover/lean4:v4.33.0"
+definitions:
+  - name: "RootAtlas.CorrectedSystole.gamma0R"
+    locus: "Γ0(p) in SL(2, ℝ), (1.2), corrected B1-PUB.md l. 36-41; §3.1 l. 730; text from specs/RA-066b-ce.md §3 (body byte-identical to RootAtlas.Floors.gamma0R; restated, not imported)"
+  - name: "RootAtlas.CorrectedSystole.wMat"
+    locus: "the Fricke involution w_p, (1.2), corrected B1-PUB.md l. 40; (3.1), l. 733; text from specs/RA-066b-ce.md §3 (body byte-identical to RootAtlas.Floors.wMat; restated, not imported)"
+  - name: "RootAtlas.CorrectedSystole.gamma0Plus"
+    locus: "Γ0(p)⁺ = ⟨Γ0(p), w_p⟩ (generated subgroup), (1.2), corrected B1-PUB.md l. 41; (3.2), l. 737; text from specs/RA-066b-ce.md §3 (body byte-identical to RootAtlas.Floors.gamma0Plus; restated, not imported)"
+  - name: "RootAtlas.CorrectedSystole.frickeCoset"
+    locus: "the Fricke coset Γ0(p) w_p, §3.1, corrected B1-PUB.md l. 739; text from specs/RA-066b-ce.md §3 (body byte-identical to RootAtlas.Floors.frickeCoset; restated, not imported)"
+  - name: "RootAtlas.CorrectedSystole.len"
+    locus: "ℓ(M) = 2 arcosh(|tr M|/2), §1.5, corrected B1-PUB.md l. 285-287; (5.1), l. 1402-1406; text from specs/RA-066b-ce.md §3 (body byte-identical to RootAtlas.Floors.len; restated, not imported)"
+  - name: "RootAtlas.CorrectedSystole.IsGamma0Trace"
+    locus: "t a trace of Γ0(p) up to sign, §1.5, corrected B1-PUB.md l. 282-284; (6.23), l. 2177; text from specs/RA-066b-ce.md §3 (body byte-identical to RootAtlas.Floors.IsGamma0Trace; restated, not imported)"
+  - name: "RootAtlas.CorrectedSystole.n0"
+    locus: "n₀(p) = min{k ≥ 1 : k²p > 4}, (4.3), corrected B1-PUB.md l. 1164-1166; (6.22), l. 2176; text from specs/RA-066b-ce.md §3 (body byte-identical to RootAtlas.Floors.n0; restated, not imported)"
+  - name: "RootAtlas.CorrectedSystole.tMin"
+    locus: "t_min(p) = min{t ≥ 3 : t a trace of Γ0(p)}, corrected B1-PUB.md l. 1183-1184; (6.23), l. 2177; text from specs/RA-066b-ce.md §3 (body byte-identical to RootAtlas.Floors.tMin; restated, not imported)"
+  - name: "RootAtlas.CorrectedSystole.IsShortestRung"
+    locus: "the rung n is the shortest closed geodesic of Γ0(p)⁺, (6.25), corrected B1-PUB.md l. 2181-2183; the rung §3.1 l. 739-741, (4.1) l. 1154-1157; hyperbolic l. 1159-1160; the systole §5.1 l. 1402-1408; text from specs/RA-066b-ce.md §3 (this unit's own; no RootAtlas.Floors counterpart)"
+rows:
+  - row: "RA-066b-ce"
+    theorems:
+      - "RootAtlas.CorrectedSystole.ra_066b_ce_rung_systole"
+    status: "PROVED"
+    route: printed
+    v3_mark: "V3: the Lean proof follows the printed one; specs/_V3-RA-CorrectedSystole.md, 2026-11-24"
+    beyond: false
+    spec: "specs/RA-066b-ce.md"
+    supersedes_note: "states the corrected sentence of the earlier edition's stopped leg RA-066b (specs/RA-066b.md, correction candidate RC-22: (6.25) under \"For squarefree p\" fails at p = 1), repaired in the corrected edition by \"p > 1\" (corrected B1-PUB.md l. 2175); specs/RA-066b.md is a record and is untouched"
+authors:
+  - "Andri Sigurgeirsson Vidalin"
+automation:
+  methods:
+    - "Claude models (Anthropic), as agents"
+statements_not_checked: []
+statement_sha256_draft: "5b2d853c64d975b33a0c5400343498af2cf480744617ded614a7d4c0e4f77231"
+statement_sha256: "5b2d853c64d975b33a0c5400343498af2cf480744617ded614a7d4c0e4f77231"
+v2_signed: "2026-11-24T13:11:31Z"
+proofs_phase:
+  closed: "2026-11-24T13:18:14Z"
+  prelude_rule: "Solution imports Mathlib, RootAtlas.Floors.Solution (recorded 2026-11-24T13:18:14Z); RootAtlas.Floors theorems used: ra_036_two_progressions (last conjunct), fl_coset_SL, fl_coset_rung, fl_n0_spec"
+  comparator: "bash tools/comparator.sh RootAtlas/CorrectedSystole, 2026-11-24T13:15:58Z-13:17:30Z: exit 0, Your solution is okay! (landrun: the macOS shim, not sandboxed)"
+  solution_sha256: "529d341c3d2e5fb0f021f4db757849f71ca20b3bc85a193bfb0dc14d1b6fa1e2"
+  axioms: "RootAtlas.CorrectedSystole.ra_066b_ce_rung_systole: [propext, Classical.choice, Quot.sound]"
+  proved: 1

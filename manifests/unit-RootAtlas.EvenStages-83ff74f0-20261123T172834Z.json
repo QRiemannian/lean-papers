@@ -1,0 +1,1872 @@
+{
+  "clock": "2026-11-23T17:28:34Z",
+  "commit": "df60960",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_rev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "lake_build_seconds": 5.39,
+  "checks": [
+    {
+      "check": "lake_build",
+      "status": "PASS",
+      "detail": "exit 0 on 2 target(s) (the unit's modules by name) in 5.39s"
+    },
+    {
+      "check": "no_sorry_no_axiom",
+      "status": "PASS",
+      "detail": "2 .lean files scanned"
+    },
+    {
+      "check": "axioms",
+      "status": "PASS",
+      "detail": "1 Solution module(s), 211 theorem(s), all within {propext Classical.choice Quot.sound}"
+    },
+    {
+      "check": "comparator",
+      "status": "PASS",
+      "detail": "1 unit(s) okay (landrun: /Users/qriemannian/Claude/projects/comparator/scripts/fake-landrun.sh)"
+    },
+    {
+      "check": "challenge_digest",
+      "status": "PASS",
+      "detail": "1 Challenge.lean digest(s) equal the signed statement_sha256"
+    },
+    {
+      "check": "retired_names",
+      "status": "PASS",
+      "detail": "0 hits for the four retired names"
+    }
+  ],
+  "build_targets": [
+    {
+      "target": "RootAtlas.EvenStages.Challenge",
+      "exit": 0
+    },
+    {
+      "target": "RootAtlas.EvenStages.Solution",
+      "exit": 0
+    }
+  ],
+  "axioms": [
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_S_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_043c_even_stage_traces",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_fund_of_check._proof_1_7",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esTpow._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_Dinv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_lam_quad",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089e_gaps",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.heckeT._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_cos43",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "_private.RootAtlas.EvenStages.Solution.0.RootAtlas.EvenStages.esCheb.match_1.eq_2",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_W1_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_typeI_mul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089c_parabolic",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_irr2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_S_inv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089a_conj_formula._simp_1_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_cos42",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_adjoin2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_sqrt_small._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_fund_of_min",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_lin",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_cos32",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.heckeLambda.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_lam6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089e_gaps._simp_1_4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_Tpow_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "_private.RootAtlas.EvenStages.Solution.0.RootAtlas.EvenStages.esCheb.match_1.eq_1",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_typeII_adj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_W1_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_lam5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089e_gaps._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_one_typeI",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_cheb_two",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089c_margins._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_046_systolic_traces._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_046_systolic_traces._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_086b_elliptic_set",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_G4_traces",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_cheb_two._proof_1_7",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_isIntegral_quad",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_ell4._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089a_conj_formula._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_ell4._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_R2S_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_086a_ring_values",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.heckeS.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.heckeS._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.transLength.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_pow",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_typeII_mul_II",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_cos41",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_ell6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_n4_g6_realized_set",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_parity._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_086a_two_ambient_objects",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.frickeW.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_adjoin3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esCheb.eq_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_lam4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089a_conj_types._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_fund_of_check._proof_1_5",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089b_grading_away_from_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_typeII_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_S_mul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_s2_lo",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_adjoin_quad",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089a_conj_types._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_irr3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_088_exactly_one_type",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_two_sqrt2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_parity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_cos62",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_cheb_sqrt2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_S_neg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_S_ne_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.IsUnitPair.eq_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089a_conj_formula",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esTpow.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089c_primitive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_G6_traces",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.heckeR.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_T_typeI",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.heckeT.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089c_primitive._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089b_zero_in_both",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_cos31",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089c_parabolic._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089c_parabolic._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_hyp_growth",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_S_typeII",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_typeI3_mod",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_fund_of_check._proof_1_6",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_typeI_adj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_G6_set._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.heckeLambda._proof_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_S_mul._simp_1_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_mid._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_S_zpow",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_046_systole_G4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_fund_of_check._proof_1_8",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_086b_evaluations",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089a_coset_traces",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_043a_systole_determines",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089a_conj_types._simp_1_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089b_meet",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_typeI_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_n1_gaps._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_s3_lo",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089c_torsion",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_ell4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_fund_of_check._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_fund_of_check._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_fund_of_check._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_n1_trace_set",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089e_gaps._simp_1_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_W2_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_fund_of_check._proof_1_10",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_fund_of_check._proof_1_12",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089a_conj_types",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_n4_no_mixed_traces",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_not_both",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_entries",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_G6_set._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_fund_of_check._proof_1_9",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_G6_set._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_s3_hi",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_sqrt_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_cos61",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089c_parabolic._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089a_conj_formula._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_cos63",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_n1_gaps._simp_1_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_cheb_two._proof_1_8",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089c_primitive._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089c_primitive._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089e_gaps._proof_1_6",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_G6_set",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_046_attained_R2S",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_ell3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_hyp_step",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_mid",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089e_gaps._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_two_sqrt2._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_S_mul._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_int_small",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_hyp_growth2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_s2_hi",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "_private.RootAtlas.EvenStages.Solution.0.RootAtlas.EvenStages.esCheb.match_1.eq_3",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_G4_set",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_parity._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089d_single_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_fund_of_check",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_ell4._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_typeI2_even",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esCheb.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089c_torsion._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089a_lands_in",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_088_trace_set",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_pow_rec",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_046_rem54_margins",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089a_conj_formula._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089a_conj_formula._simp_1_7",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_fund_of_check._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089a_conj_formula._simp_1_4",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089e_gaps._proof_1_5",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089a_conj_formula._simp_1_6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_088_type_products",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_046_systolic_traces._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089c_margins",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089c_margins._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089c_elliptic",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_046_systolic_traces",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_S_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_typeI_mul_II",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_043b_fricke_grading",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089a_conj_types._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089a_conj_types._simp_1_6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_irr3'",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089a_conj_types._simp_1_4",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_T_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_int_sqrt3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_int_small._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089a_conj_types._simp_1_7",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_sqrt_small._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_fund_of_check._proof_1_11",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_lam4'",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_sqrt_small",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_W2_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_c0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esCheb.eq_3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_R2S_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_typeII_mul_I",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_S_mul._simp_1_3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_parabolic",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_043a_length_strictMono",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_086a_ambient_ring",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_mem_types",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089e_gamma0_three_odd",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_lam3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_irr_int",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_n1_gaps._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_n1_gaps._simp_1_4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_cos64",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_irr2'",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esCheb.eq_def",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_cos65",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_n1_gaps",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.esFU_S_mul._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.ra_089e_parity_law",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.EvenStages.Solution",
+      "theorem": "RootAtlas.EvenStages.es_trace_pow",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "challenge_digests": [
+    {
+      "unit": "./RootAtlas/EvenStages",
+      "sha256": "f34602971ca3079d96d9ce0f5159d46e5934e8a3c6c908d66144e31cbf16b42e",
+      "signed": "f34602971ca3079d96d9ce0f5159d46e5934e8a3c6c908d66144e31cbf16b42e"
+    }
+  ],
+  "file_hashes": {
+    "./RootAtlas/EvenStages/Challenge.lean": "f34602971ca3079d96d9ce0f5159d46e5934e8a3c6c908d66144e31cbf16b42e",
+    "./RootAtlas/EvenStages/Solution.lean": "83ff74f0eb202f296477d46b2089476d89b9426ba7cfa61e7ec13f99c766d4ad",
+    "./RootAtlas/EvenStages/comparator.json": "ffd618e6cf83119624d6175d37ed90315634d0ecabeae0618fac176138aa7f11",
+    "./RootAtlas/EvenStages/formalization.yaml": "6839c77dac048bb34e5ef999075db58c87a60052c346d01d52d971fcba212560"
+  },
+  "verdict": "PASS",
+  "mode": "unit",
+  "unit": "RootAtlas/EvenStages",
+  "arms": "lake_build no_sorry_no_axiom axioms comparator challenge_digest retired_names (lake build: the unit's Challenge and Solution modules by name)"
+}

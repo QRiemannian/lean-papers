@@ -1,0 +1,28 @@
+{
+    "challenge_module": "RootAtlas.Realization.Challenge",
+    "solution_module": "RootAtlas.Realization.Solution",
+    "theorem_names": [
+        "RootAtlas.Realization.ra_087a_trace_set",
+        "RootAtlas.Realization.ra_087a_elliptic",
+        "RootAtlas.Realization.ra_087a_parabolic",
+        "RootAtlas.Realization.ra_087a_hyperbolic",
+        "RootAtlas.Realization.ra_090_continuous",
+        "RootAtlas.Realization.ra_090_seam",
+        "RootAtlas.Realization.ra_090_ratio_values",
+        "RootAtlas.Realization.ra_090_indicator",
+        "RootAtlas.Realization.ra_090_probes",
+        "RootAtlas.Realization.ra_090_length_gap",
+        "RootAtlas.Realization.ra_091a_elliptic_criterion",
+        "RootAtlas.Realization.ra_091b_powers",
+        "RootAtlas.Realization.ra_091b_U_order",
+        "RootAtlas.Realization.ra_091b_S",
+        "RootAtlas.Realization.ra_091b_family",
+        "RootAtlas.Realization.ra_092_cocountable",
+        "RootAtlas.Realization.ra_092_rational",
+        "RootAtlas.Realization.ra_092_niven_values",
+        "RootAtlas.Realization.ra_093_hyperbolic",
+        "RootAtlas.Realization.ra_093_witness"
+    ],
+    "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+    "enable_nanoda": false
+}

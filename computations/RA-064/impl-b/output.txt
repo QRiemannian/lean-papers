@@ -1,0 +1,58 @@
+# date -u: Mon Nov 23 10:46:34 UTC 2026 · command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-064/impl-b && nice -n 10 /opt/homebrew/bin/python3 -I compute.py
+RA-064 implementation B  (closed-form Pell pairs, exact arithmetic in Q(sqrt p))
+python 3.14.4, mpmath 1.3.0
+
+=== p = 2 (disc 8), eps = 1 + 1*sqrt2
+  pivots (PSL(2,Z) involutions on A), closed form, k: [-13, -11, -9, -7, -5, -3, -1, 1, 3, 5, 7, 9, 11, 13]
+  Fricke-coset involutions on A, closed form, k:       [-12, -10, -8, -6, -4, -2, 0, 2, 4, 6, 8, 10, 12]
+  beads (union), k: -13 .. 13, consecutive: True
+
+=== p = 5 (disc 5), eps = 1/2 + 1/2*sqrt5
+  pivots (PSL(2,Z) involutions on A), closed form, k: [-13, -11, -9, -7, -5, -3, -1, 1, 3, 5, 7, 9, 11, 13]
+  Fricke-coset involutions on A, closed form, k:       [-12, -10, -8, -6, -4, -2, 0, 2, 4, 6, 8, 10, 12, 14]
+  beads (union), k: -13 .. 14, consecutive: True
+
+Proposition 6.7 (pivots on the axis, per period 4 Reg):
+  disc 8: pivots in the printed window [-5, 5]                 printed [-5, -3, -1, 1, 3, 5]      computed [-5, -3, -1, 1, 3, 5]      -> REPRODUCES
+  disc 8: spacing (in k)                                       printed [2]                        computed [2]                        -> REPRODUCES
+  disc 8: pivots per period 4 Reg                              printed 2                          computed 2                          -> REPRODUCES
+  disc 8: the pivots are precisely the odd-k beads             printed True                       computed True                       -> REPRODUCES
+  disc 5: pivots in the printed window [-7, 9]                 printed [-7, -5, -3, -1, 1, 3, 5, 7, 9] computed [-7, -5, -3, -1, 1, 3, 5, 7, 9] -> REPRODUCES
+  disc 5: spacing (in k)                                       printed [2]                        computed [2]                        -> REPRODUCES
+  disc 5: pivots per period 4 Reg                              printed 2                          computed 2                          -> REPRODUCES
+  disc 5: the pivots are precisely the odd-k beads             printed True                       computed True                       -> REPRODUCES
+
+Verification of Prop 6.7:
+  disc-8 pivot coordinates u (|k| <= 5)                        printed ['-1 + 1*sqrt2', '-41 + 29*sqrt2', '-7 + 5*sqrt2', '1 + 1*sqrt2', '41 + 29*sqrt2', '7 + 5*sqrt2'] computed ['-1 + 1*sqrt2', '-41 + 29*sqrt2', '-7 + 5*sqrt2', '1 + 1*sqrt2', '41 + 29*sqrt2', '7 + 5*sqrt2'] -> REPRODUCES
+  the t = 6 axis |z - 1| = sqrt2 is the axis of [[5, 2], [2, 1]] (trace 6); h [[5,2],[2,1]] h^-1 = N^2 = [[7,-2],[4,-1]] with h = (-2, -1, -1, -1)
+  closed-form pairs (a, c), c <= 10^5: 14 pairs: [(0, 1), (2, 1), (-2, 5), (12, 5), (-12, 29), (70, 29), (-70, 169), (408, 169), (-408, 985), (2378, 985), (-2378, 5741), (13860, 5741), (-13860, 33461), (80782, 33461)]
+  the first six pairs (a, c), in the printed order             printed [(0, 1), (2, 1), (-2, 5), (12, 5), (-12, 29), (70, 29)] computed [(0, 1), (2, 1), (-2, 5), (12, 5), (-12, 29), (70, 29)] -> REPRODUCES
+  the coefficient pairs (|a - c|, c), first three              printed [(1, 1), (7, 5), (41, 29)] computed [(1, 1), (7, 5), (41, 29)] -> REPRODUCES
+  = the first three solutions of x^2 - 2y^2 = -1 (disc 8)      printed [(1, 1), (7, 5), (41, 29)] computed [(1, 1), (7, 5), (41, 29)] -> REPRODUCES
+  the floor-side pivots u = m sqrt2 - X give the same three pairs printed [(1, 1), (7, 5), (41, 29)] computed [(1, 1), (7, 5), (41, 29)] -> REPRODUCES
+
+Remark 6.6 (the two necklaces):
+  p = 2: bead spacing = Reg = ln eps (u_(k+1)/u_k = eps exactly) printed True                       computed True                       -> REPRODUCES
+      Reg = 0.88137358702  (ln(1 + 1*sqrt2))
+  p = 2, odd k: order 4, stabiliser meets Gamma_0(2)           printed True                       computed True                       -> REPRODUCES
+  p = 2, odd k: PSL(2,Z) sees only the square (1 element, an involution) printed True                       computed True                       -> REPRODUCES
+  p = 2, even k: order 2, stabiliser wholly in the Fricke coset printed True                       computed True                       -> REPRODUCES
+  p = 2: order pattern                                         printed alternating 4/2            computed alternating 4/2            -> REPRODUCES
+  p = 2: visibility pattern                                    printed alternating                computed alternating                -> REPRODUCES
+  p = 2: beads per X(1) period 4 Reg                           printed 4                          computed 4                          -> REPRODUCES
+  p = 2: pivots seen from X(1) per period                      printed 2                          computed 2                          -> REPRODUCES
+  p = 5: bead spacing = Reg = ln eps (u_(k+1)/u_k = eps exactly) printed True                       computed True                       -> REPRODUCES
+      Reg = 0.48121182506  (ln(1/2 + 1/2*sqrt5))
+  p = 5, odd k: order 2, stabiliser in Gamma_0(5)              printed True                       computed True                       -> REPRODUCES
+  p = 5, even k: order 2, stabiliser wholly in the Fricke coset printed True                       computed True                       -> REPRODUCES
+  p = 5: order pattern                                         printed uniform 2                  computed uniform 2                  -> REPRODUCES
+  p = 5: visibility pattern                                    printed alternating                computed alternating                -> REPRODUCES
+  p = 5: beads per X(1) period 4 Reg                           printed 4                          computed 4                          -> REPRODUCES
+  p = 5: pivots seen from X(1) per period                      printed 2                          computed 2                          -> REPRODUCES
+  Gamma_0(2)^+ odd coset: trace sqrt2 element of order 4 (M^2 trace 0) printed True                       computed True                       -> REPRODUCES
+  Gamma_0(5)^+: smallest nonzero odd-coset |trace| is sqrt5 (> 2), realized printed True                       computed True                       -> REPRODUCES
+  Gamma_0(5)^+: the only elliptic odd-coset trace is 0         printed [0]                        computed [0]                        -> REPRODUCES
+
+elapsed in program: 0.60 s
+RA-064 impl-b: 31 values · 31 reproduce · 0 differ · 0 undetermined
+wall-clock seconds: 0.65

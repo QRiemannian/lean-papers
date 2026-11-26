@@ -1,0 +1,60 @@
+# Unit RA-Parabolic (RootAtlas/Parabolic) — per-unit record
+unit: "RA-Parabolic"
+module_path: "RootAtlas/Parabolic"
+paper: "The Root Atlas of the Modular Neighborhood"
+pdf_sha256: "e08954fc5b5970ffdab42bd9ebd48fde40cab7ec418052230e9ffc07a3e2e00f"
+source_sha256: "4467dd959a8a030d1a840fa751ebdba450048ac1cbf45767f4cb07e09daa1dc5"
+mathlib_rev: "db584cd6d46c92f209a44c0f1c829460d327499d"
+toolchain: "leanprover/lean4:v4.33.0"
+rows:
+  - row: "L:RA-103"
+    theorems:
+      - "RootAtlas.Parabolic.ra_103_conj_formula"
+      - "RootAtlas.Parabolic.ra_103_eq_10_2"
+      - "RootAtlas.Parabolic.ra_103_ne_neg"
+      - "RootAtlas.Parabolic.ra_103_bijOn"
+      - "RootAtlas.Parabolic.ra_103_trace_two_infinite"
+      - "RootAtlas.Parabolic.ra_103_isConj_iff"
+      - "RootAtlas.Parabolic.ra_103_T_not_isConj_inv"
+      - "RootAtlas.Parabolic.ra_103_eq_10_3"
+    status: "PROVED"
+    route: "printed"
+    beyond: false
+    note: "Prop 10.1 with (10.1)-(10.3), B1-PUB.md l. 3276-3324, pdf pp. 78-79; class-level clauses in PSL(2, ℤ) = mathlib's ProjectiveSpecialLinearGroup by QuotientGroup.mk, ConjClasses and IsConj; (10.1), (10.2), the -Tᵐ branch and (10.3) as exact SL(2, ℤ) identities; parabolic = mathlib's Matrix.IsParabolic (±I excluded); cusp action through mapGL ℚ on OnePoint ℚ; statement text byte-equal to the spec's §5, no surface change"
+  - row: "L:RA-104"
+    theorems:
+      - "RootAtlas.Parabolic.ra_104_psl2r_two_classes"
+      - "RootAtlas.Parabolic.ra_104_rescale"
+      - "RootAtlas.Parabolic.ra_104_collapse"
+      - "RootAtlas.Parabolic.ra_104_eq_10_4"
+      - "RootAtlas.Parabolic.ra_104_merge"
+      - "RootAtlas.Parabolic.ra_104_primitive"
+      - "RootAtlas.Parabolic.ra_104_power"
+    status: "PROVED"
+    route: "other"
+    v3_mark: "V3: the centraliser argument for Cor 10.3 and a separation argument for 'exactly two' are not the printed proof; specs/_V3-RA-Parabolic.md, 2026-11-23"
+    beyond: false
+    note: "Rem 10.2 with (10.4), the definition of primitive and Cor 10.3, B1-PUB.md l. 3326-3344, pdf p. 79; the class count and the collapse in PSL(2, ℝ) (SL(2, ℤ) mapped to SL(2, ℝ) by mathlib's coercion, map (Int.castRingHom ℝ)); the rescaling, (10.4) and the merge as exact matrix identities with D = diag(1, -1), D·D = 1, det D = -1; Cor 10.3 in PSL(2, ℤ), primitive written inline (no y, k : ℕ, 2 ≤ k, yᵏ = x); statement text byte-equal to the spec's §5, no surface change"
+  - row: "L:RA-113"
+    theorems:
+      - "RootAtlas.Parabolic.ra_113_eq_11_11"
+      - "RootAtlas.Parabolic.ra_113_traces"
+      - "RootAtlas.Parabolic.ra_113_letters"
+      - "RootAtlas.Parabolic.ra_113_minimal_hyperbolic"
+      - "RootAtlas.Parabolic.ra_113_elliptic_order_three"
+    status: "PROVED"
+    route: "other"
+    v3_mark: "V3: uniqueness has no printed proof (Table 2.2); the Lean descends on |c|; specs/_V3-RA-Parabolic.md, 2026-11-23"
+    beyond: false
+    note: "§11.5 Products of two parabolics with (11.11), B1-PUB.md l. 3663-3679, pdf p. 86; T′ written S * T⁻¹ * S⁻¹ (no def); (11.11) and the traces 3, 1 as exact SL(2, ℤ) identities, signs as printed; the class of T⁻¹, the minimal-hyperbolic uniqueness (the M-2 repair's third conjunct, a conclusion) and the order 3 in PSL(2, ℤ); statement text byte-equal to the spec's §5 as repaired (V1-GREEN 11:21:42Z), no surface change"
+authors:
+  - "Andri Sigurgeirsson Vidalin"
+automation:
+  methods:
+    - "Claude models (Anthropic), as agents"
+statement_sha256_draft: "cc802bbd0ab2cfa21cb85b29ec02d4273030d9c2dba22563422dfbaeb661742a"
+statement_sha256: "cc802bbd0ab2cfa21cb85b29ec02d4273030d9c2dba22563422dfbaeb661742a"
+v2_signed: "2026-11-23T11:31:18Z"
+proofs_phase:
+  closed: "2026-11-23T11:52:15Z"
+  axioms: ["propext", "Classical.choice", "Quot.sound"]

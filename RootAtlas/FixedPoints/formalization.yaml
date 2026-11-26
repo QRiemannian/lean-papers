@@ -1,0 +1,56 @@
+# Unit RA-FixedPoints (RootAtlas/FixedPoints) — per-unit record
+unit: "RA-FixedPoints"
+module_path: "RootAtlas/FixedPoints"
+namespace: "RootAtlas.FixedPoints"
+paper: "The Root Atlas of the Modular Neighborhood"
+pdf_sha256: "e08954fc5b5970ffdab42bd9ebd48fde40cab7ec418052230e9ffc07a3e2e00f"
+source_sha256: "4467dd959a8a030d1a840fa751ebdba450048ac1cbf45767f4cb07e09daa1dc5"
+source_read_at: "Orchestrator/Chat-Design/cc-handoff/projects/reputation-play/atlas-lean/editions/B1-PUB-served-source-4467dd95.md"
+mathlib_rev: "db584cd6d46c92f209a44c0f1c829460d327499d"
+toolchain: "leanprover/lean4:v4.33.0"
+reopens: "RootAtlas.Cyclotomic.ra_095a_fixed_points (specs/_V3-RA-Cyclotomic.md l. 80)"
+definitions:
+  - name: "RootAtlas.FixedPoints.A"
+    key: "none"
+    form: "a literal of the printed matrix: ⟨!![2, 1; 1, 1], det = 1⟩ : SL(2, ℤ)"
+    locus: "(9.3), B1-PUB.md l. 3023"
+    used_by:
+      - "RootAtlas.FixedPoints.ra_095a_fp_A"
+      - "RootAtlas.FixedPoints.ra_095a_fp_conj"
+    spec: "specs/RA-095a-fp.md §3, §5"
+rows:
+  - row: "L:RA-095a-fp"
+    theorems:
+      - "RootAtlas.FixedPoints.ra_095a_fp_A"
+      - "RootAtlas.FixedPoints.ra_095a_fp_conj"
+    status: "PROVED"
+    status_note: "row status brought to the proofs-phase status of this same record on 2026-11-23, after the full check run on tree 1ba4f43 (manifests/build-1ba4f43-20261123T183400Z.json lists both theorems in its axioms arm); V3 closed CLEAN (specs/_V3-RA-FixedPoints.md)"
+    route: "printed"
+    beyond: false
+    grade: "A"
+    spec: "specs/RA-095a-fp.md"
+    note: "§9.1 (9.4) with the matrices of (9.3) and the boundary of l. 3018, B1-PUB.md l. 3018-3032 (clause l. 3026-3032), pdf p. 72; A the printed (2 1; 1 1) in SL(2, ℤ), T = ModularGroup.T, the second matrix the product T⁻¹ * A * T with its printed entries (1 1; 1 2) as a conjunct; SL(2, ℤ) lifts act on OnePoint ℝ through Matrix.SpecialLinearGroup.mapGL ℝ by mathlib's OnePoint.instGLAction (the Möbius action, ∞ included); the fixed set is the whole MulAction.fixedBy, equated with the printed two-element set, so ∞ is excluded; φ = Real.goldenRatio, √5 = Real.sqrt 5; PSL reading: M and −M act alike on the boundary, so the SL lift's fixed set is its PSL image's; statement text byte-equal to specs/RA-095a-fp.md §5 outside docstrings, no surface change (the two theorem docstrings' locus lines add the section and equation tags)"
+authors:
+  - "Andri Sigurgeirsson Vidalin"
+automation:
+  methods:
+    - "Claude models (Anthropic), as agents"
+statement_sha256_draft: "4876a19a163732fad02238d03e772c881d7ec6de77b23656008a4520b83c7830"
+statement_sha256: "4876a19a163732fad02238d03e772c881d7ec6de77b23656008a4520b83c7830"
+v2_signed: "2026-11-23T18:25:06Z"
+proofs_phase:
+  closed: "2026-11-23T18:30:01Z"
+  prelude_rule: "PRELUDE-RULE RA-FixedPoints: Solution imports Mathlib only — 2026-11-23T18:28:44Z"
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  comparator: "exit 0, Your solution is okay! — 2026-11-23T18:30:01Z (landrun shim, not sandboxed)"
+  challenge_sha256_at_end: "4876a19a163732fad02238d03e772c881d7ec6de77b23656008a4520b83c7830"
+  rows:
+    - row: "L:RA-095a-fp"
+      theorems:
+        - "RootAtlas.FixedPoints.ra_095a_fp_A"
+        - "RootAtlas.FixedPoints.ra_095a_fp_conj"
+      status: "PROVED"
+      route: "printed"
+      beyond: false
+  theorems_stated_open: []
+  rows_open: []

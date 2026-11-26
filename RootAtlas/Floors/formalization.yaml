@@ -1,0 +1,180 @@
+# Unit RootAtlas.Floors (RootAtlas/Floors) — per-unit record
+unit: "RootAtlas.Floors"
+module_path: "RootAtlas/Floors"
+namespace: "RootAtlas.Floors"
+paper: "The Root Atlas of the Modular Neighborhood"
+pdf_sha256: "e08954fc5b5970ffdab42bd9ebd48fde40cab7ec418052230e9ffc07a3e2e00f"
+pdf_note: "served file qriemannian-site/public/pdfs/root-atlas-modular-neighborhood.pdf, read 2026-11-23T12:58:55Z by shasum -a 256, equal to the brief's digest"
+source_sha256: "4467dd959a8a030d1a840fa751ebdba450048ac1cbf45767f4cb07e09daa1dc5"
+mathlib_rev: "db584cd6d46c92f209a44c0f1c829460d327499d"
+toolchain: "leanprover/lean4:v4.33.0"
+definitions:
+  - name: "RootAtlas.Floors.gamma0R"
+    locus: "Γ0(p) in SL(2, ℝ), (1.2), B1-PUB.md l. 36-41; §3.1 l. 726-727; text from specs/RA-002a.md §3"
+  - name: "RootAtlas.Floors.wMat"
+    locus: "the Fricke involution w_p, (1.2), B1-PUB.md l. 40; (3.1), l. 729; text from specs/RA-002a.md §3"
+  - name: "RootAtlas.Floors.gamma0Plus"
+    locus: "Γ0(p)⁺ = ⟨Γ0(p), w_p⟩ (generated subgroup), (1.2), B1-PUB.md l. 41; (3.2), l. 733; text from specs/RA-002a.md §3"
+  - name: "RootAtlas.Floors.frickeCoset"
+    locus: "the Fricke coset Γ0(p) w_p, §3.1, B1-PUB.md l. 735; text from specs/RA-015a.md §3"
+  - name: "RootAtlas.Floors.floorN"
+    locus: "N = Tⁿ w_p, Proposition 3.1 (3.5), B1-PUB.md l. 755-756; text from specs/RA-020.md §3 (body byte-identical to RootAtlas.LevelLaw.floorN)"
+  - name: "RootAtlas.Floors.len"
+    locus: "ℓ(M) = 2 arcosh(|tr M|/2), §1.5, B1-PUB.md l. 283-284; (5.1), l. 1397-1399; text from specs/RA-015a.md §3"
+  - name: "RootAtlas.Floors.IsGamma0Trace"
+    locus: "t a trace of Γ0(p) up to sign, §1.5, B1-PUB.md l. 280-282; (6.23), l. 2151; text from specs/RA-036.md §3"
+  - name: "RootAtlas.Floors.n0"
+    locus: "n₀(p) = min{k ≥ 1 : k²p > 4}, (4.3), B1-PUB.md l. 1159-1161; (6.22), l. 2150; text from specs/RA-035.md §3"
+  - name: "RootAtlas.Floors.tMin"
+    locus: "t_min(p) = min{t ≥ 3 : t a trace of Γ0(p)}, B1-PUB.md l. 1178-1179; (6.23), l. 2151; text from specs/RA-036.md §3"
+  - name: "RootAtlas.Floors.hypTraces"
+    locus: "the hyperbolic traces |tr g| > 2 of Γ0(p)⁺, B1-PUB.md l. 1154-1155; §5.1 l. 1401-1403; text from specs/RA-036.md §3"
+  - name: "RootAtlas.Floors.realFixedPts"
+    locus: "the real fixed points, roots of the fixed-point form (C, D − A, −B), (3.3), B1-PUB.md l. 743-746; §1.5 l. 287-288; text from specs/RA-024.md §3"
+  - name: "RootAtlas.Floors.IsFundDisc"
+    locus: "fundamental discriminant, B1-PUB.md l. 787; text from specs/RA-024.md §3 (body byte-identical to RootAtlas.LevelLaw.IsFundDisc; restated, not imported)"
+  - name: "RootAtlas.Floors.IsUnitPair"
+    locus: "x² − Dy² = ±4, (3.9) and (3.15), B1-PUB.md l. 789, l. 803-805; text from specs/RA-024.md §3 (body byte-identical to RootAtlas.LevelLaw.IsUnitPair; restated, not imported)"
+  - name: "RootAtlas.Floors.IsFundUnit"
+    locus: "the fundamental unit ε = (u + v√D)/2, B1-PUB.md l. 787-788; §1.5 l. 286-287; text from specs/RA-024.md §3 (body byte-identical to RootAtlas.LevelLaw.IsFundUnit; restated, not imported)"
+  - name: "RootAtlas.Floors.IsLargerEigenvalue"
+    locus: "the larger eigenvalue, Proposition 3.13, B1-PUB.md l. 1094-1095; text from specs/RA-024.md §3 (body byte-identical to RootAtlas.LevelLaw.IsLargerEigenvalue; restated, not imported)"
+rows:
+  - row: "RA-002a"
+    theorems:
+      - "RootAtlas.Floors.ra_002a_two_cosets"
+      - "RootAtlas.Floors.ra_002a_trace_grading"
+    status: "PROVED"
+    count_held: "RC-20 — the row's other half (RA-002b, the word 'disjoint' of (1.2), false at p = 1) is stopped as a correction candidate; this half is as printed; the row counts when both halves do"
+    route: printed
+    beyond: false
+    spec: "specs/RA-002a.md"
+  - row: "RA-015a"
+    theorems:
+      - "RootAtlas.Floors.ra_015a_trace_set"
+      - "RootAtlas.Floors.ra_015a_first_rung"
+      - "RootAtlas.Floors.ra_015a_second_rung"
+    status: "PROVED"
+    route: printed
+    route_note: "the decimal clauses are certified by rational brackets of the square roots and the exponential series (Real.exp_bound', 14 terms, and Real.sum_le_exp_of_nonneg); the print states the decimals without a derivation"
+    beyond: false
+    spec: "specs/RA-015a.md"
+  - row: "RA-020"
+    theorems:
+      - "RootAtlas.Floors.ra_020_factorisation"
+      - "RootAtlas.Floors.ra_020_fricke_square_root"
+    status: "PROVED"
+    route: printed
+    beyond: false
+    spec: "specs/RA-020.md"
+  - row: "RA-024"
+    theorems:
+      - "RootAtlas.Floors.ra_024_kernel_forty"
+      - "RootAtlas.Floors.ra_024_two_floor"
+    status: "PROVED"
+    route: printed
+    beyond: false
+    spec: "specs/RA-024.md"
+  - row: "RA-035"
+    theorems:
+      - "RootAtlas.Floors.ra_035_rungs"
+      - "RootAtlas.Floors.ra_035_threshold"
+      - "RootAtlas.Floors.ra_035_order"
+      - "RootAtlas.Floors.ra_035_order_level_one"
+      - "RootAtlas.Floors.ra_035_hyperbolic_case"
+    status: "PROVED"
+    route: "printed for (4.1)–(4.4), the threshold, n₀ and the orders at p = 2, 3, and the hyperbolic case; other for the p = 1 clause (the print's reason \"w₁ = id\" is replaced by w₁ = S; theorem ra_035_order_level_one)"
+    count_held: "RC-02 — on the p = 1 clause only (ra_035_order_level_one)"
+    clauses:
+      - theorem: "RootAtlas.Floors.ra_035_rungs"
+        route: printed
+      - theorem: "RootAtlas.Floors.ra_035_threshold"
+        route: printed
+      - theorem: "RootAtlas.Floors.ra_035_order"
+        route: printed
+      - theorem: "RootAtlas.Floors.ra_035_order_level_one"
+        route: other
+        count_held: RC-02
+        note: "the p = 1 clause of Proposition 4.1, stated with w₁ = S (wMat 1 = !![0, -1; 1, 0]), not with the print's w₁ = id"
+      - theorem: "RootAtlas.Floors.ra_035_hyperbolic_case"
+        route: printed
+    beyond: false
+    spec: "specs/RA-035.md"
+  - row: "RA-036"
+    theorems:
+      - "RootAtlas.Floors.ra_036_two_progressions"
+    status: "PROVED"
+    count_held: "RC-30 — pending the wall's reading of Remark 4.2's scope (V3 finding 2: the page attaches p > 1 to the no-tie clause; the rung clause is false at p = 1; the Lean carries 1 < p on every clause)"
+    route: printed
+    beyond: false
+    spec: "specs/RA-036.md"
+  - row: "RA-037"
+    theorems:
+      - "RootAtlas.Floors.ra_037_level_two"
+      - "RootAtlas.Floors.ra_037_level_three"
+      - "RootAtlas.Floors.ra_037_level_five"
+    status: "PROVED"
+    route: printed
+    beyond: false
+    spec: "specs/RA-037.md"
+  - row: "RA-045"
+    theorems:
+      - "RootAtlas.Floors.ra_045_odd_prime"
+      - "RootAtlas.Floors.ra_045_level_two"
+    status: "PROVED"
+    route: printed
+    beyond: false
+    spec: "specs/RA-045.md"
+  - row: "RA-052b"
+    theorems:
+      - "RootAtlas.Floors.ra_052b_floor_systole"
+    status: "PROVED"
+    route: printed
+    route_note: "the decimal clauses are certified by rational brackets of the square roots and the exponential series (Real.exp_bound', 14 terms, and Real.sum_le_exp_of_nonneg); the print states the decimals without a derivation"
+    beyond: false
+    spec: "specs/RA-052b.md"
+  - row: "RA-058"
+    theorems:
+      - "RootAtlas.Floors.ra_058_setup"
+      - "RootAtlas.Floors.ra_058_doubling_law"
+    status: "PROVED"
+    route: printed
+    route_note: "the decimal clauses are certified by rational brackets of the square roots and the exponential series (Real.exp_bound', 14 terms, and Real.sum_le_exp_of_nonneg); the print states the decimals without a derivation"
+    beyond: false
+    spec: "specs/RA-058.md"
+  - row: "RA-066a"
+    theorems:
+      - "RootAtlas.Floors.ra_066a_floor_systole"
+    status: "PROVED"
+    count_held: "RC-22 — the row's other half (RA-066b, (6.25)'s 'if and only if', false at p = 1) is stopped as a correction candidate; this half is as printed; the row counts when both halves do"
+    route: printed
+    beyond: false
+    spec: "specs/RA-066a.md"
+held:
+  - row: "RA-021"
+    grade: "B"
+    count_held: "RC-02"
+    note: "Remark 3.2 (3.7), B1-PUB.md l. 771-774: the print's \"w₁ = id\" is false (w₁ = S); no spec, no theorem"
+correction_candidates:
+  - row: "RA-002b"
+    spec: "specs/RA-002b.md"
+    defect: "(1.2)'s \"disjoint union of the two cosets Γ0(p) and w_p Γ0(p)\" fails at p = 1: w₁ = S ∈ SL(2, ℤ) = Γ0(1), so w₁Γ0(1) = Γ0(1) (V1-CC 2026-11-23T12:55:57Z)"
+  - row: "RA-066b"
+    spec: "specs/RA-066b.md"
+    defect: "(6.25)'s \"if and only if\" fails at p = 1: n₀(1) = t_min(1) = 3 and rung 3 = T³S realises the systolic trace 3 while 3 < 3 fails (V1-CC 2026-11-23T12:55:57Z)"
+authors:
+  - "Andri Sigurgeirsson Vidalin"
+automation:
+  methods:
+    - "Claude models (Anthropic), as agents"
+statements_not_checked: []
+statement_sha256_draft: "4e7c5e5ba8ca54736b529d6283d4132cac12c4126aa6cb70c0de6a2c503662d9"
+statement_sha256: "4e7c5e5ba8ca54736b529d6283d4132cac12c4126aa6cb70c0de6a2c503662d9"
+v2_signed: "2026-11-23T13:11:02Z"
+proofs_phase:
+  closed: "2026-11-23T13:42:58Z"
+  prelude_rule: "Solution imports Mathlib only"
+  comparator: "bash tools/comparator.sh RootAtlas/Floors, 2026-11-23T13:40:43Z, exit 0, Your solution is okay! (landrun: the macOS shim, not sandboxed)"
+  solution_sha256: "52db79e06634fd601713a4a6ae39a5b100d317efe1591845e52bf9a18936a072"
+  axioms: "propext, Classical.choice, Quot.sound (each of the 24 theorems)"
+  proved: 24

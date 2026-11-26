@@ -1,0 +1,10 @@
+{
+    "challenge_module": "RootAtlas.CorrectedCosets.Challenge",
+    "solution_module": "RootAtlas.CorrectedCosets.Solution",
+    "theorem_names": [
+        "RootAtlas.CorrectedCosets.ra_002b_ce_disjoint_union",
+        "RootAtlas.CorrectedCosets.ra_002b_ce_level_one"
+    ],
+    "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+    "enable_nanoda": false
+}

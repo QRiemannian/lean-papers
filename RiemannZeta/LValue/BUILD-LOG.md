@@ -35,14 +35,14 @@ Seat L (Lean coder), PHASE STATEMENTS, dispatched by Orchestrator A 2026-10-28 (
 ## Notes for V₂ and the proofs phase
 - `comparator.json` lists all five theorems; the proofs seat trims to what it proves (and an unproved 58a moves to `statements_not_checked`, the U2 form).
 - Proofs-phase pointers (from the spec, not this phase): 58b by `decide` on the five residue values (U1's `rz_11` precedent), `jacobiSym.quadratic_reciprocity_one_mod_four` + `jacobiSym.legendreSym.to_jacobiSym` + `jacobiSym.mod_left`, `ZMod.χ₈_nat_eq_if_mod_eight`, conductor via `conductor_dvd_level` / `eq_one_iff_conductor_eq_one`, uniqueness via `MulChar.ext'`; 58c restates U2's `rz_61a_weight_approx` bound argument halved (Solution imports `Mathlib` only); 58a by the A0–A8 route, `DirichletCharacter.LSeriesSummable_of_one_lt_re` (Dirichlet.lean:188) the direct form for A2 (V₁ note).
-- Scratch files (outside the repo): `/private/tmp/claude-501/-Users-qriemannian-Claude-projects-Orchestrator/1cbfdf96-4d96-4fe9-8752-12649b31135b/scratchpad/l-u10/inspect.lean` (the elaboration and `rfl`-link check; a later stage may re-run it).
+- Scratch files (outside the repo): `<scratchpad>/l-u10/inspect.lean` (the elaboration and `rfl`-link check; a later stage may re-run it).
 - seat closed 2026-10-28T20:50:20Z
 
 ---
 
 # Proofs phase — seat L, 2026-10-28
 
-Seat L (Lean prover), PHASE PROOFS, dispatched by Orchestrator A. Statements frozen: V₂ signed `Challenge.lean` at sha256 `ed3c5e79b0c6f6fe2e369b48b75d6648bafaf23d86c5c8c0835764eb39481c7b` (2026-10-28T20:53:05Z); re-read with `shasum -a 256` at the close, unchanged. Clocks from `date -u`. No git, no web, nothing under the lab's non-public research trees; scratch at `/private/tmp/claude-501/-Users-qriemannian-Claude-projects-Orchestrator/1cbfdf96-4d96-4fe9-8752-12649b31135b/scratchpad/l-u10-proofs/`.
+Seat L (Lean prover), PHASE PROOFS, dispatched by Orchestrator A. Statements frozen: V₂ signed `Challenge.lean` at sha256 `ed3c5e79b0c6f6fe2e369b48b75d6648bafaf23d86c5c8c0835764eb39481c7b` (2026-10-28T20:53:05Z); re-read with `shasum -a 256` at the close, unchanged. Clocks from `date -u`. No git, no web, nothing under the lab's non-public research trees; scratch at `<scratchpad>/l-u10-proofs/`.
 
 - seat opened 2026-10-28T20:58:54Z (scratch folder created); real half (A5–A8) first compiled in scratch ≈21:04Z; L-function half (A0–A4) ≈21:08Z; `Solution.lean` assembled 21:09Z.
 - inputs read: `specs/RZ-58.md` (whole), `specs/_UNIT-U10.md` (with the CO decisions at its foot), `specs/_V2-U10.md`, this unit's `Challenge.lean` / `comparator.json` / `formalization.yaml` / this log; worked examples `RiemannZeta/Bridge/Solution.lean`, `RiemannZeta/Pilot/Solution.lean`; `tools/check.sh` (read, not run).

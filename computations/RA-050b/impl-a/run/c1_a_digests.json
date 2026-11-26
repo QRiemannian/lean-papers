@@ -1,0 +1,53 @@
+{
+ "definition": "per k: sha256 of the sorted list of distinct trace pairs, one 'x,y' line each (sign-distinguished, without rotation traces); compared against crosscheck.py",
+ "per_k": {
+  "1": {
+   "n": 2,
+   "sha256": "30bcc586515826445da3baf037a9ef1d1947b2bf78bb5a939cb308d3bcbcc320"
+  },
+  "10": {
+   "n": 14636,
+   "sha256": "837a2dda0db133ed1e407efffd3e17d5a92170eb622afc88807c99294919c94f"
+  },
+  "11": {
+   "n": 39622,
+   "sha256": "9d1584f238a0157ee2d53296d07c243e8d56ad0092c4d43efbe174cf1468573e"
+  },
+  "12": {
+   "n": 139269,
+   "sha256": "7a9f8bec1d10c074e528e1283da272f9454082f6dc13ba4a48ace18e62b1d956"
+  },
+  "2": {
+   "n": 6,
+   "sha256": "0e36961ffc509f276d366dd7b1af858e2624eb9146b4d104319e44aa950983da"
+  },
+  "3": {
+   "n": 10,
+   "sha256": "69d6e75773e4a5cd5ad9fbf6d7087d233574cdc22ef1d772b94299a0d28889fd"
+  },
+  "4": {
+   "n": 30,
+   "sha256": "abb40fc6717ada7132ea7a125bae2dfce282a9789b994018caffb1e53515645c"
+  },
+  "5": {
+   "n": 59,
+   "sha256": "99c6d5a221f52c9e88b29cda2974a1e34234020792685b97ddcf02adbe5ccc94"
+  },
+  "6": {
+   "n": 195,
+   "sha256": "b8a2bdf67694579e4c4ffb2f19c66b56b4480f0f427b5ed8bc7da4c73a59116c"
+  },
+  "7": {
+   "n": 460,
+   "sha256": "159c509c876d733fc5e916a892ed3a641b5425ecaefea2874f736d94b2319b1e"
+  },
+  "8": {
+   "n": 1617,
+   "sha256": "901c1165a2528cf9313a1d0c2de6388755e357461fcd985f484ad48f5836b7c1"
+  },
+  "9": {
+   "n": 4156,
+   "sha256": "6e5c24dfdbf731e747555327cb5613c6bed74a2c79a8b1e6379353944689de70"
+  }
+ }
+}

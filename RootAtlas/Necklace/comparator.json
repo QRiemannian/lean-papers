@@ -1,0 +1,11 @@
+{
+    "challenge_module": "RootAtlas.Necklace.Challenge",
+    "solution_module": "RootAtlas.Necklace.Solution",
+    "theorem_names": [
+        "RootAtlas.Necklace.ra_063a_accounting_law",
+        "RootAtlas.Necklace.ra_063b_floor2",
+        "RootAtlas.Necklace.ra_063b_floor5"
+    ],
+    "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+    "enable_nanoda": false
+}

@@ -1,0 +1,56 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-013/impl-b && nice -n 10 /opt/homebrew/bin/python3 -I compute.py   |   date -u: Mon Nov 23 10:33:22 UTC 2026
+RA-013 implementation B  (method 2: conductor sum, each h+ evaluated by matrices at its least Pell trace)
+python 3.14.4
+
+Per trace t = 3..12: count of classes, and sum over d | f of h+(d^2 D0) (each at its own least (s, u)):
+  t= 3 D=  5 D0=  5 f=1  count 1  sum 1  h+(5)=1 [s=3,u=1]
+  t= 4 D= 12 D0= 12 f=1  count 2  sum 2  h+(12)=2 [s=4,u=1]
+  t= 5 D= 21 D0= 21 f=1  count 2  sum 2  h+(21)=2 [s=5,u=1]
+  t= 6 D= 32 D0=  8 f=2  count 3  sum 3  h+(8)=1 [s=6,u=2] + h+(32)=2 [s=6,u=1]
+  t= 7 D= 45 D0=  5 f=3  count 3  sum 3  h+(5)=1 [s=3,u=1] + h+(45)=2 [s=7,u=1]
+  t= 8 D= 60 D0= 60 f=1  count 4  sum 4  h+(60)=4 [s=8,u=1]
+  t= 9 D= 77 D0= 77 f=1  count 2  sum 2  h+(77)=2 [s=9,u=1]
+  t=10 D= 96 D0= 24 f=2  count 6  sum 6  h+(24)=2 [s=10,u=2] + h+(96)=4 [s=10,u=1]
+  t=11 D=117 D0= 13 f=3  count 3  sum 3  h+(13)=1 [s=11,u=3] + h+(117)=2 [s=11,u=1]
+  t=12 D=140 D0=140 f=1  count 4  sum 4  h+(140)=4 [s=12,u=1]
+cross-check: every h+(Delta) at its least Pell trace equals the content count at trace t
+
+Second cross-check -- each h+ of the printed instances re-evaluated at the SECOND Pell solution
+(s2, u2) = ((s^2 + Delta u^2)/2, s u), a different trace in every case:
+  h+(  5): at (s, u) = (  3,  1) -> 1 ;  at (s2, u2) = (  7,   3) -> 1
+  h+(  8): at (s, u) = (  6,  2) -> 1 ;  at (s2, u2) = ( 34,  12) -> 1
+  h+( 13): at (s, u) = ( 11,  3) -> 1 ;  at (s2, u2) = (119,  33) -> 1
+  h+( 24): at (s, u) = ( 10,  2) -> 2 ;  at (s2, u2) = ( 98,  20) -> 2
+  h+( 32): at (s, u) = (  6,  1) -> 2 ;  at (s2, u2) = ( 34,   6) -> 2
+  h+( 45): at (s, u) = (  7,  1) -> 2 ;  at (s2, u2) = ( 47,   7) -> 2
+  h+( 96): at (s, u) = ( 10,  1) -> 4 ;  at (s2, u2) = ( 98,  10) -> 4
+  h+(117): at (s, u) = ( 11,  1) -> 2 ;  at (s2, u2) = (119,  11) -> 2
+
+Text l. 473-479, the four instances (count = h+(D) + h+(D0)):
+  t=6 oriented class count                                   printed: 3                            computed: 3                            REPRODUCES
+  t=6 h+(32)                                                 printed: 2                            computed: 2                            REPRODUCES
+  t=6 h+(8)                                                  printed: 1                            computed: 1                            REPRODUCES
+  t=7 oriented class count                                   printed: 3                            computed: 3                            REPRODUCES
+  t=7 h+(45)                                                 printed: 2                            computed: 2                            REPRODUCES
+  t=7 h+(5)                                                  printed: 1                            computed: 1                            REPRODUCES
+  t=10 oriented class count                                  printed: 6                            computed: 6                            REPRODUCES
+  t=10 h+(96)                                                printed: 4                            computed: 4                            REPRODUCES
+  t=10 h+(24)                                                printed: 2                            computed: 2                            REPRODUCES
+  t=11 oriented class count                                  printed: 3                            computed: 3                            REPRODUCES
+  t=11 h+(117)                                               printed: 2                            computed: 2                            REPRODUCES
+  t=11 h+(13)                                                printed: 1                            computed: 1                            REPRODUCES
+  f prime -> count exceeds h+(D) by h+(D0), traces in range  printed: holds at 6,7,10,11           computed: holds at 6,7,10,11           REPRODUCES
+  count = sum_{d|f} h+(d^2 D0), t = 3..12                    printed: holds                        computed: holds                        REPRODUCES
+
+Remark 2.5:
+  oriented class count at t=3                                printed: 1                            computed: 1                            REPRODUCES
+  oriented class count at t=4                                printed: 2                            computed: 2                            REPRODUCES
+  oriented class count at t=5                                printed: 2                            computed: 2                            REPRODUCES
+  oriented class count at t=6                                printed: 3                            computed: 3                            REPRODUCES
+  (2.14) count at t=6                                        printed: 3                            computed: 3                            REPRODUCES
+  (2.14) h+(32)                                              printed: 2                            computed: 2                            REPRODUCES
+  (2.14) h+(8)                                               printed: 1                            computed: 1                            REPRODUCES
+  third class at t=6: imprimitive, disc 32 over fundamental 8 printed: one class, content 2, primitive part disc 8 (fundamental: True) computed: one class, content 2, primitive part disc 8 (fundamental: True) REPRODUCES
+
+RA-013 impl-b: 22 values · 22 reproduce · 0 differ · 0 undetermined
+# exit status 0   |   wall-clock seconds: 1.374

@@ -2,7 +2,7 @@
 
 - opened: 2026-10-28T17:56:30Z · signed: 2026-10-28T17:57:38Z · record closed: 2026-10-28T17:58:29Z · seat V₂ (fresh context; never V₁'s, never L's, not the V₂ of `specs/_V2-U3.md`)
 - dispatch: Orchestrator A, 2026-10-28; cause `specs/_V3-U3.md` (V3-FINDING rz_46a_ii_iii_xi_factor); repair by the M seat (last entries of `RiemannZeta/ZetaL/BUILD-LOG.md`) + two wording bits closed by the orchestrator by hand
-- served PDF: `~/Claude/projects/qriemannian-site/public/pdfs/riemann-zeta-tetrahedral.pdf`, sha256 `2d5287e7bd039434cfa14324ddb329b745f45aa9649f278fd53252d70f533e54` — match
+- served PDF: `https://qriemannian.ai/pdfs/riemann-zeta-tetrahedral.pdf`, sha256 `2d5287e7bd039434cfa14324ddb329b745f45aa9649f278fd53252d70f533e54` — match
 - passage read by `pdftotext -layout -f 19 -l 19` (PDF p19, cover = p01, printed folio 18), BEFORE `specs/RZ-46a.md` and before the amended theorem
 - Challenge.lean sha256 at open and at signing: `7200988ea94a50a995e69adf8e7d44c480cd72423c24fd00da215bf1e9301a27` (= `statement_sha256_draft`; unchanged through the read)
 - Solution.lean: present on disk; not opened.

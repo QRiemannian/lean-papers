@@ -1,0 +1,14 @@
+{
+ "O1_sign": {
+  "consequence": "per k, sign-distinguished count = up-to-sign count; cumulatively t and -t are both realized iff |t| is realized at both parities of k",
+  "sequences_tested": 22369620,
+  "statement": "the literal trace of a k-syllable word has sign (-1)^k (each -M_a = -R^a S has nonnegative real entries and diagonal >= 1, so tr prod(-M_a) > 0)",
+  "violations": 0
+ },
+ "O2_mod2_image_dihedral": {
+  "consequence": "(11.4) at p=2: passes for every odd-k word; for even k passes iff a1-a2+...-ak = 0 mod 5; order 3 never occurs",
+  "sequences_tested": 22369620,
+  "statement": "mod 2, S R S^-1 = R^-1 (S R S^-1 = [[0,-1],[1,phi]] vs R^-1 = [[0,1],[-1,phi]], equal mod 2), so the image of G(5) in PSL(2,F4) is dihedral of order 10; a k-syllable word maps to a reflection (order 2) for odd k, and for even k to R^(a1-a2+a3-...-ak), order 1 iff the alternating sum = 0 mod 5, else 5",
+  "violations": 0
+ }
+}

@@ -1,0 +1,337 @@
+{
+ "definition": "minimal |trace| over hyperbolic classes (the two constant words excluded) at each syllable count k, exact, with all minimizing classes (canonical rotations)",
+ "ladder": [
+  {
+   "decimal": "3.236067977500",
+   "k": 1,
+   "min_abs_trace_pair": [
+    0,
+    2
+   ],
+   "minimizing_classes": [
+    [
+     2
+    ],
+    [
+     3
+    ]
+   ],
+   "n_minimizing_classes": 2
+  },
+  {
+   "decimal": "4.618033988750",
+   "k": 2,
+   "min_abs_trace_pair": [
+    3,
+    1
+   ],
+   "minimizing_classes": [
+    [
+     1,
+     4
+    ]
+   ],
+   "n_minimizing_classes": 1
+  },
+  {
+   "decimal": "6.472135955000",
+   "k": 3,
+   "min_abs_trace_pair": [
+    0,
+    4
+   ],
+   "minimizing_classes": [
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     3,
+     4,
+     4
+    ]
+   ],
+   "n_minimizing_classes": 2
+  },
+  {
+   "decimal": "8.090169943749",
+   "k": 4,
+   "min_abs_trace_pair": [
+    0,
+    5
+   ],
+   "minimizing_classes": [
+    [
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     3,
+     4,
+     4,
+     4
+    ]
+   ],
+   "n_minimizing_classes": 2
+  },
+  {
+   "decimal": "9.708203932499",
+   "k": 5,
+   "min_abs_trace_pair": [
+    0,
+    6
+   ],
+   "minimizing_classes": [
+    [
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     3,
+     4,
+     4,
+     4,
+     4
+    ]
+   ],
+   "n_minimizing_classes": 2
+  },
+  {
+   "decimal": "11.326237921249",
+   "k": 6,
+   "min_abs_trace_pair": [
+    0,
+    7
+   ],
+   "minimizing_classes": [
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     3,
+     4,
+     4,
+     4,
+     4,
+     4
+    ]
+   ],
+   "n_minimizing_classes": 2
+  },
+  {
+   "decimal": "12.944271909999",
+   "k": 7,
+   "min_abs_trace_pair": [
+    0,
+    8
+   ],
+   "minimizing_classes": [
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ]
+   ],
+   "n_minimizing_classes": 2
+  },
+  {
+   "decimal": "14.562305898749",
+   "k": 8,
+   "min_abs_trace_pair": [
+    0,
+    9
+   ],
+   "minimizing_classes": [
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ]
+   ],
+   "n_minimizing_classes": 2
+  },
+  {
+   "decimal": "16.180339887499",
+   "k": 9,
+   "min_abs_trace_pair": [
+    0,
+    10
+   ],
+   "minimizing_classes": [
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ]
+   ],
+   "n_minimizing_classes": 2
+  },
+  {
+   "decimal": "17.798373876249",
+   "k": 10,
+   "min_abs_trace_pair": [
+    0,
+    11
+   ],
+   "minimizing_classes": [
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ]
+   ],
+   "n_minimizing_classes": 2
+  },
+  {
+   "decimal": "19.416407864999",
+   "k": 11,
+   "min_abs_trace_pair": [
+    0,
+    12
+   ],
+   "minimizing_classes": [
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ]
+   ],
+   "n_minimizing_classes": 2
+  },
+  {
+   "decimal": "21.034441853749",
+   "k": 12,
+   "min_abs_trace_pair": [
+    0,
+    13
+   ],
+   "minimizing_classes": [
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     3,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ]
+   ],
+   "n_minimizing_classes": 2
+  }
+ ]
+}

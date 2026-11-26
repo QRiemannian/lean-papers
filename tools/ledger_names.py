@@ -23,6 +23,13 @@ lean-scoping/seats/TEMPLATE-M-statement-author.md, "Addendum — governor-agent 
     read the innermost namespace open above the hit line [...]. Record `file:line` and the namespace.
     A name is NEEDS-DEVELOPMENT only after this check returns no hit in the right namespace.
 
+Amended at governor-agent sitting 73 (2026-10-29; UPGRADE-687): the keyword list carries every declaration
+keyword the pinned tree uses for a named constant — the eight above plus `irreducible_def`, `alias`, `opaque`
+and `axiom` (measured: `tprod` is declared `noncomputable irreducible_def` at
+Mathlib/Topology/Algebra/InfiniteSum/Defs.lean:142, and with eight keywords it read AMBIGUOUS 13 sites, none of
+them the root `tprod`, and `tsum` read NOT FOUND with no note). The template's addendum of the same sitting names
+this file as the classifier of record.
+
 How it is run here (stdlib only, no grep binary): the expression above, as a Python regex, is matched
 against the CODE part of every line of every .lean file under <mathlib-root>/Mathlib (comment text —
 `--` lines and `/- ... -/` blocks, nested — is not a declaration and is not matched). The confirm step
@@ -70,8 +77,13 @@ import subprocess
 import sys
 from collections import OrderedDict, defaultdict
 
-KEYWORDS = ("theorem", "lemma", "def", "abbrev", "structure", "class", "instance", "inductive")
-TEMPLATE = (r"(^|\s)(" + "|".join(KEYWORDS) + r")\s+([A-Za-z0-9_'.]*\.)?{short}([^A-Za-z0-9_'.!?]|$)")
+KEYWORDS = ("theorem", "lemma", "def", "abbrev", "structure", "class", "instance", "inductive",
+            "irreducible_def", "alias", "opaque", "axiom")  # the last four: UPGRADE-687 (1), governor sitting 73
+# an optional parenthesised attribute group between the keyword and the name, e.g. `instance (priority := 100) name`
+# (UPGRADE-694, governor sitting 77): zero or more `( ... )` groups, one level of inner parentheses, each then whitespace
+ATTR_GROUPS = r"(?:\((?:[^()]|\([^()]*\))*\)\s+)*"
+ATTR_SKIP = re.compile(r"\s*" + ATTR_GROUPS)
+TEMPLATE = (r"(^|\s)(" + "|".join(KEYWORDS) + r")\s+" + ATTR_GROUPS + r"([A-Za-z0-9_'.]*\.)?{short}([^A-Za-z0-9_'.!?]|$)")
 NS_RE = re.compile(r"^namespace\s+(\S+)")
 SEC_RE = re.compile(r"^(?:@\[[^\]]*\]\s*)?(?:(?:public|private|noncomputable|protected)\s+)*section\b(?:\s+(\S+))?")
 MUTUAL_RE = re.compile(r"^mutual\b")
@@ -181,8 +193,7 @@ class Mathlib:
                     continue
                 for s in present:
                     for m in pats[s].finditer(code):
-                        rest = code[m.end(2):]
-                        start = m.end(2) + len(rest) - len(rest.lstrip())
+                        start = ATTR_SKIP.match(code, m.end(2)).end()  # past the whitespace and any attribute group (694)
                         ident = IDENT_STOP.split(code[start:], 1)[0].replace("«", "").replace("»", "")
                         if ident.split(".")[-1] != s:
                             continue  # confirm (i): the declared name's last component IS <short>

@@ -1,0 +1,1210 @@
+{
+  "clock": "2026-11-23T17:27:01Z",
+  "commit": "df60960",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_rev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "lake_build_seconds": 5.64,
+  "checks": [
+    {
+      "check": "lake_build",
+      "status": "PASS",
+      "detail": "exit 0 on 2 target(s) (the unit's modules by name) in 5.64s"
+    },
+    {
+      "check": "no_sorry_no_axiom",
+      "status": "PASS",
+      "detail": "2 .lean files scanned"
+    },
+    {
+      "check": "axioms",
+      "status": "PASS",
+      "detail": "1 Solution module(s), 135 theorem(s), all within {propext Classical.choice Quot.sound}"
+    },
+    {
+      "check": "comparator",
+      "status": "PASS",
+      "detail": "1 unit(s) okay (landrun: /Users/qriemannian/Claude/projects/comparator/scripts/fake-landrun.sh)"
+    },
+    {
+      "check": "challenge_digest",
+      "status": "PASS",
+      "detail": "1 Challenge.lean digest(s) equal the signed statement_sha256"
+    },
+    {
+      "check": "retired_names",
+      "status": "PASS",
+      "detail": "0 hits for the four retired names"
+    }
+  ],
+  "build_targets": [
+    {
+      "target": "RootAtlas.Necklace.Challenge",
+      "exit": 0
+    },
+    {
+      "target": "RootAtlas.Necklace.Solution",
+      "exit": 0
+    }
+  ],
+  "axioms": [
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_bead5_top",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_pt2_one_re",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_step5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_pt._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_E12_fix",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_W_conj._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_E15_entries",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_W_conj._simp_1_4",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_W_conj._simp_1_7",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_g05_typeI",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_W_conj._simp_1_6",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_s2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_Tz.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_smul_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_g02.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_invis5_top._proof_1_5",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_F02.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_he2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_W_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "RootAtlas.Necklace.IsEll._proof_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_F02._proof_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_invis2_top._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_W_conj._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_invis2_top._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "RootAtlas.Necklace.ra_063b_floor2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "RootAtlas.Necklace.ra_063a_accounting_law",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_isTypeI_iff._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_pt_unique",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_W_conj._simp_1_8",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_transport._simp_1_1",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_E12_typeI",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_fix2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_W_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_N_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_floorN51",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_eq_pm_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_invis5_top",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_W_conj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "RootAtlas.Necklace.IsBdryFix.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_neg_one_zpow",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_N.congr_simp",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_transport._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_pt_u",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_bead5_eps",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_transport._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_E12_ell",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_odd_sub_two._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_T_typeI",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_E15_fix",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_g02_typeI",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_E12_entries",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_step2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "RootAtlas.Necklace.floorN.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_denom_ne",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_invis2_top",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_pt5_eps_re",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_N_conj._simp_1_3",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_invis2_top._proof_1_5",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_G0R.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_isTypeI_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_odd_sub_two._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_N_conj._simp_1_8",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_N_conj._simp_1_9",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_vis2_eps",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_phi",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_s5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_N_conj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_pt_re",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_E15_ell",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_W_conj._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_pt5_eps_im",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_T.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_typeI_entries",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "RootAtlas.Necklace.Tmat.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_pt2_eps_re",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "RootAtlas.Necklace.IsBdryFix._proof_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_bead2_top",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_W.congr_simp",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_E12.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_F05.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_invis5_top._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_pt.congr_simp",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_E12._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "RootAtlas.Necklace.axis.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_F05._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_invis2_top._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "RootAtlas.Necklace.wMat.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_pt5_one_re",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_hr5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_g05._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_axis",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_bead2_eps",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_typeI_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_F02_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_g05.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_W._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_pt_circle",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_Tz._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_hr2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_pt_im",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_pt_congr",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_N_conj._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_main",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_g02._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_transport",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_T._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "RootAtlas.Necklace.IsTypeI.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_pt5_one_im",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_transport._simp_1_6",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_transport._simp_1_7",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_transport._simp_1_4",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_transport._simp_1_2",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_F05_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_E15_typeI",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_fix5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_floorN22",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_invis5_top._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_vis5_eps",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_invis5_top._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_pt2_eps_im",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_coe_entry",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_invis2_top._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_N_conj._simp_1_6",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_N_conj._simp_1_7",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_invis5_top._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_sqrt_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_N_conj._simp_1_4",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_E15._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_N.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_N_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_pt2_one_im",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_E15.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "RootAtlas.Necklace.ra_063b_floor5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_fix_eqs",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Necklace.Solution",
+      "theorem": "_private.RootAtlas.Necklace.Solution.0.RootAtlas.Necklace.nk_aux_odd_sub_two",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "challenge_digests": [
+    {
+      "unit": "./RootAtlas/Necklace",
+      "sha256": "624c3e92c51c805f5ce01cb46d929480b19fe588333946db97565e43fa1e64a6",
+      "signed": "624c3e92c51c805f5ce01cb46d929480b19fe588333946db97565e43fa1e64a6"
+    }
+  ],
+  "file_hashes": {
+    "./RootAtlas/Necklace/Challenge.lean": "624c3e92c51c805f5ce01cb46d929480b19fe588333946db97565e43fa1e64a6",
+    "./RootAtlas/Necklace/Solution.lean": "227ec82a515daa438b4b66cf0f197ebc7c410e6769f49f464a0032df826ff0e6",
+    "./RootAtlas/Necklace/comparator.json": "8281b68c2661be4d9b739204feaf6974a6f8dff1a2349a2b52157883b2cd4037",
+    "./RootAtlas/Necklace/formalization.yaml": "1f93c38c58d88b97d7763c26d4d3392b371967eea8b2fa710d99cc16569bd99f"
+  },
+  "verdict": "PASS",
+  "mode": "unit",
+  "unit": "RootAtlas/Necklace",
+  "arms": "lake_build no_sorry_no_axiom axioms comparator challenge_digest retired_names (lake build: the unit's Challenge and Solution modules by name)"
+}

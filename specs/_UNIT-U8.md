@@ -1,8 +1,8 @@
 # Unit U8 (`ModularSurface/Now`) — seat M summary
 
 - Seat: M (statement author), Opus, dispatched by Orchestrator A, 2026-10-28. Brief: `Orchestrator/Chat-Design/cc-handoff/projects/reputation-play/lean-scoping/seats/M-U8-2026-10-28.md`.
-- Authority read: MS served PDF `~/Claude/projects/qriemannian-site/public/pdfs/modular-surface-characterization.pdf`, sha256 `b4841489ec6bea619f8d5525ce4c788b86e0109e51d6e9d2cb252690f5b13af5` (re-hashed with `shasum -a 256` at seat start: match). `pdftotext -layout` at PDF p05, p06, p07, p08, p09, p10, p13, p14, p15, p17 and the whole text for the ℒ_s / domain searches; p13 also rendered at 220 dpi (`pdftoppm`) to read the MS-32 radical. Page convention: PDF index, cover = p01, printed folio = page − 1.
-- Mathlib pin: `db584cd6d46c92f209a44c0f1c829460d327499d` (`lake-manifest.json`). Every name was grepped with `/usr/bin/grep -rn` under `~/Claude/projects/lean-papers/.lake/packages/mathlib/Mathlib/` with the file's namespace read; file:line is in each spec.
+- Authority read: MS served PDF `https://qriemannian.ai/pdfs/modular-surface-characterization.pdf`, sha256 `b4841489ec6bea619f8d5525ce4c788b86e0109e51d6e9d2cb252690f5b13af5` (re-hashed with `shasum -a 256` at seat start: match). `pdftotext -layout` at PDF p05, p06, p07, p08, p09, p10, p13, p14, p15, p17 and the whole text for the ℒ_s / domain searches; p13 also rendered at 220 dpi (`pdftoppm`) to read the MS-32 radical. Page convention: PDF index, cover = p01, printed folio = page − 1.
+- Mathlib pin: `db584cd6d46c92f209a44c0f1c829460d327499d` (`lake-manifest.json`). Every name was grepped with `/usr/bin/grep -rn` under `<repo>/.lake/packages/mathlib/Mathlib/` with the file's namespace read; file:line is in each spec.
 - No git, no web, no Lean compiled; nothing under the lab's non-public research trees read. Every clock from `date -u`.
 - Summary clock: 2026-10-28T17:42:05Z
 

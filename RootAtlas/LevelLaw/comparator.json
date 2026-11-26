@@ -1,0 +1,21 @@
+{
+    "challenge_module": "RootAtlas.LevelLaw.Challenge",
+    "solution_module": "RootAtlas.LevelLaw.Solution",
+    "theorem_names": [
+        "RootAtlas.LevelLaw.ra_022_level_law_general",
+        "RootAtlas.LevelLaw.ra_022_level_law",
+        "RootAtlas.LevelLaw.ra_030_kernel_minimal",
+        "RootAtlas.LevelLaw.ra_030_not_only",
+        "RootAtlas.LevelLaw.ra_033_degree_dichotomy",
+        "RootAtlas.LevelLaw.ra_033_families",
+        "RootAtlas.LevelLaw.ra_033_eight",
+        "RootAtlas.LevelLaw.ra_059_conductor",
+        "RootAtlas.LevelLaw.ra_059_fundamental_unit",
+        "RootAtlas.LevelLaw.ra_060_length_reading",
+        "RootAtlas.LevelLaw.ra_060_companion",
+        "RootAtlas.LevelLaw.ra_068_vacuous",
+        "RootAtlas.LevelLaw.ra_068_seventeen"
+    ],
+    "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+    "enable_nanoda": false
+}

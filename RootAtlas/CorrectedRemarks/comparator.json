@@ -1,0 +1,15 @@
+{
+    "challenge_module": "RootAtlas.CorrectedRemarks.Challenge",
+    "solution_module": "RootAtlas.CorrectedRemarks.Solution",
+    "theorem_names": [
+        "RootAtlas.CorrectedRemarks.ra_046_rem_ce_int_side_ge_three",
+        "RootAtlas.CorrectedRemarks.ra_046_rem_ce_p2_reals",
+        "RootAtlas.CorrectedRemarks.ra_046_rem_ce_parity_margin",
+        "RootAtlas.CorrectedRemarks.ra_046_rem_ce_p3_real",
+        "RootAtlas.CorrectedRemarks.ra_050a_attr_ce_constant_words",
+        "RootAtlas.CorrectedRemarks.ra_050a_attr_ce_elliptic_S",
+        "RootAtlas.CorrectedRemarks.ra_085a_exact_ce_four_phi"
+    ],
+    "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+    "enable_nanoda": false
+}

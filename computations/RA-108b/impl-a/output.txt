@@ -1,0 +1,53 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-108b/impl-a && nice -n 10 /usr/bin/time -l /opt/homebrew/bin/python3 -I -B compute.py > output.txt (time report: seats/c3a/RA-108b.time) · date -u: Mon Nov 23 10:34:09 UTC 2026
+RA-108b implementation A -- method 1 (the pair's counts, first implementation, re-run)
+python 3.14.4
+
+[1] reused files, digests
+  pair/zphi.py       ded2f4604e62516af5d100ec125270f13e2eb1c93c5f294e5330d063e0d1d906 == source
+  pair/census.py     02372dc6639460c0fd05bc3b4fd5d4497ecb7431eca31289568b7fa49bd31ff9 == source
+  pair/survivors.py  e4396d4232e53d48cf78f75fd88d74f9bd81200702d9148b8c51e89cc1f665ee == source
+
+[2] re-running the pair's programs (outputs in ./run/)
+  census.py     exit 0, 10.1 s
+  survivors.py  exit 0, 14.4 s
+
+[3] SL(2, F4): order and trace of all elements (F4 = {0, 1, w, w^2}, w^2 = w + 1; code x + 2y for x + y*w)
+  order 1: {'0': 1}
+  order 2: {'0': 15}
+  order 3: {'1': 20}
+  order 5: {'w': 12, 'w^2': 12}
+  |SL(2,F4)| = 60 (= PSL, since -1 = 1); order counts [1, 15, 20, 24] (A_5: 1, 15, 20, 24)
+  R^a mod 2, a = 1..4: orders [5, 5, 5, 5] (so the four non-integer rotation traces do not satisfy (11.4))
+
+[4] internal cross-check: a second engine (pure-Python DFS, big ints, pair/zphi.py) over all k <= 12
+  22369620 products, 23.3 s; distinct values with rot 182474; non-integer 182471; non-integer with y even 68758
+  census.py: non-integer (without rot) 182467, from >=1 passing class 68758, from all-passing classes 68758, values with both passing and failing words 0; (order != 5 <=> y even) violations over 22369620 sequences: 0
+
+[5] survivors.py (k <= 8, every sequence)
+  p=2   sequences 87380, pass (y = 0 mod p) 31460, violations of the order-stratum equivalence 0
+  p=3   sequences 87380, pass (y = 0 mod p) 52388, violations of the order-stratum equivalence 0
+  p=7   sequences 87380, pass (y = 0 mod p) 12944, violations of the order-stratum equivalence 0
+  p=13  sequences 87380, pass (y = 0 mod p) 6766, violations of the order-stratum equivalence 0
+  p=17  sequences 87380, pass (y = 0 mod p) 5120, violations of the order-stratum equivalence 0
+  p=2              y divisible by 2     sequences 31444  classes 4382  values 859
+  p=2,3            y divisible by 6     sequences 18966  classes 2635  values 440
+  p=2,3,7          y divisible by 42    sequences 3196   classes 437   values 54
+  p=2,3,7,13       y divisible by 546   sequences 32     classes 4     values 1
+  p=2,3,7,13,17    y divisible by 9282  sequences 0      classes 0     values 0
+  survivor class (1, 3, 2, 2, 2, 4, 2, 3)  trace (674, 1092) = 2440.893116  y = 1092 != 0  y = 2 * 2 * 3 * 7 * 13
+  survivor class (1, 3, 2, 4, 2, 2, 2, 3)  trace (674, 1092) = 2440.893116  y = 1092 != 0  y = 2 * 2 * 3 * 7 * 13
+  survivor class (1, 3, 2, 4, 2, 3, 3, 3)  trace (674, 1092) = 2440.893116  y = 1092 != 0  y = 2 * 2 * 3 * 7 * 13
+  survivor class (1, 3, 3, 3, 2, 4, 2, 3)  trace (674, 1092) = 2440.893116  y = 1092 != 0  y = 2 * 2 * 3 * 7 * 13
+  cross-check of the class/sequence count: distinct rotations per survivor class [8, 8, 8, 8], sum 32 = sequences 32 : equal
+
+[6] the printed values beside the computed ones
+  (11.4) stratum: orders 1,2 <-> tr 0; 3 <-> 1; 5 <-> w, w^2   printed: as stated          computed: all 60 elements agree              REPRODUCES
+  distinct non-integer trace values, depth 12 (+ rot, Rem 5.7) printed: 182,471            computed: 182,471                            REPRODUCES  -- without the 4 non-integer rotation traces: 182,467
+  of which arising from classes satisfying (11.4)              printed: 68,758             computed: 68,758                             REPRODUCES  -- '>=1 passing' = 'all passing' = 68,758
+  the four congruences narrow without emptying (k <= 8)        printed: not emptied        computed: not emptied                        REPRODUCES
+  classes of syllable length <= 8 passing all four             printed: 32 classes         computed: 4 classes (32 sequences, 1 value)  DIFFERS  -- 32 is the SEQUENCE count; W-F1a/W-F1b (CC-A1 §3) name it
+  each survivor removed by exact arithmetic in Z[phi] (y != 0) printed: yes                computed: yes: y = [1092]                    REPRODUCES
+  (extension, App. A.3 l. 3942's population: sequences of syllable count <= 8 = 87,380)
+
+RA-108b impl-a: 6 values · 5 reproduce · 1 differ · 0 undetermined
+wall-clock seconds: 47.8

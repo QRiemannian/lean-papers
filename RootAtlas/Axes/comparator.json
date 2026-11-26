@@ -1,0 +1,17 @@
+{
+    "challenge_module": "RootAtlas.Axes.Challenge",
+    "solution_module": "RootAtlas.Axes.Solution",
+    "theorem_names": [
+        "RootAtlas.Axes.ra_055a_TST",
+        "RootAtlas.Axes.ra_056_closest_approach",
+        "RootAtlas.Axes.ra_056_cosh_chain",
+        "RootAtlas.Axes.ra_079_A",
+        "RootAtlas.Axes.ra_079_i",
+        "RootAtlas.Axes.ra_079_ii",
+        "RootAtlas.Axes.ra_079_iii",
+        "RootAtlas.Axes.ra_079_v",
+        "RootAtlas.Axes.ra_112a_home_point"
+    ],
+    "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+    "enable_nanoda": false
+}

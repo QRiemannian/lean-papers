@@ -92,9 +92,9 @@ If (a) does not land tonight, what a coder CAN land: steps 1–3 (b, c, the 61c 
 - **RZ-61c:** nothing in its statement; only the cross-unit chi5 equation and where its proof lives.
 
 ## Working files (scratch, `<scratchpad>/u10/`; a later stage may read them)
-- `/private/tmp/claude-501/-Users-qriemannian-Claude-projects-Orchestrator/1cbfdf96-4d96-4fe9-8752-12649b31135b/scratchpad/u10/rz-p23-25.txt` — the served pages 23–25 by `pdftotext -layout`.
-- `/private/tmp/claude-501/-Users-qriemannian-Claude-projects-Orchestrator/1cbfdf96-4d96-4fe9-8752-12649b31135b/scratchpad/u10/check_rz58.py` + `check_rz58.out` — the 40-digit value, the three independent formulas, the Kronecker/Legendre agreement on [−2000, 2000].
-- `/private/tmp/claude-501/-Users-qriemannian-Claude-projects-Orchestrator/1cbfdf96-4d96-4fe9-8752-12649b31135b/scratchpad/u10/namecheck.sh` — the sitting-71 name-check form as a script.
+- `<scratchpad>/u10/rz-p23-25.txt` — the served pages 23–25 by `pdftotext -layout`.
+- `<scratchpad>/u10/check_rz58.py` + `check_rz58.out` — the 40-digit value, the three independent formulas, the Kronecker/Legendre agreement on [−2000, 2000].
+- `<scratchpad>/u10/namecheck.sh` — the sitting-71 name-check form as a script.
 
 No git run, no web, no Lean compiled, nothing under the lab's non-public research trees read.
 

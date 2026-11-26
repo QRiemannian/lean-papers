@@ -1,0 +1,22 @@
+-- RootAtlas: index of the Palomar units of the Root Atlas paper (one import per unit; maintained by the orchestrator)
+import RootAtlas.Axes.Challenge
+import RootAtlas.AxisStabilizer.Challenge
+import RootAtlas.Cyclotomic.Challenge
+import RootAtlas.Descent.Challenge
+import RootAtlas.EvenStages.Challenge
+import RootAtlas.Floors.Challenge
+import RootAtlas.Generation.Challenge
+import RootAtlas.Golden.Challenge
+import RootAtlas.LevelLaw.Challenge
+import RootAtlas.Necklace.Challenge
+import RootAtlas.Parabolic.Challenge
+import RootAtlas.QuadInt.Challenge
+import RootAtlas.Realization.Challenge
+import RootAtlas.Reciprocity.Challenge
+import RootAtlas.Reduction.Challenge
+import RootAtlas.Surds.Challenge
+import RootAtlas.FixedPoints.Challenge
+import RootAtlas.CorrectedSystole.Challenge
+import RootAtlas.CorrectedMinimizers.Challenge
+import RootAtlas.CorrectedCosets.Challenge
+import RootAtlas.CorrectedRemarks.Challenge

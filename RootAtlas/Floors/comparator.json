@@ -1,0 +1,32 @@
+{
+    "challenge_module": "RootAtlas.Floors.Challenge",
+    "solution_module": "RootAtlas.Floors.Solution",
+    "theorem_names": [
+        "RootAtlas.Floors.ra_002a_two_cosets",
+        "RootAtlas.Floors.ra_002a_trace_grading",
+        "RootAtlas.Floors.ra_015a_trace_set",
+        "RootAtlas.Floors.ra_015a_first_rung",
+        "RootAtlas.Floors.ra_015a_second_rung",
+        "RootAtlas.Floors.ra_020_factorisation",
+        "RootAtlas.Floors.ra_020_fricke_square_root",
+        "RootAtlas.Floors.ra_024_kernel_forty",
+        "RootAtlas.Floors.ra_024_two_floor",
+        "RootAtlas.Floors.ra_035_rungs",
+        "RootAtlas.Floors.ra_035_threshold",
+        "RootAtlas.Floors.ra_035_order",
+        "RootAtlas.Floors.ra_035_order_level_one",
+        "RootAtlas.Floors.ra_035_hyperbolic_case",
+        "RootAtlas.Floors.ra_036_two_progressions",
+        "RootAtlas.Floors.ra_037_level_two",
+        "RootAtlas.Floors.ra_037_level_three",
+        "RootAtlas.Floors.ra_037_level_five",
+        "RootAtlas.Floors.ra_045_odd_prime",
+        "RootAtlas.Floors.ra_045_level_two",
+        "RootAtlas.Floors.ra_052b_floor_systole",
+        "RootAtlas.Floors.ra_058_setup",
+        "RootAtlas.Floors.ra_058_doubling_law",
+        "RootAtlas.Floors.ra_066a_floor_systole"
+    ],
+    "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+    "enable_nanoda": false
+}

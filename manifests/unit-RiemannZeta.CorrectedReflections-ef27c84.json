@@ -1,0 +1,111 @@
+{
+  "clock": "2026-10-29T19:26:36Z",
+  "commit": "ef27c84",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_rev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "lake_build_seconds": null,
+  "checks": [
+    {
+      "check": "no_sorry_no_axiom",
+      "status": "PASS",
+      "detail": "2 .lean files scanned"
+    },
+    {
+      "check": "axioms",
+      "status": "PASS",
+      "detail": "1 Solution module(s), 8 theorem(s), all within {propext Classical.choice Quot.sound}"
+    },
+    {
+      "check": "comparator",
+      "status": "PASS",
+      "detail": "1 unit(s) okay (landrun: /Users/qriemannian/Claude/projects/comparator/scripts/fake-landrun.sh)"
+    },
+    {
+      "check": "challenge_digest",
+      "status": "PASS",
+      "detail": "1 Challenge.lean digest(s) equal the signed statement_sha256"
+    },
+    {
+      "check": "retired_names",
+      "status": "PASS",
+      "detail": "0 hits for the four retired names"
+    }
+  ],
+  "axioms": [
+    {
+      "module": "RiemannZeta.CorrectedReflections.Solution",
+      "theorem": "RiemannZeta.CorrectedReflections.aux_flip",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RiemannZeta.CorrectedReflections.Solution",
+      "theorem": "RiemannZeta.CorrectedReflections.rz_N2b_reflections_anti_automorphism._simp_1_1",
+      "axioms": []
+    },
+    {
+      "module": "RiemannZeta.CorrectedReflections.Solution",
+      "theorem": "RiemannZeta.CorrectedReflections.rz_N2b_reflections_sign_up_to_order",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RiemannZeta.CorrectedReflections.Solution",
+      "theorem": "RiemannZeta.CorrectedReflections.rz_N2b_reflections_sign_up_to_order._simp_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RiemannZeta.CorrectedReflections.Solution",
+      "theorem": "RiemannZeta.CorrectedReflections.rz_N2b_reflections_anti_automorphism._simp_1_3",
+      "axioms": []
+    },
+    {
+      "module": "RiemannZeta.CorrectedReflections.Solution",
+      "theorem": "RiemannZeta.CorrectedReflections.rz_N2b_reflections_anti_automorphism",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RiemannZeta.CorrectedReflections.Solution",
+      "theorem": "RiemannZeta.CorrectedReflections.rz_N2b_reflections_anti_automorphism._simp_1_2",
+      "axioms": []
+    },
+    {
+      "module": "RiemannZeta.CorrectedReflections.Solution",
+      "theorem": "RiemannZeta.CorrectedReflections.rz_N2b_reflections_anti_automorphism._simp_1_4",
+      "axioms": [
+        "propext"
+      ]
+    }
+  ],
+  "challenge_digests": [
+    {
+      "unit": "./RiemannZeta/CorrectedReflections",
+      "sha256": "b6fb5ea6f8999345bc5115b48366496338b34661b774bed2d9514fc46e9615f5",
+      "signed": "b6fb5ea6f8999345bc5115b48366496338b34661b774bed2d9514fc46e9615f5"
+    }
+  ],
+  "file_hashes": {
+    "./RiemannZeta/CorrectedReflections/Challenge.lean": "b6fb5ea6f8999345bc5115b48366496338b34661b774bed2d9514fc46e9615f5",
+    "./RiemannZeta/CorrectedReflections/Solution.lean": "efc6df016c3abbfd18316e9c2366c73543a0125c4e0b53b921c916726242e1dc",
+    "./RiemannZeta/CorrectedReflections/comparator.json": "fe13ef534f2d91d03026fda8a86b584037f904c6f8168ca1df33b1ae1af51917",
+    "./RiemannZeta/CorrectedReflections/formalization.yaml": "b3a82c36bf026f9f26ef4e72de684b4e97c0976633090c05f00161c2d45534d3"
+  },
+  "verdict": "PASS",
+  "mode": "unit",
+  "unit": "RiemannZeta/CorrectedReflections",
+  "arms": "no_sorry_no_axiom axioms comparator challenge_digest retired_names (no lake build)"
+}

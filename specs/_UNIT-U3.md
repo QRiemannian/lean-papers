@@ -2,7 +2,7 @@
 
 - Seat: M (statement author), Opus, dispatched by Orchestrator A, 2026-10-28. Brief: `Orchestrator/Chat-Design/cc-handoff/projects/reputation-play/lean-scoping/seats/M-U3-2026-10-28.md`.
 - Authority read: RZ served PDF, sha256 `2d5287e7bd039434cfa14324ddb329b745f45aa9649f278fd53252d70f533e54` (re-hashed at the start of this seat), `pdftotext -layout` at PDF p08, p09, p10, p11, p12, p14, p19, p24, p25 and the whole text for the χ(s) search. Page convention: PDF index, cover = p01, printed folio = page − 1.
-- Mathlib pin: `db584cd6d46c92f209a44c0f1c829460d327499d` (`lake-manifest.json`). Every name below was grepped with `/usr/bin/grep -rn` under `~/Claude/projects/lean-papers/.lake/packages/mathlib/Mathlib/`; file:line is recorded in each spec.
+- Mathlib pin: `db584cd6d46c92f209a44c0f1c829460d327499d` (`lake-manifest.json`). Every name below was grepped with `/usr/bin/grep -rn` under `<repo>/.lake/packages/mathlib/Mathlib/`; file:line is recorded in each spec.
 - No git, no web, no Lean compiled; nothing under the lab's non-public research trees read.
 - Summary clock: 2026-10-28T17:12:39Z
 

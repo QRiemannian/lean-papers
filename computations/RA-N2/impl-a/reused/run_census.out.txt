@@ -1,0 +1,12 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-N2/impl-a/reused && nice -n 10 /opt/homebrew/bin/python3 -I run_census.py
+# date -u: Mon Nov 23 10:43:46 UTC 2026
+G4 q=4 K=8 words=9840 maxabs=1154,577
+  distinct signed traces: 332
+  distinct up to sign: 294
+G6 q=6 K=7 words=97655 maxabs=10084,5042
+  distinct signed traces: 2120
+  distinct up to sign: 1928
+G5 q=5 K=9 words=349524 maxabs=4680,7578
+  distinct signed traces: 6136
+  distinct up to sign: 5829
+# wall-clock seconds: 0.11

@@ -1,0 +1,55 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-107/impl-b && nice -n 10 /opt/homebrew/bin/python3 -I -B compute.py · date -u: 2026-11-23T10:31:18Z
+RA-107 implementation B  (exact Z[phi]; instrument = No1-G5 phase-0 impl-b)
+python 3.14.4
+
+census k <= 12: 22369620 sequences, det == 1 asserted at every node, 25.6 s
+  cumulative k <= 10: 19685 non-integer values; min distance 10946-6765φ = 6.610696e-5; attained by 2: ['4179+6765φ', '4183+6765φ']; witnesses ['(1,2,2,2,2,3,3,4,2,2)', '(1,2,2,2,2,3,3,4,3,3)']
+      up to sign the attaining set is ['4179+6765φ', '4183+6765φ']
+  exactly k = 10: 14635 non-integer values; min distance 10946-6765φ = 6.610696e-5; attained by 2: ['4179+6765φ', '4183+6765φ']; witnesses ['(1,2,2,2,2,3,3,4,2,2)', '(1,2,2,2,2,3,3,4,3,3)']
+      up to sign the attaining set is ['4179+6765φ', '4183+6765φ']
+  cumulative k <= 12: 182467 non-integer values; min distance 196418-121393φ = 3.684015e-6; attained by 2: ['75023+121393φ', '75027+121393φ']; witnesses ['(1,3,2,2,3,2,2,2,3,3,2,3)', '(1,3,2,2,3,3,3,2,3,3,2,3)']
+      up to sign the attaining set is ['75023+121393φ', '75027+121393φ']
+  exactly k = 12: 139268 non-integer values; min distance 196418-121393φ = 3.684015e-6; attained by 2: ['75023+121393φ', '75027+121393φ']; witnesses ['(1,3,2,2,3,2,2,2,3,3,2,3)', '(1,3,2,2,3,3,3,2,3,3,2,3)']
+      up to sign the attaining set is ['75023+121393φ', '75027+121393φ']
+  cross-check: the exact minimiser set equals the 50-digit-decimal minimiser set at all four scopes: PASS
+
+== depth 12 (l. 3462-3463) ==
+  [REPRODUCES] 75023 + 121393 phi is a realized non-integer trace at minimal distance to Z, depth 12
+      printed:  75023 + 121393 phi
+      computed: yes; min distance 196418-121393φ = phi^-26: True
+  [DIFFERS] 'the' nearest: the minimiser is unique at depth 12
+      printed:  one value (definite article)
+      computed: 2 values tie: ['75023+121393φ', '75027+121393φ']
+  [REPRODUCES] decimal (rule: rounded to the printed 7 decimals)
+      printed:  271440.9999963...
+      computed: 271440.99999631598530809941 -> 271440.9999963
+  [REPRODUCES] phi-coefficient is F_26
+      printed:  F_26
+      computed: y = 121393, F_26 = 121393
+
+== depth 10 (l. 3463-3464) ==
+  [REPRODUCES] 4179 + 6765 phi is a realized non-integer trace at minimal distance to Z, depth 10
+      printed:  4179 + 6765 phi
+      computed: yes; min distance 10946-6765φ = phi^-20: True
+  [DIFFERS] 'it is': the minimiser is unique at depth 10
+      printed:  one value
+      computed: 2 values tie: ['4179+6765φ', '4183+6765φ']
+  [REPRODUCES] decimal (rule: rounded to the printed 6 decimals)
+      printed:  15124.999934...
+      computed: 15124.99993389303864810403 -> 15124.999934
+  [REPRODUCES] coefficient is F_20
+      printed:  F_20
+      computed: y = 6765, F_20 = 6765
+
+== 'the near misses generally are the convergents of phi' (l. 3464-3465) ==
+  the 20 distinct |y| nearest to Z at depth <= 12 (Fibonacci = a convergent denominator of phi):
+    [(121393, 'F'), (75025, 'F'), (46368, 'F'), (28657, 'F'), (17711, 'F'), (185472, '-'), (10946, 'F'), (39603, '-'), (6765, 'F'), (53133, '-'), (21892, '-'), (24476, '-'), (4181, 'F'), (42187, '-'), (88555, '-'), (13530, '-'), (15127, '-'), (31241, '-'), (2584, 'F'), (72441, '-')]
+  per cumulative depth K, the |y| of the minimisers and whether Fibonacci: [(1, [2], True), (2, [3], True), (3, [8], True), (4, [21], True), (5, [34], True), (6, [89], True), (7, [754], False), (8, [987], True), (9, [987], True), (10, [6765], True), (11, [10946], True), (12, [121393], True)]
+  [NOT DETERMINED (qualitative: 'generally' carries no count; the data are printed beside)] the near misses generally are the convergents of phi
+      printed:  generally (no count printed)
+      computed: the minimiser at every depth K = 1..12 has Fibonacci |y|: False; of the 10 / 20 nearest distinct |y| at depth <= 12, 7 / 9 are Fibonacci
+
+RA-107 impl-b: 9 values · 6 reproduce · 2 differ · 1 undetermined
+runtime (in-program): 26.8 s
+# exit status: 0
+# wall-clock seconds: 26.8

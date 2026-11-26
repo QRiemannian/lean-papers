@@ -2,7 +2,7 @@
 
 - seat: M (statement author), FAN-OUT-PLAN-v1 §4 step 2; brief `Orchestrator/Chat-Design/cc-handoff/projects/reputation-play/lean-scoping/seats/M-U5-2026-10-28.md`
 - authority: RZ served PDF, sha256 `2d5287e7bd039434cfa14324ddb329b745f45aa9649f278fd53252d70f533e54` (re-checked with `shasum -a 256` at the seat's opening); loci read by `pdftotext -layout` at PDF pages p09 (§3, relations (3.2)–(3.5)) and p31–p33 (§13 read whole: §13.1–§13.5)
-- mathlib pin: `db584cd6d46c92f209a44c0f1c829460d327499d` (lake-manifest `rev`); every name below found by `/usr/bin/grep -rn` under `~/Claude/projects/lean-papers/.lake/packages/mathlib/Mathlib/`
+- mathlib pin: `db584cd6d46c92f209a44c0f1c829460d327499d` (lake-manifest `rev`); every name below found by `/usr/bin/grep -rn` under `<repo>/.lake/packages/mathlib/Mathlib/`
 - seat opened 2026-10-28T17:12:29Z; first artefact (`RZ-80.md`) 17:19:51Z; summary clock 2026-10-28T17:22:26Z
 - no git, no web, no Lean compiled, nothing under the lab's non-public research trees read
 - **Q7 held:** no spec exports the operator algebra as a `structure` or `class`; the relations appear only as hypotheses (RZ-80: (3.2) alone; RZ-81: all six). RZ-18 is NOT A TARGET and has no spec. The one local `def` (RZ-82a's `symmTraceless2`, the symmetric traceless 2 × 2 matrices) is a mathlib-level submodule, not the algebra.

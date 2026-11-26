@@ -1,0 +1,19 @@
+{
+ "counts": {
+  "cum k<=12": {
+   "distinct_noninteger_values": 182467,
+   "noninteger_values_failing": 113709,
+   "noninteger_values_from_at_least_one_passing_class": 68758,
+   "noninteger_values_from_classes_all_passing": 68758,
+   "values_with_both_passing_and_failing_classes": 0
+  },
+  "k=12": {
+   "distinct_noninteger_values": 139268,
+   "noninteger_values_failing": 111576,
+   "noninteger_values_from_at_least_one_passing_class": 27692,
+   "noninteger_values_from_classes_all_passing": 27692,
+   "values_with_both_passing_and_failing_classes": 0
+  }
+ },
+ "definition": "distinct non-integer trace values arising from >=1 class passing (11.4) [order != 5], and from classes that all pass"
+}

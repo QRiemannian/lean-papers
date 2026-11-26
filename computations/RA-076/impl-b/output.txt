@@ -1,0 +1,27 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-076/impl-b && nice -n 10 /opt/homebrew/bin/python3 -I compute.py   |   date -u: Mon Nov 23 10:35:45 UTC 2026
+RA-076 implementation B  (method 2: the two-squares criterion of Thm 7.4, by factorisation)
+python 3.14.4
+
+threading traces 3 <= t <= 200 (33): [3, 6, 7, 11, 15, 18, 27, 34, 38, 39, 43, 47, 51, 63, 66, 70, 83, 87, 99, 102, 111, 115, 119, 123, 146, 147, 151, 155, 162, 171, 183, 195, 198]
+cross-check: the factorisation criterion agrees with r2(q) > 0 at all 198 traces; q is never a square
+t - 2 a square: [3, 6, 11, 18, 27, 38, 51, 66, 83, 102, 123, 146, 171, 198]
+t + 2 a square: [7, 34, 47, 119]
+neither       : [15, 39, 43, 63, 70, 87, 99, 111, 115, 147, 151, 155, 162, 183, 195]
+(every t = u^2 + 2 <= 200 threads: True; every t + 2 square in range: [7, 14, 23, 34, 47, 62, 79, 98, 119, 142, 167, 194], threading among them: [7, 34, 47, 119])
+
+Proposition 7.6 and its Verification, printed beside computed:
+  threading traces over 3 <= t <= 200                        printed: 33                           computed: 33                           REPRODUCES
+  class "t - 2 a square": count                              printed: 14                           computed: 14                           REPRODUCES
+  class "t - 2 a square": first members                      printed: 3, 6, 11, 18, 27, 38, 51, ... computed: 3, 6, 11, 18, 27, 38, 51, ... REPRODUCES
+  class "t + 2 a square": count                              printed: 4                            computed: 4                            REPRODUCES
+  class "t + 2 a square": members                            printed: 7, 34, 47, 119               computed: 7, 34, 47, 119               REPRODUCES
+  class "neither": count                                     printed: 15                           computed: 15                           REPRODUCES
+  class "neither": first members                             printed: 15, 39, 43, 63, 70, 87, ...  computed: 15, 39, 43, 63, 70, 87, ...  REPRODUCES
+  the two families combined                                  printed: 18                           computed: 18                           REPRODUCES
+  "neither" is the largest of the three classes              printed: largest                      computed: largest                      REPRODUCES
+  control 3 <= t <= 40: the threading set                    printed: {3,6,7,11,15,18,27,34,38,39} computed: {3,6,7,11,15,18,27,34,38,39} REPRODUCES
+  inside 3 <= t <= 40: threading traces                      printed: 10                           computed: 10                           REPRODUCES
+  inside 3 <= t <= 40: of them in the two families           printed: 8                            computed: 8                            REPRODUCES
+
+RA-076 impl-b: 12 values · 12 reproduce · 0 differ · 0 undetermined
+# exit status 0   |   wall-clock seconds: 0.063

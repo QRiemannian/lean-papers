@@ -1,0 +1,342 @@
+{
+  "clock": "2026-11-24T13:55:06Z",
+  "commit": "813e4a1",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_rev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "lake_build_seconds": 4.9,
+  "checks": [
+    {
+      "check": "lake_build",
+      "status": "PASS",
+      "detail": "exit 0 on 2 target(s) (the unit's modules by name) in 4.9s"
+    },
+    {
+      "check": "no_sorry_no_axiom",
+      "status": "PASS",
+      "detail": "2 .lean files scanned"
+    },
+    {
+      "check": "axioms",
+      "status": "PASS",
+      "detail": "1 Solution module(s), 31 theorem(s), all within {propext Classical.choice Quot.sound}"
+    },
+    {
+      "check": "comparator",
+      "status": "PASS",
+      "detail": "1 unit(s) okay (landrun: /Users/qriemannian/Claude/projects/comparator/scripts/fake-landrun.sh)"
+    },
+    {
+      "check": "challenge_digest",
+      "status": "PASS",
+      "detail": "1 Challenge.lean digest(s) equal the signed statement_sha256"
+    },
+    {
+      "check": "retired_names",
+      "status": "PASS",
+      "detail": "0 hits for the four retired names"
+    }
+  ],
+  "build_targets": [
+    {
+      "target": "RootAtlas.CorrectedRemarks.Challenge",
+      "exit": 0
+    },
+    {
+      "target": "RootAtlas.CorrectedRemarks.Solution",
+      "exit": 0
+    }
+  ],
+  "axioms": [
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.crm_const_word._simp_1_3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.crm_word_rep",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.ra_046_rem_ce_p2_reals",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.ra_085a_exact_ce_four_phi",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.crm_const_word._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.crm_const_word",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.ra_050a_attr_ce_constant_words._simp_1_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.ra_046_rem_ce_int_side_ge_three._proof_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.crm_gamma0_two_ge_four._proof_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.crm_two_sign",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.ra_050a_attr_ce_elliptic_S",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.crm_gamma0_two_even",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.ra_046_rem_ce_int_side_ge_three",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.T.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.crm_gamma0_two_ge_four._proof_1_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.crm_const_word._simp_1_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.ra_046_rem_ce_int_side_ge_three._proof_1_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.crm_gamma0_two_ge_four",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.ra_046_rem_ce_parity_margin",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.R.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.crm_R",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.crm_powA",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.S.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.ra_046_rem_ce_p3_real",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.crm_RS",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.ra_050a_attr_ce_constant_words",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.crm_map_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.crm_R4S",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.ra_050a_attr_ce_constant_words._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.word.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedRemarks.Solution",
+      "theorem": "RootAtlas.CorrectedRemarks.crm_powB",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "challenge_digests": [
+    {
+      "unit": "./RootAtlas/CorrectedRemarks",
+      "sha256": "bc9a3c8d42cec16b0d314b0e1c7603d35451a01e30b6debf3c6d122989563f69",
+      "signed": "bc9a3c8d42cec16b0d314b0e1c7603d35451a01e30b6debf3c6d122989563f69"
+    }
+  ],
+  "file_hashes": {
+    "./RootAtlas/CorrectedRemarks/Challenge.lean": "bc9a3c8d42cec16b0d314b0e1c7603d35451a01e30b6debf3c6d122989563f69",
+    "./RootAtlas/CorrectedRemarks/Solution.lean": "8ebd9003696e874af19c74eb6c685b43127acda654d3034c592ef58243e6f3c9",
+    "./RootAtlas/CorrectedRemarks/comparator.json": "0d6f59d563135b2b44da497cebbb85fb1fe89648e2cff71f2d9713e62e715b1c",
+    "./RootAtlas/CorrectedRemarks/formalization.yaml": "093c086f6ecc45d65f927324a6bb83f9981ababa2026837dc796076b1da4087b"
+  },
+  "verdict": "PASS",
+  "mode": "unit",
+  "unit": "RootAtlas/CorrectedRemarks",
+  "arms": "lake_build no_sorry_no_axiom axioms comparator challenge_digest retired_names (lake build: the unit's Challenge and Solution modules by name)"
+}

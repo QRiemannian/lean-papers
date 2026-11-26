@@ -1,7 +1,7 @@
 # V₃ — post-proof fidelity, L:MS-32b revisit (unit U8, `ModularSurface/Now`) — the wall's word 3
 
 - opened: 2026-10-28T22:41:05Z (`date -u`) · own-words claim written: ≈22:42Z, before any Lean, spec or BUILD-LOG was opened · seat V₃, row-independent, fresh context (never M, V₁, V₂ or the prover)
-- served PDF: `~/Claude/projects/qriemannian-site/public/pdfs/modular-surface-characterization.pdf`, sha256 `b4841489ec6bea619f8d5525ce4c788b86e0109e51d6e9d2cb252690f5b13af5` — **MATCH** (22:41:05Z)
+- served PDF: `https://qriemannian.ai/pdfs/modular-surface-characterization.pdf`, sha256 `b4841489ec6bea619f8d5525ce4c788b86e0109e51d6e9d2cb252690f5b13af5` — **MATCH** (22:41:05Z)
 - pages read with `pdftotext -layout` (cover = p01, folio = page − 1): §3.4 whole, from its heading on PDF p12 (folio 11) to its close on PDF p13 (folio 12), with the §4 opening on p13–p14 as the end marker. The sentence under review is on PDF p13 (folio 12), paragraph "The one theorem-shaped content the certificate does carry."
 - mathlib pin `db584cd6d46c92f209a44c0f1c829460d327499d`, Lean `leanprover/lean4:v4.33.0`; repo HEAD at open `fbcb937`
 
@@ -74,7 +74,7 @@ None.
 
 **V3-CLEAN.** `ms_32b_certificate_max_fields` is true for the paper's reason at the paper's strength: 5 is the least discriminant of a real quadratic field (Lean's signed discriminant, positive on the whole range by `sign_discr`; 4 excluded by the δ arithmetic), and g = 1/(π√d) is antitone on d > 0. The attainment is a genuine ℚ(√5) at `Type` with discriminant 5. No junk value, vacuous hypothesis, degenerate witness or convention mismatch carries either conjunct.
 
-Scratch: `/private/tmp/claude-501/-Users-qriemannian-Claude-projects-Orchestrator/1cbfdf96-4d96-4fe9-8752-12649b31135b/scratchpad/v3-ms32b/` (`00-own-words.md`, `p12-13.txt`, `axioms.lean`/`axioms.out`, `guards.py`/`guards.out`, `cmp.py`/`cmp.out`, `u9_delta.txt`/`u8_delta.txt`).
+Scratch: `<scratchpad>/v3-ms32b/` (`00-own-words.md`, `p12-13.txt`, `axioms.lean`/`axioms.out`, `guards.py`/`guards.out`, `cmp.py`/`cmp.out`, `u9_delta.txt`/`u8_delta.txt`).
 
 *We read the proof for its reason, and the reason is the paper's. We hand the row to the gate together.*
 

@@ -1,0 +1,29 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-027/impl-a && nice -n 10 /opt/homebrew/bin/python3 -I -B compute.py   # date -u: Mon Nov 23 10:38:10 UTC 2026
+RA-027 implementation A -- Example 3.7 by the reduced-form cycles of discriminant 32
+python 3.14.4
+
+  (3.33) t + 2                                     printed 8            computed 8            REPRODUCES
+  (3.33) p                                         printed 2            computed 2            REPRODUCES
+  (3.33) n                                         printed 2            computed 2            REPRODUCES
+  the cycles of reduced forms of discriminant 32:
+    class 0: [(-4, 4, 1), (1, 4, -4)]  content 1
+    class 1: [(-2, 4, 2), (2, 4, -2)]  content 2
+    class 2: [(-1, 4, 4), (4, 4, -1)]  content 1
+  number of classes of discriminant 32             printed 3            computed 3            REPRODUCES
+  (-4, 4, 1): reduced, discriminant 32             printed True         computed True         REPRODUCES
+  (-4, 4, 1): content                              printed 1            computed 1            REPRODUCES
+  (-4, 4, 1): descends from Gamma_0(2)+ (n | content) printed no           computed no           REPRODUCES
+  (-2, 4, 2): reduced, discriminant 32             printed True         computed True         REPRODUCES
+  (-2, 4, 2): content                              printed 2            computed 2            REPRODUCES
+  (-2, 4, 2): descends from Gamma_0(2)+ (n | content) printed yes          computed yes          REPRODUCES
+      Thm 3.6 (b) construction: (a,b,c,d) = (1, 1, 1, 1), N = (1/sqrt2)[[2,1],[2,2]], N^2 = ((3, 2), (4, 3)), fixed form (4, 0, -2) -> class 1
+  (-1, 4, 4): reduced, discriminant 32             printed True         computed True         REPRODUCES
+  (-1, 4, 4): content                              printed 1            computed 1            REPRODUCES
+  (-1, 4, 4): descends from Gamma_0(2)+ (n | content) printed no           computed no           REPRODUCES
+  the three printed forms are three different classes printed True         computed True         REPRODUCES
+  exactly one content is even                      printed 1            computed 1            REPRODUCES
+  exactly one class descends                       printed 1            computed 1            REPRODUCES
+  (-2,4,2) is symmetric (A = -C) and is that class printed True         computed True         REPRODUCES
+RA-027 impl-a: 17 values · 17 reproduce · 0 differ · 0 undetermined
+runtime: 0.000 s
+wall-clock seconds: 0.034

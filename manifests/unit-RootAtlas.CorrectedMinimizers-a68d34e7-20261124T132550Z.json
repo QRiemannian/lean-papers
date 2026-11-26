@@ -1,0 +1,517 @@
+{
+  "clock": "2026-11-24T13:25:50Z",
+  "commit": "6b19e67",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_rev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "lake_build_seconds": 5.11,
+  "checks": [
+    {
+      "check": "lake_build",
+      "status": "PASS",
+      "detail": "exit 0 on 2 target(s) (the unit's modules by name) in 5.11s"
+    },
+    {
+      "check": "no_sorry_no_axiom",
+      "status": "PASS",
+      "detail": "2 .lean files scanned"
+    },
+    {
+      "check": "axioms",
+      "status": "PASS",
+      "detail": "1 Solution module(s), 53 theorem(s), all within {propext Classical.choice Quot.sound}"
+    },
+    {
+      "check": "comparator",
+      "status": "PASS",
+      "detail": "1 unit(s) okay (landrun: /Users/qriemannian/Claude/projects/comparator/scripts/fake-landrun.sh)"
+    },
+    {
+      "check": "challenge_digest",
+      "status": "PASS",
+      "detail": "1 Challenge.lean digest(s) equal the signed statement_sha256"
+    },
+    {
+      "check": "retired_names",
+      "status": "PASS",
+      "detail": "0 hits for the four retired names"
+    }
+  ],
+  "build_targets": [
+    {
+      "target": "RootAtlas.CorrectedMinimizers.Challenge",
+      "exit": 0
+    },
+    {
+      "target": "RootAtlas.CorrectedMinimizers.Solution",
+      "exit": 0
+    }
+  ],
+  "axioms": [
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.ra_048a_min_ce_ge3._proof_1_8",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.ra_048a_min_ce_inverse",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.T.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.ra_048a_min_ce_ge3._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.ra_048a_min_ce_ge3._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.ra_048a_min_ce_ge3._proof_1_11",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.ra_048a_min_ce_inverse._abel_1_5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "_private.RootAtlas.CorrectedMinimizers.Solution.0.RootAtlas.CorrectedMinimizers.ra_aux_ntr_const",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "_private.RootAtlas.CorrectedMinimizers.Solution.0.RootAtlas.CorrectedMinimizers.ra_aux_unitS._proof_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.S.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.ra_048a_min_ce_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "_private.RootAtlas.CorrectedMinimizers.Solution.0.RootAtlas.CorrectedMinimizers.ra_aux_rho_R",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "_private.RootAtlas.CorrectedMinimizers.Solution.0.RootAtlas.CorrectedMinimizers.ra_aux_rho_S",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "_private.RootAtlas.CorrectedMinimizers.Solution.0.RootAtlas.CorrectedMinimizers.ra_aux_rho_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.R.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.ra_048a_min_ce_two",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "_private.RootAtlas.CorrectedMinimizers.Solution.0.RootAtlas.CorrectedMinimizers.ra_aux_SS",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "_private.RootAtlas.CorrectedMinimizers.Solution.0.RootAtlas.CorrectedMinimizers.ra_aux_rho_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "_private.RootAtlas.CorrectedMinimizers.Solution.0.RootAtlas.CorrectedMinimizers.ra_aux_word_inv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "_private.RootAtlas.CorrectedMinimizers.Solution.0.RootAtlas.CorrectedMinimizers.ra_aux_iota._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "_private.RootAtlas.CorrectedMinimizers.Solution.0.RootAtlas.CorrectedMinimizers.ra_aux_iota._proof_4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.ra_048a_min_ce_ge3._simp_1_9",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.ra_048a_min_ce_inverse._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.word.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.ra_048a_min_ce_ge3._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.ra_048a_min_ce_inverse._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "_private.RootAtlas.CorrectedMinimizers.Solution.0.RootAtlas.CorrectedMinimizers.ra_aux_R5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "_private.RootAtlas.CorrectedMinimizers.Solution.0.RootAtlas.CorrectedMinimizers.ra_aux_rot",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "_private.RootAtlas.CorrectedMinimizers.Solution.0.RootAtlas.CorrectedMinimizers.ra_aux_iota._proof_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "_private.RootAtlas.CorrectedMinimizers.Solution.0.RootAtlas.CorrectedMinimizers.ra_aux_iota._proof_3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.ra_048a_min_ce_ge3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "_private.RootAtlas.CorrectedMinimizers.Solution.0.RootAtlas.CorrectedMinimizers.ra_aux_inv_word",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.ra_048a_min_ce_ge3._proof_1_7",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "_private.RootAtlas.CorrectedMinimizers.Solution.0.RootAtlas.CorrectedMinimizers.ra_aux_iota_inj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "_private.RootAtlas.CorrectedMinimizers.Solution.0.RootAtlas.CorrectedMinimizers.ra_aux_rho_W",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.IsMinimizer._proof_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.ra_048a_min_ce_ge3._proof_1_14",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "_private.RootAtlas.CorrectedMinimizers.Solution.0.RootAtlas.CorrectedMinimizers.ra_aux_ntr_lb",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.ra_048a_min_ce_ge3._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.ra_048a_min_ce_inverse._simp_1_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.ra_048a_min_ce_ge3._proof_1_10",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.ra_048a_min_ce_ge3._proof_1_12",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "_private.RootAtlas.CorrectedMinimizers.Solution.0.RootAtlas.CorrectedMinimizers.ra_aux_iota_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "_private.RootAtlas.CorrectedMinimizers.Solution.0.RootAtlas.CorrectedMinimizers.ra_aux_iota_phi",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.ra_048a_min_ce_ge3._proof_1_13",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "_private.RootAtlas.CorrectedMinimizers.Solution.0.RootAtlas.CorrectedMinimizers.ra_aux_unitS._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "_private.RootAtlas.CorrectedMinimizers.Solution.0.RootAtlas.CorrectedMinimizers.ra_aux_key",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "_private.RootAtlas.CorrectedMinimizers.Solution.0.RootAtlas.CorrectedMinimizers.ra_aux_rho_T",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.ra_048a_min_ce_inverse._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.ra_048a_min_ce_ge3._simp_1_6",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.ra_048a_min_ce_inverse._abel_1_6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "_private.RootAtlas.CorrectedMinimizers.Solution.0.RootAtlas.CorrectedMinimizers.ra_aux_abs_tr_word",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedMinimizers.Solution",
+      "theorem": "RootAtlas.CorrectedMinimizers.ra_048a_min_ce_ge3._simp_1_4",
+      "axioms": [
+        "propext"
+      ]
+    }
+  ],
+  "challenge_digests": [
+    {
+      "unit": "./RootAtlas/CorrectedMinimizers",
+      "sha256": "29c10d50207c0cde4da2e794955a79082d3865b95ad79f087b50d6160a5b7f49",
+      "signed": "29c10d50207c0cde4da2e794955a79082d3865b95ad79f087b50d6160a5b7f49"
+    }
+  ],
+  "file_hashes": {
+    "./RootAtlas/CorrectedMinimizers/Challenge.lean": "29c10d50207c0cde4da2e794955a79082d3865b95ad79f087b50d6160a5b7f49",
+    "./RootAtlas/CorrectedMinimizers/Solution.lean": "a68d34e781af67386a5d44b26f79ed5897e924364661e977d39bb1f0b609f3c3",
+    "./RootAtlas/CorrectedMinimizers/comparator.json": "8cec5e5997f885e9c776335137095b08196a10f1cc55085a0bd532ef998b987c",
+    "./RootAtlas/CorrectedMinimizers/formalization.yaml": "4948fcfedc00236b9cceb58ea001a38cf40818ba2958af2c5772f47c484a4f39"
+  },
+  "verdict": "PASS",
+  "mode": "unit",
+  "unit": "RootAtlas/CorrectedMinimizers",
+  "arms": "lake_build no_sorry_no_axiom axioms comparator challenge_digest retired_names (lake build: the unit's Challenge and Solution modules by name)"
+}

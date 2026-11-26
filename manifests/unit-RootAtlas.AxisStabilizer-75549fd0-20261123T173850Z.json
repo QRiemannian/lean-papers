@@ -1,0 +1,2502 @@
+{
+  "clock": "2026-11-23T17:38:50Z",
+  "commit": "df60960",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_rev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "lake_build_seconds": 5.77,
+  "checks": [
+    {
+      "check": "lake_build",
+      "status": "PASS",
+      "detail": "exit 0 on 2 target(s) (the unit's modules by name) in 5.77s"
+    },
+    {
+      "check": "no_sorry_no_axiom",
+      "status": "PASS",
+      "detail": "2 .lean files scanned"
+    },
+    {
+      "check": "axioms",
+      "status": "PASS",
+      "detail": "1 Solution module(s), 284 theorem(s), all within {propext Classical.choice Quot.sound}"
+    },
+    {
+      "check": "comparator",
+      "status": "PASS",
+      "detail": "1 unit(s) okay (landrun: /Users/qriemannian/Claude/projects/comparator/scripts/fake-landrun.sh)"
+    },
+    {
+      "check": "challenge_digest",
+      "status": "PASS",
+      "detail": "1 Challenge.lean digest(s) equal the signed statement_sha256"
+    },
+    {
+      "check": "retired_names",
+      "status": "PASS",
+      "detail": "0 hits for the four retired names"
+    }
+  ],
+  "build_targets": [
+    {
+      "target": "RootAtlas.AxisStabilizer.Challenge",
+      "exit": 0
+    },
+    {
+      "target": "RootAtlas.AxisStabilizer.Solution",
+      "exit": 0
+    }
+  ],
+  "axioms": [
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_W_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_neg_smul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_phi_add_inv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_F02_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_g05_typeI",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_sends_unique",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_FixG._proof_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_add_inv_lt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_cone2_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_FixG._proof_3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_sends_inj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_T_typeI",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_FixG._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_ell5._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_conj_swap",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_beadladder._simp_1_11",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_fix5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_two_le_add_inv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_sends_ne",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_pt_circle",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "RootAtlas.AxisStabilizer.ra_080_stabilizer._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_step2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_top_pt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_SAk_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_neg_one_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_fs_stab",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_gap5._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_inv_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_isTypeI_iff._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "RootAtlas.AxisStabilizer.ra_080_cone_points._simp_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_inv_eps2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_mu_neg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_ne_one_of_tr",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_cone_m._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "RootAtlas.AxisStabilizer.IsBdryFix.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_phi",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_no_K4_I._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_gap2._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_N.congr_simp",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_hp5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_mem_FixG",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_no_trace_one._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_ell4._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_S_pt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "RootAtlas.AxisStabilizer.IsBdryFix._proof_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_S_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_arc_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_pt._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_eq_pt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_z4._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_fix2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_SAk_half._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_grading._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_G0R.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_pt_unique",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_W_conj._simp_1_8",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_F05_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_halfturn_swap",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_circle_image",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_mu2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_pt_u",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_fixA4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "RootAtlas.AxisStabilizer.heckeT._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "RootAtlas.AxisStabilizer.heckeT.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "RootAtlas.AxisStabilizer.ra_065_floor2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_W_conj._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_eq_pm_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_A4_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_W_conj._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_S_Q1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "RootAtlas.AxisStabilizer.heckeS.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_F02.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_R4_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "RootAtlas.AxisStabilizer.ra_080_cone_points",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_grading._simp_1_1",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_mu_mul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_G4_le_model",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_SAk_half._simp_1_1",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_A4_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_fixpt_trace_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_W_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_Tz._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_W._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_S_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_stab_of",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_cone_m._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_SAk_fix",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_Q_circ",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_cone_m._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_T4_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_mem_stab",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_gap4._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_g02._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_cone2_axis",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_W_conj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_beadladder._simp_1_10",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_K4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "RootAtlas.AxisStabilizer.Tmat.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_mu_zpow",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_S_swap",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "RootAtlas.AxisStabilizer.ra_080_stabilizer._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_beadladder._simp_1_4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_F02_fix",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_circle_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_g02.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_beadladder._simp_1_7",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_beadladder._simp_1_6",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_stab_set",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_ell2._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_hr2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_circle_id",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_sends_inv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_ell2._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_R4sq_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_N_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_Q.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_z4_im",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_floorN51",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_beadladder",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_N_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_Model._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_gap4._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_R4sq_fix",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_pt5_one_im",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_pt2_one_re",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_fix_eq_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_pt_re",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_neg_one_pow_four",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_Q._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_even_noK4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_pt2_one_im",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_typeI_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_cone_m._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_gap4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_step5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_N.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_pt.congr_simp",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_F02._proof_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "RootAtlas.AxisStabilizer.heckeS._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "RootAtlas.AxisStabilizer.ra_080_stabilizer._simp_1_1",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_u_pos",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_sq_of_trace_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_stab4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_ell5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_g02_typeI",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_denom_ne",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_fix_u",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_beadladder._simp_1_5",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_Q_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_neg_one_smul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_ell4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_fix_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_S_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_sends_mul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_mult_mul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_pt_congr",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "RootAtlas.AxisStabilizer.IsEll._proof_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_F05.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_ell2'",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_mul_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_trace_cases",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_neg_mem_FixG",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "RootAtlas.AxisStabilizer.floorN.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_Tz.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_fix_pt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_axis",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "RootAtlas.AxisStabilizer.ra_065_floor5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_R4_fix",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_trace_conj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_sends_neg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_pos4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_trace_of_halfTurn",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_grading._simp_1_2",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_SAk_half._simp_1_2",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_Q_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_grading._simp_1_7",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_SAk_half._simp_1_4",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_grading._simp_1_4",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_ell2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_top_act",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_SAk_half._simp_1_7",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_SAk_half._simp_1_6",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_grading._simp_1_6",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_fix_mu_mul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "RootAtlas.AxisStabilizer.IsTypeI.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_fixpt_cases",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_R4sq_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_sqrt_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_W_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_W.congr_simp",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_ty_mul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_grading",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_no_trace_one._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_K2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_SAk_half",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_ell4._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "RootAtlas.AxisStabilizer.ra_080_cone_points._simp_1_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_fix_entries",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_A4_mu",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_W_conj._simp_1_6",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_W_conj._simp_1_7",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_model_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_det",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_W_conj._simp_1_4",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_ty_inv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_zpow2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_ne_neg_one_of_tr",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_cone4_axis",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_W_conj._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_gap2._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_F05_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_no_K4_I._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_no_K4_I",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_trace_mul_self",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_neg_one_typeI",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_R4_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_smul_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_typeI_entries",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_gap2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_circle_preserve",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_s5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_lam4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_Q_u",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_neg_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_gap5._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_T_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_gap5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_S_fix_I",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_A4_fix",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_StabAxis_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_grading._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_smul_eqs",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_F05_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_mu_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_mu_inv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_pt5_one_re",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_SAk_half._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_ell5._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_A4k_pt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_add_inv_eq_two",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_z4_re",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_F02_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_F05_fix",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "RootAtlas.AxisStabilizer.wMat.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_sends_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_R4sq_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "RootAtlas.AxisStabilizer.axis.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_S_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_dist_Q",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_beadladder._simp_1_8",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_euclid",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_beadladder._simp_1_9",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_cone_m",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_z4_exp",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_no_trace_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_kind4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "RootAtlas.AxisStabilizer.ra_080_stabilizer._simp_1_2",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_neg_one_G4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "RootAtlas.AxisStabilizer.ra_080_stabilizer._simp_1_7",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_cone4_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_isTypeI_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "RootAtlas.AxisStabilizer.ra_080_stabilizer._simp_1_4",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_eq_Q",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_odd_K4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "RootAtlas.AxisStabilizer.ra_080_stabilizer._simp_1_6",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_fixpt_entries",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_eps4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_T._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_g05._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_W_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_mu5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "RootAtlas.AxisStabilizer.ra_080_stabilizer",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_floorN22",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_g05.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_T.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_F02_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_A4._proof_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_s2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_d4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_pt_im",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_z4_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_z4_Q",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.AxisStabilizer.Solution",
+      "theorem": "_private.RootAtlas.AxisStabilizer.Solution.0.RootAtlas.AxisStabilizer.as_aux_hr5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "challenge_digests": [
+    {
+      "unit": "./RootAtlas/AxisStabilizer",
+      "sha256": "6996290c8a5e07641d41e6d60264fcbe7398e76b68a18081083d4090778666a2",
+      "signed": "6996290c8a5e07641d41e6d60264fcbe7398e76b68a18081083d4090778666a2"
+    }
+  ],
+  "file_hashes": {
+    "./RootAtlas/AxisStabilizer/Challenge.lean": "6996290c8a5e07641d41e6d60264fcbe7398e76b68a18081083d4090778666a2",
+    "./RootAtlas/AxisStabilizer/Solution.lean": "75549fd008478af598415871ed73712655c8d97f182e06b91e869d9ae5198412",
+    "./RootAtlas/AxisStabilizer/comparator.json": "c5730a1803a8f0df7b434eeae4f96f91c9218e232d15467ed9bd2d23b69e84e5",
+    "./RootAtlas/AxisStabilizer/formalization.yaml": "35627bbc38ad1d915a23e571417f7d2699c6bb5a6da20f27df69d0a9abc8840f"
+  },
+  "verdict": "PASS",
+  "mode": "unit",
+  "unit": "RootAtlas/AxisStabilizer",
+  "arms": "lake_build no_sorry_no_axiom axioms comparator challenge_digest retired_names (lake build: the unit's Challenge and Solution modules by name)"
+}

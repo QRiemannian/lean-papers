@@ -1,0 +1,1194 @@
+{
+  "clock": "2026-11-23T17:37:33Z",
+  "commit": "df60960",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_rev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "lake_build_seconds": 5.23,
+  "checks": [
+    {
+      "check": "lake_build",
+      "status": "PASS",
+      "detail": "exit 0 on 2 target(s) (the unit's modules by name) in 5.23s"
+    },
+    {
+      "check": "no_sorry_no_axiom",
+      "status": "PASS",
+      "detail": "2 .lean files scanned"
+    },
+    {
+      "check": "axioms",
+      "status": "PASS",
+      "detail": "1 Solution module(s), 135 theorem(s), all within {propext Classical.choice Quot.sound}"
+    },
+    {
+      "check": "comparator",
+      "status": "PASS",
+      "detail": "1 unit(s) okay (landrun: /Users/qriemannian/Claude/projects/comparator/scripts/fake-landrun.sh)"
+    },
+    {
+      "check": "challenge_digest",
+      "status": "PASS",
+      "detail": "1 Challenge.lean digest(s) equal the signed statement_sha256"
+    },
+    {
+      "check": "retired_names",
+      "status": "PASS",
+      "detail": "0 hits for the four retired names"
+    }
+  ],
+  "build_targets": [
+    {
+      "target": "RootAtlas.Generation.Challenge",
+      "exit": 0
+    },
+    {
+      "target": "RootAtlas.Generation.Solution",
+      "exit": 0
+    }
+  ],
+  "axioms": [
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_conj_gamma0_mem._simp_1_4",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.ra_015b_g4_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_conj_gamma0_mem._simp_1_7",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_two_cosets._simp_1_3",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_conj_gamma0_mem._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_conj_gamma0_mem._simp_1_6",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.ra_039b_level_three",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_sq_sqrt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_level",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_lam6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gamma0R.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_T_add",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_pow_eq_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_trace_conj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_lam_range",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.diagSL._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_euclid._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_scalar_of",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.wMat.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_T_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_level._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_conj_gamma0_mem._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_x2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_lam3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.diagSL.congr_simp",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_S_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_conj_gamma0_mem._simp_1_8",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_mk_eq_one_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_level._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_L_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_trace_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_conj_gamma0_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_conj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_gamma0_of_dvd",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.ra_039e1_order_five",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_F_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.ra_039a_not_hecke._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_trace_w_gamma",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_T_inv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_neg_one_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_trace_w_gamma._simp_1_7",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_trace_w_gamma._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_trace_w_gamma._simp_1_4",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_ne_one_of_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_trace_w_gamma._simp_1_6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_gamma0_dvd",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_ne_zero_of_det",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_gamma0_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_S_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_euclid._simp_1_9",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_castS",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_conj_coe._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_euclid._simp_1_8",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_conj_T",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_mk_pow",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_euclid._simp_1_3",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_conj_coe._simp_1_8",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.ra_039b_level_two",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.heckeT._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_euclid._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_F_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.ra_039a_not_hecke._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_R_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.ra_039a_not_hecke._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_two_cosets._simp_1_6",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_two_cosets._simp_1_4",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_two_cosets._simp_1_2",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_two_cosets._simp_1_7",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_conj_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_castT_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_conj_gamma0_mem._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_lam5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.heckeLambda.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_gamma0R_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_lam4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_trace_w_mul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_wMat_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.ra_039a_not_hecke",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_round",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_pow_step",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gnW.congr_simp",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_euclid",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_conj_W",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.heckeGroup.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gnL.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.ra_039b_level_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_castT_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_ne_zero_of_det._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_T_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_W_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_mem_gamma0R",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_two_cosets._simp_1_5",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gnF.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.heckeS._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_T_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_coe_map",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_trace_w_gamma._simp_1_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_W_sq_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_two_cosets._simp_1_8",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_gamma0R_le",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_euclid._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_conj_coe._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_wMat_det",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.heckeR.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_level._simp_1_4",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_F_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_cosets_SL",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_sqrt_pos",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_int_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.diagSL.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_two_cosets",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gamma0Plus.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.ra_042b_first_rung",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_castT",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_int_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_trace_w_gamma._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.heckeLambda._proof_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_T_zmul_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_trace_w_gamma._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_L_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_W_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_conj_F",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_R_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.floorN.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_conj_coe._simp_1_4",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_conj_gamma0_mem._proof_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_conj_coe._simp_1_7",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_conj_coe._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.ra_039e1_order_five._proof_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_conj_coe._simp_1_6",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_pow5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_euclid._simp_1_4",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_euclid._simp_1_6",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Generation.Solution",
+      "theorem": "RootAtlas.Generation.gn_euclid._simp_1_7",
+      "axioms": [
+        "propext"
+      ]
+    }
+  ],
+  "challenge_digests": [
+    {
+      "unit": "./RootAtlas/Generation",
+      "sha256": "c3413c2e34c05d9685b48c9da2534d106c1e4bc2739cab6295ddc088c829b96c",
+      "signed": "c3413c2e34c05d9685b48c9da2534d106c1e4bc2739cab6295ddc088c829b96c"
+    }
+  ],
+  "file_hashes": {
+    "./RootAtlas/Generation/Challenge.lean": "c3413c2e34c05d9685b48c9da2534d106c1e4bc2739cab6295ddc088c829b96c",
+    "./RootAtlas/Generation/Solution.lean": "412bbd584bba0700b45bf3c28301460189b2525096daed713e6845b20b21be3d",
+    "./RootAtlas/Generation/comparator.json": "014b5ab3895bd6574e66102a96fe74391ca9d6288ec80349eae139f2f66d367a",
+    "./RootAtlas/Generation/formalization.yaml": "bc800f090eff7a8c2b0f06800966b3134a98878b1284a1403dc3fae016437c92"
+  },
+  "verdict": "PASS",
+  "mode": "unit",
+  "unit": "RootAtlas/Generation",
+  "arms": "lake_build no_sorry_no_axiom axioms comparator challenge_digest retired_names (lake build: the unit's Challenge and Solution modules by name)"
+}

@@ -1,0 +1,10 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-034/impl-a/reused && nice -n 10 /opt/homebrew/bin/python3 -I arith.py
+# date -u: Mon Nov 23 10:43:57 UTC 2026
+fundamental D in [5,204] with N(eps)=-1: 28
+[5, 8, 13, 17, 29, 37, 40, 41, 53, 61, 65, 73, 85, 89, 97, 101, 104, 109, 113, 137, 145, 149, 157, 173, 181, 185, 193, 197]
+D=73: [(73, 2136, 250)]
+first N=+1 fundamental D: [12, 21, 24, 28, 33, 44, 56, 57, 60, 69]
+floor element is systole at D = [5, 8, 13, 53]
+rung-geometry admits: [5, 8, 13, 29, 53, 85, 173]
+levels p<=20000 where rung n0 is systole: 25 [2, 3, 5, 6, 7, 10, 13, 14, 15, 17, 21, 30, 34, 38, 42, 53, 58, 65, 130, 186, 246, 370, 390, 966, 2046]
+# wall-clock seconds: 0.34

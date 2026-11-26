@@ -1,0 +1,107 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-029/impl-a && nice -n 10 /opt/homebrew/bin/python3 -I -B compute.py   # date -u: Mon Nov 23 11:16:28 UTC 2026
+RA-029 implementation A -- Proposition 3.9 by enumeration (exact integers)
+python 3.14.4
+
+  t = 3: solutions of Q n^2 = 5 in the box: [(5, 1)]  (over all positive (Q, n): [(5, 1)])
+  t = 6: solutions of Q n^2 = 8 in the box: [(2, 2), (8, 1)]  (over all positive (Q, n): [(2, 2), (8, 1)])
+  (3.37) at t = 3: the unique solution               printed [(5, 1)]           computed [(5, 1)]           REPRODUCES
+  (3.37) at t = 6: exactly two solutions             printed [(2, 2), (8, 1)]   computed [(2, 2), (8, 1)]   REPRODUCES
+
+  t = 3, Q = 5: 16 matrices A in the box (levels used: [5])
+      A = ((-10, -11), (5, 5))  A^2/Q = ((9, 11), (-5, -6))  fixed form (-5, -15, -11) content 1
+      A = ((-10, 11), (-5, 5))  A^2/Q = ((9, -11), (5, -6))  fixed form (5, -15, 11) content 1
+      A = ((-5, -11), (5, 10))  A^2/Q = ((-6, -11), (5, 9))  fixed form (5, 15, 11) content 1
+      A = ((-5, -1), (5, 0))  A^2/Q = ((4, 1), (-5, -1))  fixed form (-5, -5, -1) content 1
+      A = ((-5, 1), (-5, 0))  A^2/Q = ((4, -1), (5, -1))  fixed form (5, -5, 1) content 1
+      A = ((-5, 11), (-5, 10))  A^2/Q = ((-6, 11), (-5, 9))  fixed form (-5, 15, -11) content 1
+      A = ((0, -1), (5, -5))  A^2/Q = ((-1, 1), (-5, 4))  fixed form (-5, 5, -1) content 1
+      A = ((0, -1), (5, 5))  A^2/Q = ((-1, -1), (5, 4))  fixed form (5, 5, 1) content 1
+      A = ((0, 1), (-5, -5))  A^2/Q = ((-1, -1), (5, 4))  fixed form (5, 5, 1) content 1
+      A = ((0, 1), (-5, 5))  A^2/Q = ((-1, 1), (-5, 4))  fixed form (-5, 5, -1) content 1
+      A = ((5, -11), (5, -10))  A^2/Q = ((-6, 11), (-5, 9))  fixed form (-5, 15, -11) content 1
+      A = ((5, -1), (5, 0))  A^2/Q = ((4, -1), (5, -1))  fixed form (5, -5, 1) content 1
+      A = ((5, 1), (-5, 0))  A^2/Q = ((4, 1), (-5, -1))  fixed form (-5, -5, -1) content 1
+      A = ((5, 11), (-5, -10))  A^2/Q = ((-6, -11), (5, 9))  fixed form (5, 15, 11) content 1
+      A = ((10, -11), (5, -5))  A^2/Q = ((9, -11), (5, -6))  fixed form (5, -15, 11) content 1
+      A = ((10, 11), (-5, -5))  A^2/Q = ((9, 11), (-5, -6))  fixed form (-5, -15, -11) content 1
+  t = 6, Q = 2: 20 matrices A in the box (levels used: [2])
+      A = ((-6, -7), (2, 2))  A^2/Q = ((11, 14), (-4, -5))  fixed form (-4, -16, -14) content 2
+      A = ((-6, 7), (-2, 2))  A^2/Q = ((11, -14), (4, -5))  fixed form (4, -16, 14) content 2
+      A = ((-4, -1), (2, 0))  A^2/Q = ((7, 2), (-4, -1))  fixed form (-4, -8, -2) content 2
+      A = ((-4, 1), (-2, 0))  A^2/Q = ((7, -2), (4, -1))  fixed form (4, -8, 2) content 2
+      A = ((-2, -7), (2, 6))  A^2/Q = ((-5, -14), (4, 11))  fixed form (4, 16, 14) content 2
+      A = ((-2, -1), (-2, -2))  A^2/Q = ((3, 2), (4, 3))  fixed form (4, 0, -2) content 2
+      A = ((-2, 1), (2, -2))  A^2/Q = ((3, -2), (-4, 3))  fixed form (-4, 0, 2) content 2
+      A = ((-2, 7), (-2, 6))  A^2/Q = ((-5, 14), (-4, 11))  fixed form (-4, 16, -14) content 2
+      A = ((0, -1), (2, -4))  A^2/Q = ((-1, 2), (-4, 7))  fixed form (-4, 8, -2) content 2
+      A = ((0, -1), (2, 4))  A^2/Q = ((-1, -2), (4, 7))  fixed form (4, 8, 2) content 2
+      A = ((0, 1), (-2, -4))  A^2/Q = ((-1, -2), (4, 7))  fixed form (4, 8, 2) content 2
+      A = ((0, 1), (-2, 4))  A^2/Q = ((-1, 2), (-4, 7))  fixed form (-4, 8, -2) content 2
+      A = ((2, -7), (2, -6))  A^2/Q = ((-5, 14), (-4, 11))  fixed form (-4, 16, -14) content 2
+      A = ((2, -1), (-2, 2))  A^2/Q = ((3, -2), (-4, 3))  fixed form (-4, 0, 2) content 2
+      A = ((2, 1), (2, 2))  A^2/Q = ((3, 2), (4, 3))  fixed form (4, 0, -2) content 2
+      A = ((2, 7), (-2, -6))  A^2/Q = ((-5, -14), (4, 11))  fixed form (4, 16, 14) content 2
+      A = ((4, -1), (2, 0))  A^2/Q = ((7, -2), (4, -1))  fixed form (4, -8, 2) content 2
+      A = ((4, 1), (-2, 0))  A^2/Q = ((7, 2), (-4, -1))  fixed form (-4, -8, -2) content 2
+      A = ((6, -7), (2, -2))  A^2/Q = ((11, -14), (4, -5))  fixed form (4, -16, 14) content 2
+      A = ((6, 7), (-2, -2))  A^2/Q = ((11, 14), (-4, -5))  fixed form (-4, -16, -14) content 2
+  t = 6, Q = 8: 8 matrices A in the box (levels used: [8])
+      A = ((-8, -1), (8, 0))  A^2/Q = ((7, 1), (-8, -1))  fixed form (-8, -8, -1) content 1
+      A = ((-8, 1), (-8, 0))  A^2/Q = ((7, -1), (8, -1))  fixed form (8, -8, 1) content 1
+      A = ((0, -1), (8, -8))  A^2/Q = ((-1, 1), (-8, 7))  fixed form (-8, 8, -1) content 1
+      A = ((0, -1), (8, 8))  A^2/Q = ((-1, -1), (8, 7))  fixed form (8, 8, 1) content 1
+      A = ((0, 1), (-8, -8))  A^2/Q = ((-1, -1), (8, 7))  fixed form (8, 8, 1) content 1
+      A = ((0, 1), (-8, 8))  A^2/Q = ((-1, 1), (-8, 7))  fixed form (-8, 8, -1) content 1
+      A = ((8, -1), (8, 0))  A^2/Q = ((7, -1), (8, -1))  fixed form (8, -8, 1) content 1
+      A = ((8, 1), (-8, 0))  A^2/Q = ((7, 1), (-8, -1))  fixed form (-8, -8, -1) content 1
+
+  the witness count under several readings (t = 6):
+      every matrix A                                       Q = 2:  20   Q = 8:   8   total  28
+      pairs (N, A)                                         Q = 2:  20   Q = 8:   8   total  28
+      A up to sign (A ~ -A)                                Q = 2:  10   Q = 8:   4   total  14
+      distinct A^2/Q                                       Q = 2:  10   Q = 8:   4   total  14
+      A up to sign, lower-left > 0                         Q = 2:   5   Q = 8:   2   total   7
+      distinct fixed form of A, up to sign                 Q = 2:   5   Q = 8:   2   total   7
+      A^2/Q with entries also in [-12, 12], A up to sign   Q = 2:   6   Q = 8:   4   total  10
+  readings of this program's own giving the printed (4, 2): none
+
+  THE PINNED DEFINITION (orchestrator, from the lab's record; not on the page): one witness = one
+  level pair (N, Q), 2 <= N <= 60, Q || N, Q >= 2, carrying some A = ((Q a, b), (N c, Q d)) with
+  a, b, c, d in [-12, 12], Q a d - (N/Q) b c = 1, Q (a + d)^2 = 8, A^2/Q integral, det 1, trace +-6.
+    (N, Q) = ( 2, 2):  36 admissible A, 18 distinct A^2/Q, contents over EVERY admissible A: [2]; first found A = ((-12, -7), (14, 8))
+    (N, Q) = ( 8, 8):  16 admissible A,  8 distinct A^2/Q, contents over EVERY admissible A: [1]; first found A = ((-24, -7), (56, 16))
+    (N, Q) = (14, 2):  24 admissible A, 12 distinct A^2/Q, contents over EVERY admissible A: [2]; first found A = ((-12, -7), (14, 8))
+    (N, Q) = (34, 2):   8 admissible A,  4 distinct A^2/Q, contents over EVERY admissible A: [2]; first found A = ((-8, -1), (34, 4))
+    (N, Q) = (46, 2):  16 admissible A,  8 distinct A^2/Q, contents over EVERY admissible A: [2]; first found A = ((-20, -7), (46, 16))
+    (N, Q) = (56, 8):  16 admissible A,  8 distinct A^2/Q, contents over EVERY admissible A: [1]; first found A = ((-24, -7), (56, 16))
+  levels: 6; distinct A^2/Q carried by the levels between them: 46
+  six witnesses (under the pinned definition)        printed 6                  computed 6                  REPRODUCES
+  four at Q = 2: levels N (under the pinned definition) printed [2, 14, 34, 46]    computed [2, 14, 34, 46]    REPRODUCES
+  two at Q = 8: levels N (under the pinned definition) printed [8, 56]            computed [8, 56]            REPRODUCES
+  Q = 2 levels: content 2 for EVERY admissible A     printed True               computed True               REPRODUCES
+  Q = 8 levels: content 1 for EVERY admissible A     printed True               computed True               REPRODUCES
+  both solutions realised by group elements          printed True               computed True               REPRODUCES
+  entry-box search: every Q = 2 A, content 2         printed {2}                computed {2}                REPRODUCES
+  entry-box search: every Q = 8 A, content 1         printed {1}                computed {1}                REPRODUCES
+
+  (3.38) det A                                       printed 8                  computed 8                  REPRODUCES
+  (3.38) A is in the search set at Q = 8             printed True               computed True               REPRODUCES
+  (3.39) A^2                                         printed ((56, -8), (64, -8)) computed ((56, -8), (64, -8)) REPRODUCES
+  (3.39) A^2/8                                       printed ((7, -1), (8, -1)) computed ((7, -1), (8, -1)) REPRODUCES
+  (3.39) A^2/8 in Gamma_0(8): lower-left = 0 mod 8   printed True               computed True               REPRODUCES
+  (3.39) det, trace of A^2/8                         printed (1, 6)             computed (1, 6)             REPRODUCES
+  (3.39) fixed-point form                            printed (8, -8, 1)         computed (8, -8, 1)         REPRODUCES
+  (3.39) its discriminant                            printed 32                 computed 32                 REPRODUCES
+  (3.39) its content                                 printed 1                  computed 1                  REPRODUCES
+  (3.40) control: A is in the search set at t = 3, Q = 5 printed True               computed True               REPRODUCES
+  (3.40) A^2/5                                       printed ((4, -1), (5, -1)) computed ((4, -1), (5, -1)) REPRODUCES
+  (3.40) A^2/5 in Gamma_0(5), det 1                  printed (True, 1)          computed (True, 1)          REPRODUCES
+  (3.40) fixed form                                  printed (5, -5, 1)         computed (5, -5, 1)         REPRODUCES
+  (3.40) content                                     printed 1                  computed 1                  REPRODUCES
+  '10 checks, 10 pass, 0 fail'                       printed 10/10/0            computed -                  NOT DETERMINED (a record of the original instrument's checks, not a quantity)
+
+  RC-12 (CANDIDATES-root-atlas-2026-11-23): the range Q <= 500, n <= 59 is idle -- the solution
+  sets above equal the solution sets over all positive (Q, n) (asserted).
+RA-029 impl-a: 25 values · 24 reproduce · 0 differ · 1 undetermined
+runtime: 0.096 s
+wall-clock seconds: 0.132

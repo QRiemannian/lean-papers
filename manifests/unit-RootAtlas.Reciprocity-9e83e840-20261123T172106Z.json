@@ -1,0 +1,1023 @@
+{
+  "clock": "2026-11-23T17:21:06Z",
+  "commit": "df60960",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_rev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "lake_build_seconds": 6.22,
+  "checks": [
+    {
+      "check": "lake_build",
+      "status": "PASS",
+      "detail": "exit 0 on 2 target(s) (the unit's modules by name) in 6.22s"
+    },
+    {
+      "check": "no_sorry_no_axiom",
+      "status": "PASS",
+      "detail": "2 .lean files scanned"
+    },
+    {
+      "check": "axioms",
+      "status": "PASS",
+      "detail": "1 Solution module(s), 116 theorem(s), all within {propext Classical.choice Quot.sound}"
+    },
+    {
+      "check": "comparator",
+      "status": "PASS",
+      "detail": "1 unit(s) okay (landrun: /Users/qriemannian/Claude/projects/comparator/scripts/fake-landrun.sh)"
+    },
+    {
+      "check": "challenge_digest",
+      "status": "PASS",
+      "detail": "1 Challenge.lean digest(s) equal the signed statement_sha256"
+    },
+    {
+      "check": "retired_names",
+      "status": "PASS",
+      "detail": "0 hits for the four retired names"
+    }
+  ],
+  "build_targets": [
+    {
+      "target": "RootAtlas.Reciprocity.Challenge",
+      "exit": 0
+    },
+    {
+      "target": "RootAtlas.Reciprocity.Solution",
+      "exit": 0
+    }
+  ],
+  "axioms": [
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_073_two_squares",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_070_equivalences._simp_1_2",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_070_equivalences._simp_1_6",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_recip_pos",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_070_equivalences._simp_1_4",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_neg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_070_equivalences._simp_1_7",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_073_even._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_077_gaussian",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_073_even_leg._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_069_root_product",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_073_even._simp_1_5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_inv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_not_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_den_ne",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_074_threads",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_069_neg_reading",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_coe_smul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_073_criterion",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_exists_fix",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_069_psl_reading",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_073_criterion._proof_1_4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_077_gaussian._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_det",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_069_through_i._simp_1_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_070_threads_class._simp_1_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_077_thirtynine",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_hyp_c",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_073_odd",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_fix_of_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_069_conj_inv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_bdry_neg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_torsion",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_recip_sq._simp_1_1",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_fix_of_root._simp_1_6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_069_b_eq_c",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_fix_of_root._simp_1_7",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_fix_of_root._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_fix_of_root._simp_1_4",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_fix_fd._proof_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_not_isSquare._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_077_fifteen",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_symm_of",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_073_even._simp_1_3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_074_witness._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_conj_S",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_recip_sq._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_070_equivalences._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_detR",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_074_trace_eta",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_072_det",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_not_isSquare._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_torsion_pos._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_070_equivalences._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_torsion_pos._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_fix_fd",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_trR",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_recip_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_mem_axis",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.axis.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_mat_ext",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_torsion_pos._simp_1_1",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_072_half_turns",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_073_symmetric_core",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_axis_conj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_069_S",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_073_criterion._simp_1_8",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_073_criterion._simp_1_9",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_F_conj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_hyp_cR",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_torsion_pos",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_070_equivalences._simp_1_1",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_074_witness",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_077_gaussian._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_069_axis_i",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_073_even_leg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_two_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_SL_ext",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_fix_of_root._simp_1_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_073_criterion._proof_1_5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_symm_threads",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_070_equivalences",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_069_through_i",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_sq_neg_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_073_even_leg._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_073_even_leg._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_recip_sq._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_069_symm_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_hyp_conj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_073_criterion._simp_1_7",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_073_even._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_073_criterion._proof_1_6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_069_through_i._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_vieta",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_fix_of_root._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.IsBdryFix._proof_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_fix_of_root._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_070_threads_class",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_073_criterion._proof_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_073_even._simp_1_4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_recip_sq._simp_1_2",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_trace_conj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_recip_sq._simp_1_6",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_073_criterion._proof_1_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_073_even",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_recip_sq._simp_1_4",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_threads_symm",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_069_fixed_points",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_recip_sq._simp_1_7",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_073_criterion._proof_1_3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_torsion_pos._simp_1_6",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_not_isSquare",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_torsion_pos._simp_1_2",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_073_criterion._proof_1_10",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_torsion_pos._simp_1_4",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Reciprocity.Solution",
+      "theorem": "RootAtlas.Reciprocity.ra_aux_torsion_pos._simp_1_7",
+      "axioms": [
+        "propext"
+      ]
+    }
+  ],
+  "challenge_digests": [
+    {
+      "unit": "./RootAtlas/Reciprocity",
+      "sha256": "885736c73f2e6d0258b71b141b37dc15af85b0afb3b062194eed44bf2e0bfdb0",
+      "signed": "885736c73f2e6d0258b71b141b37dc15af85b0afb3b062194eed44bf2e0bfdb0"
+    }
+  ],
+  "file_hashes": {
+    "./RootAtlas/Reciprocity/Challenge.lean": "885736c73f2e6d0258b71b141b37dc15af85b0afb3b062194eed44bf2e0bfdb0",
+    "./RootAtlas/Reciprocity/Solution.lean": "9e83e840ff505bd6a7abc6b74ef53b981edc3ed3a5d4768e89c3f3b04ca66f44",
+    "./RootAtlas/Reciprocity/comparator.json": "ab33566851c3202ac24684134cbd3b2b052a96c973ee6fbe8c280f32c2ec8b30",
+    "./RootAtlas/Reciprocity/formalization.yaml": "0e2bddc27bf867e1f727fdb4a66b442fded8605dddd38449c4bc43fe9569fd14"
+  },
+  "verdict": "PASS",
+  "mode": "unit",
+  "unit": "RootAtlas/Reciprocity",
+  "arms": "lake_build no_sorry_no_axiom axioms comparator challenge_digest retired_names (lake build: the unit's Challenge and Solution modules by name)"
+}

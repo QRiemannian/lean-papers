@@ -1,0 +1,672 @@
+{
+  "clock": "2026-11-23T17:24:59Z",
+  "commit": "df60960",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_rev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "lake_build_seconds": 6.05,
+  "checks": [
+    {
+      "check": "lake_build",
+      "status": "PASS",
+      "detail": "exit 0 on 2 target(s) (the unit's modules by name) in 6.05s"
+    },
+    {
+      "check": "no_sorry_no_axiom",
+      "status": "PASS",
+      "detail": "2 .lean files scanned"
+    },
+    {
+      "check": "axioms",
+      "status": "PASS",
+      "detail": "1 Solution module(s), 68 theorem(s), all within {propext Classical.choice Quot.sound}"
+    },
+    {
+      "check": "comparator",
+      "status": "PASS",
+      "detail": "1 unit(s) okay (landrun: /Users/qriemannian/Claude/projects/comparator/scripts/fake-landrun.sh)"
+    },
+    {
+      "check": "challenge_digest",
+      "status": "PASS",
+      "detail": "1 Challenge.lean digest(s) equal the signed statement_sha256"
+    },
+    {
+      "check": "retired_names",
+      "status": "PASS",
+      "detail": "0 hits for the four retired names"
+    }
+  ],
+  "build_targets": [
+    {
+      "target": "RootAtlas.Axes.Challenge",
+      "exit": 0
+    },
+    {
+      "target": "RootAtlas.Axes.Solution",
+      "exit": 0
+    }
+  ],
+  "axioms": [
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_079_ii",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.IsFundUnit._proof_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "_private.RootAtlas.Axes.Solution.0.RootAtlas.Axes.ra_aux_eps._proof_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_z5._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_079_v",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_112a_home_point",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "_private.RootAtlas.Axes.Solution.0.RootAtlas.Axes.ra_aux_s5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_sinh_b_lo",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_z4_im",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_TST_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_z4_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "_private.RootAtlas.Axes.Solution.0.RootAtlas.Axes.ra_aux_down",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_z5_re",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_056_cosh",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_z5_exp",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "_private.RootAtlas.Axes.Solution.0.RootAtlas.Axes.ra_aux_unit_iff",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.heckeT._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_sinh_a_hi",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.heckeT.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_112a_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_dist_I_z4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_056_closest_approach",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_axis_TST",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_fix",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_s5_lo",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.IsBdryFix._proof_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_bdryFix_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_056_cosh_chain",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_sinh_of_cosh",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_smul_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_s5_hi",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.heckeS.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "_private.RootAtlas.Axes.Solution.0.RootAtlas.Axes.ra_aux_unit_up",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_exp_b_lo",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "_private.RootAtlas.Axes.Solution.0.RootAtlas.Axes.ra_aux_fundUnit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "_private.RootAtlas.Axes.Solution.0.RootAtlas.Axes.ra_aux_base",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_TS_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "_private.RootAtlas.Axes.Solution.0.RootAtlas.Axes.ra_aux_chain_alg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_z4_re",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "_private.RootAtlas.Axes.Solution.0.RootAtlas.Axes.ra_aux_up",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_entries",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_log_silver_lo",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "_private.RootAtlas.Axes.Solution.0.RootAtlas.Axes.ra_aux_norm",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_079_iii",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_lam5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_056_dist",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.heckeS._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_z4._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_TS_sq_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_112a_sinh",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "_private.RootAtlas.Axes.Solution.0.RootAtlas.Axes.ra_aux_unit_down",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_z5_im",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_z4_exp",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_infDist_circle",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "_private.RootAtlas.Axes.Solution.0.RootAtlas.Axes.ra_aux_desc",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_A4_smul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_TST_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_079_i",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_lam4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_exp_a_hi",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_cosh_half_log",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_cosh_I_z4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_079_A",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "_private.RootAtlas.Axes.Solution.0.RootAtlas.Axes.ra_aux_parity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_axis5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_log_silver_hi",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_055a_TST",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Axes.Solution",
+      "theorem": "RootAtlas.Axes.ra_aux_cosh_dist",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "challenge_digests": [
+    {
+      "unit": "./RootAtlas/Axes",
+      "sha256": "be625808d12837754475dc4490294e28d0f59bb0aa20826d76fd8d5dc21c1f40",
+      "signed": "be625808d12837754475dc4490294e28d0f59bb0aa20826d76fd8d5dc21c1f40"
+    }
+  ],
+  "file_hashes": {
+    "./RootAtlas/Axes/Challenge.lean": "be625808d12837754475dc4490294e28d0f59bb0aa20826d76fd8d5dc21c1f40",
+    "./RootAtlas/Axes/Solution.lean": "0c9cb37ef96b9a40abc1629f9965500b56c2bd150463bc17649f7916e976f14e",
+    "./RootAtlas/Axes/comparator.json": "4d0585fb8e0141b75a3b4adf092e4e251ab1e31f58675aa87da37f3d028ae24f",
+    "./RootAtlas/Axes/formalization.yaml": "0d750a61ae76b783145a27d51f440364519ed30a52f081463b3be13115f06475"
+  },
+  "verdict": "PASS",
+  "mode": "unit",
+  "unit": "RootAtlas/Axes",
+  "arms": "lake_build no_sorry_no_axiom axioms comparator challenge_digest retired_names (lake build: the unit's Challenge and Solution modules by name)"
+}

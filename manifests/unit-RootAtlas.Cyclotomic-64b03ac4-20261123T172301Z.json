@@ -1,0 +1,2703 @@
+{
+  "clock": "2026-11-23T17:23:01Z",
+  "commit": "df60960",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_rev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "lake_build_seconds": 5.34,
+  "checks": [
+    {
+      "check": "lake_build",
+      "status": "PASS",
+      "detail": "exit 0 on 2 target(s) (the unit's modules by name) in 5.34s"
+    },
+    {
+      "check": "no_sorry_no_axiom",
+      "status": "PASS",
+      "detail": "2 .lean files scanned"
+    },
+    {
+      "check": "axioms",
+      "status": "PASS",
+      "detail": "1 Solution module(s), 312 theorem(s), all within {propext Classical.choice Quot.sound}"
+    },
+    {
+      "check": "comparator",
+      "status": "PASS",
+      "detail": "1 unit(s) okay (landrun: /Users/qriemannian/Claude/projects/comparator/scripts/fake-landrun.sh)"
+    },
+    {
+      "check": "challenge_digest",
+      "status": "PASS",
+      "detail": "1 Challenge.lean digest(s) equal the signed statement_sha256"
+    },
+    {
+      "check": "retired_names",
+      "status": "PASS",
+      "detail": "0 hits for the four retired names"
+    }
+  ],
+  "build_targets": [
+    {
+      "target": "RootAtlas.Cyclotomic.Challenge",
+      "exit": 0
+    },
+    {
+      "target": "RootAtlas.Cyclotomic.Solution",
+      "exit": 0
+    }
+  ],
+  "axioms": [
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_trace_nat._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key8._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_009_halfProd_degree",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_fu8._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_fu8._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_trace_nat._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_fu12._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_018_norm_cyclotomic",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_cyc_val_tpp",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_lam_finrank._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_101a_norms",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_095a_fixed_points",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_016_trace_field._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_phi_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_squares",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_018_traces_disc8._simp_1_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_gap3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_H_odd._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_sin_sym._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_sin_sym._simp_1_4",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_halfProd_range._simp_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_gap2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_101a_parameters",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_sin_sym._simp_1_7",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key5._proof_1_7",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_sin_sym._simp_1_6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_100_phi_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key12._proof_1_9",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_mp4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_H_even._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_inv_one_add._proof_1_3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_tpp_table",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_inv_one_add._proof_1_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.IsUnitPair.eq_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_tpp_table._proof_1_7",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_unit_iff._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_H3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_fu8",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_018_parameters",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_018_field_discs",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_H_sq_ge",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_norm5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_trace_nat",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_095a_fixed_points._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_cyc_val_other._proof_1_5",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_unit_iff._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_016_trace_field._simp_1_11",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_H_deg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key12._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_101a_squares",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_fd5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_H5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_same_real_field._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_unit_iff'",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_016_trace_field",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_003_quadratic_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_003_degree",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_decomp",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_gen5._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_100_to_thirty._proof_1_5",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_int_lam",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_016_degree_list",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_deg5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_cyc_odd._proof_1_4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_100_value_two_prime_pow",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_quadratic_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_totient_small._proof_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_tpp_table._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_101a_quadratic_set._simp_1_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_sin_sym._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_101a_fund_units",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.fixedGap._proof_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_095a_traces",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_018_traces_disc12._simp_1_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key5._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_c8",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_tpp_table._proof_1_8",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_009_order_five._proof_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_100_three_groups._simp_1_4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_lam4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_fd8",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key5._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_009_order_five",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_016_trace_field._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_tpp_table._proof_1_6",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_fu12._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_H_sq_rat",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key8._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key8._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_fu8._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_fu12._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_not_tpp",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_cyc5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_lam_eq._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_halfProd_range._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_100_to_thirty._proof_1_6",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_cyc_val_other._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_lam_eq._simp_1_6",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_lam_eq._simp_1_4",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_cyc_rat",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_lam_eq._simp_1_7",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_cyc_val_other",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_016_quadratic_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_018_traces_disc5._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_tpp_table._proof_1_11",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_sin_sym",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_quadratic_iff._simp_1_3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key5._proof_1_6",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_lam_minpoly_deg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_sin_prod._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_cyc_val_other._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_016_trace_field._proof_1_12",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key8",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_100_three_groups._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key12._proof_1_11",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_100_three_groups._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_fu12",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_deg6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_prim_not_real._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_cyc_val_ne_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_cyc4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_fund_units",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_finrank._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_mp5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_tpp_table._proof_1_5",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_101a_field_discs",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key12._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_100_to_thirty._simp_1_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_fu5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_units",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_096_lambda5_fund_unit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_101a_trace_fields",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key12._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_gen12",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_lam_finrank",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_tpp_table._proof_1_13",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_H_pos._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_ceil._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_lam_deg_val._proof_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_cheb",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key12._proof_1_12",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_009_agree_iff._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_sin_sym._simp_1_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_cyc_odd._proof_1_3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key12._proof_1_10",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_ceil._proof_1_3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_cyc_odd._proof_1_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_halfProd_range._simp_1_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_norm6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_cyc_odd._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_sin_prod",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_totient_small._proof_1_4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_H_pos._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key5._proof_1_5",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_lam_finrank_val._proof_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_halfProd_range",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_016_trace_field._simp_1_10",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key12._proof_1_8",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_lam_eq._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_gen5._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_009_agree_iff._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_009_agree_iff._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_ceil._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key12._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_095a_fixed_points._simp_1_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_016_degree",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_009_degrees",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_016_trace_field._simp_1_7",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_mp8",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_018_norms",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_100_to_thirty",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_016_trace_field._simp_1_6",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_lam5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_finrank._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_gen8",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_halfProd_range._proof_1_5",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_prim_not_real._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_H4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_lam_eq._simp_1_8",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_finrank._proof_1_3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_descent",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_100_three_groups._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_095a_one_class",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_tf5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_sin_prod._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_H_odd",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_018_fund_units",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_tpp_table._proof_1_14",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_minpoly_of",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_009_values",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_sin_sym._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_018_traces_disc5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_two_cos",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_sqrt8",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_norm8",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_fd12",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_cyc6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_095a_matrices",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_100_unit_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key12._proof_1_7",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_cos_finrank",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_cyc_val_other._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_lam_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_cyc_val_other._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_cyc_even",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_H2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_real_of_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_101a_quadratic_set._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_101a_minpolys",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_finrank",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_norm_gen",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_018_traces_disc8",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_c7",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_norm7",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key8._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_tpp_table._proof_1_9",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_016_trace_field._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_016_trace_field._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key5._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_H_sq_rat._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_halfProd_range._proof_1_6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_100_to_thirty._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_tpp_table._proof_1_10",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_unit_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_tpp_table._proof_1_12",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_018_traces_disc8._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key12._proof_1_13",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_tpp_table._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_lam_deg_val",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_H_val",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_tpp_table._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key12._proof_1_5",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_009_agree_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key8._proof_1_6",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_018_traces_disc5._simp_1_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_totient_small._proof_1_3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_H_even",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_cyc_even._proof_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_101a_quadratic_set._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key8._proof_1_7",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_gen5._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_gen5._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_totient_small._proof_1_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_cos_finrank._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_lam_eq._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_gap4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_quadratic_iff._proof_1_5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_gap6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_cyc8",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_gap_deg._proof_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_same_real_field._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_gap_deg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_same_real_field",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_100_to_thirty._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_018_trace_fields",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_cyc3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_unit_iff._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_018_traces_disc12",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_100_three_groups._simp_1_5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_sqrt12",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_H_even._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_inv_one_add",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_inv_one_add._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_mp7",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key8._proof_1_5",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_rat_deg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_lam_eq._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key12._proof_1_6",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_H_even._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_mp6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_quadratic_iff._simp_1_4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_H_odd._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_H_pos",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_ceil",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_H_odd._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_cyc_odd",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_lam_finrank_val",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_H_sq_ge._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_trace_nat._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_018_traces_disc12._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_cyc7",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_016_trace_field._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_phi_iff._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_deg4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_lam6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_cyc_val_tpp._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_prim_not_real",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_100_three_groups",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_100_to_thirty._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_009_halfProd_degree._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_adjoin_two_mul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_gen5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_halfProd_range._simp_1_3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_101a_units",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_095a_lambda5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_100_value_other",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_totient_small",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_tpp_table._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_norm3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_quadratic_iff._proof_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_101a_quadratic_set",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_quadratic_iff._proof_1_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_016_trace_field._simp_1_9",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_norm4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "RootAtlas.Cyclotomic.ra_016_trace_field._simp_1_8",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_degree_q",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_gen5._proof_1_5",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_sl_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key12",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_totient_small._proof_1_5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Cyclotomic.Solution",
+      "theorem": "_private.RootAtlas.Cyclotomic.Solution.0.RootAtlas.Cyclotomic.ra_aux_key5._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "challenge_digests": [
+    {
+      "unit": "./RootAtlas/Cyclotomic",
+      "sha256": "8024a0823ca870c18a04ed982191561cbbcb27261d26db925dae96a164761ffe",
+      "signed": "8024a0823ca870c18a04ed982191561cbbcb27261d26db925dae96a164761ffe"
+    }
+  ],
+  "file_hashes": {
+    "./RootAtlas/Cyclotomic/Challenge.lean": "8024a0823ca870c18a04ed982191561cbbcb27261d26db925dae96a164761ffe",
+    "./RootAtlas/Cyclotomic/Solution.lean": "64b03ac4c959c8344bb35affd833b7b628e95050278f48b98936a71af9fefdc1",
+    "./RootAtlas/Cyclotomic/comparator.json": "7489ebc72d0f8a89d0a1fb127db81fa80e690af63b326b5320a4d566f8479511",
+    "./RootAtlas/Cyclotomic/formalization.yaml": "67ea50be38c192ceb026f7c49859cc063a5fa81597d6baa004a87ee58933f9fd"
+  },
+  "verdict": "PASS",
+  "mode": "unit",
+  "unit": "RootAtlas/Cyclotomic",
+  "arms": "lake_build no_sorry_no_axiom axioms comparator challenge_digest retired_names (lake build: the unit's Challenge and Solution modules by name)"
+}

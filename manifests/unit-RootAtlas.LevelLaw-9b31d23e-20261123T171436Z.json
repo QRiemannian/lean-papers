@@ -1,0 +1,1187 @@
+{
+  "clock": "2026-11-23T17:14:36Z",
+  "commit": "df60960",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_rev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "lake_build_seconds": 5.86,
+  "checks": [
+    {
+      "check": "lake_build",
+      "status": "PASS",
+      "detail": "exit 0 on 2 target(s) (the unit's modules by name) in 5.86s"
+    },
+    {
+      "check": "no_sorry_no_axiom",
+      "status": "PASS",
+      "detail": "2 .lean files scanned"
+    },
+    {
+      "check": "axioms",
+      "status": "PASS",
+      "detail": "1 Solution module(s), 144 theorem(s), all within {propext Classical.choice Quot.sound}"
+    },
+    {
+      "check": "comparator",
+      "status": "PASS",
+      "detail": "1 unit(s) okay (landrun: /Users/qriemannian/Claude/projects/comparator/scripts/fake-landrun.sh)"
+    },
+    {
+      "check": "challenge_digest",
+      "status": "PASS",
+      "detail": "1 Challenge.lean digest(s) equal the signed statement_sha256"
+    },
+    {
+      "check": "retired_names",
+      "status": "PASS",
+      "detail": "0 hits for the four retired names"
+    }
+  ],
+  "build_targets": [
+    {
+      "target": "RootAtlas.LevelLaw.Challenge",
+      "exit": 0
+    },
+    {
+      "target": "RootAtlas.LevelLaw.Solution",
+      "exit": 0
+    }
+  ],
+  "axioms": [
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_fund_of_check._proof_1_8",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.IsFundUnit._proof_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight._simp_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_059_conductor._proof_1_11",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_059_conductor",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_families._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_fund_of_min",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_S_mul._simp_1_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_068_seventeen._proof_1_3",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_059_fundamental_unit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_eight_one._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_not_both._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_degree._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_068_seventeen._proof_1_2",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight._proof_1_8",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_030_kernel_minimal._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_not_both._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_pos_of_fund._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_floorN_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight._proof_1_15",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_fund_of_check._proof_1_5",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_families",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_floorN_trace._simp_1_6",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_floorN_trace._simp_1_7",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_floorN_trace._simp_1_4",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_floorN_trace._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.IsLargerEigenvalue._proof_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.IsUnitPair.eq_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_degree_dichotomy._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_022_level_law_general._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_059_conductor._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_S_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_rat_nsq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_nsq_prod",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_nsq_prod._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight._proof_1_27",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_not_both._proof_1_5",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight._proof_1_13",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight._proof_1_21",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_022_level_law_general",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_sqf._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_S_ne_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_sqf_unique",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_degree_dichotomy",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_fund_of_check._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_fund_of_check",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_degree_dichotomy._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_059_conductor._proof_1_9",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_S_mul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_fund_of_check._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_059_fundamental_unit._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_isLarger_of",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight._proof_1_26",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_rat_sep",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_sqf",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_not_both._proof_1_6",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_fund_of_check._proof_1_7",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_lin4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_deg_four._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight._proof_1_14",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_parity._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight._proof_1_6",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_S_inv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight._proof_1_19",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_floorN_trace'",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_parity._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight._proof_1_9",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_nsq_dec._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_deg_four._proof_1_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight._proof_1_11",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_isLarger_unique",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_S_zpow",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_deg_four",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight._proof_1_18",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_degree",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_S_mul._simp_1_3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_eight_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_059_fundamental_unit._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.floorN.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight._proof_1_5",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_S_neg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight._proof_1_23",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_fund_of_check._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_fund_of_check._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_059_conductor._proof_1_6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_sqf._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_closure_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight._proof_1_25",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_floorN_trace._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_022_level_law_general._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_nsq_prod._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight._simp_1_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_floorN_trace._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_nsq_prod._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_floorN_trace._simp_1_8",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight._proof_1_22",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight._proof_1_24",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_068_vacuous",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_060_length_reading",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_parity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_S_mul._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_030_kernel_minimal",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_not_both",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_degree_dichotomy._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_059_conductor._proof_1_5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_isLarger_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight._proof_1_20",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight._proof_1_4",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_not_both._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_trace_mul_self",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_not_both._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight._proof_1_10",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight._proof_1_16",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_059_conductor._proof_1_7",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight._proof_1_12",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_core",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_eps_larger",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_degree._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_fund_of_check._proof_1_12",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_fund_of_check._proof_1_10",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_families._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_pos_of_fund",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_deg_two",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_059_conductor._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.IsLargerEigenvalue._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_fund_of_check._proof_1_9",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_nsq_prod._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_022_level_law",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_hasEig_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_fund_of_check._proof_1_11",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_030_not_only",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_isLarger_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight._proof_1_7",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_S_mul._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_059_conductor._proof_1_12",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_068_seventeen",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_033_eight._proof_1_17",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_060_companion",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_059_conductor._proof_1_10",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ra_059_conductor._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_nsq_dec",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_fund_of_check._proof_1_6",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.LevelLaw.Solution",
+      "theorem": "RootAtlas.LevelLaw.ll_floorN_det",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "challenge_digests": [
+    {
+      "unit": "./RootAtlas/LevelLaw",
+      "sha256": "8fc81d7149f8f5c035b88d63d9c39604e44bb335dee62983d5475a6e409d4617",
+      "signed": "8fc81d7149f8f5c035b88d63d9c39604e44bb335dee62983d5475a6e409d4617"
+    }
+  ],
+  "file_hashes": {
+    "./RootAtlas/LevelLaw/Challenge.lean": "8fc81d7149f8f5c035b88d63d9c39604e44bb335dee62983d5475a6e409d4617",
+    "./RootAtlas/LevelLaw/Solution.lean": "9b31d23ed21613d1bfcec6b57e1eb677728d3de0186b55eff0f87b4b174ad3d3",
+    "./RootAtlas/LevelLaw/comparator.json": "639a062d88b9611caebea1ef9e0bc051f6fab65ddb0f526c077c8845f5ca4fcf",
+    "./RootAtlas/LevelLaw/formalization.yaml": "8523225d05b06e17b1625601d6fefb8d7c1fba8aa9e54ec758174d4486c47892"
+  },
+  "verdict": "PASS",
+  "mode": "unit",
+  "unit": "RootAtlas/LevelLaw",
+  "arms": "lake_build no_sorry_no_axiom axioms comparator challenge_digest retired_names (lake build: the unit's Challenge and Solution modules by name)"
+}

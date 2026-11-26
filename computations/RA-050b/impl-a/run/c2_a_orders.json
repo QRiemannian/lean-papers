@@ -1,0 +1,163 @@
+{
+ "definition": "order of the image of W in PSL(2,F4)=SL(2,F4) (reduction mod 2, order by repeated multiplication), histogram per k over sequences and over classes",
+ "per_k_classes": [
+  {
+   "k": 1,
+   "order_counts": {
+    "2": 4
+   }
+  },
+  {
+   "k": 2,
+   "order_counts": {
+    "1": 4,
+    "5": 6
+   }
+  },
+  {
+   "k": 3,
+   "order_counts": {
+    "2": 24
+   }
+  },
+  {
+   "k": 4,
+   "order_counts": {
+    "1": 16,
+    "5": 54
+   }
+  },
+  {
+   "k": 5,
+   "order_counts": {
+    "2": 208
+   }
+  },
+  {
+   "k": 6,
+   "order_counts": {
+    "1": 150,
+    "5": 550
+   }
+  },
+  {
+   "k": 7,
+   "order_counts": {
+    "2": 2344
+   }
+  },
+  {
+   "k": 8,
+   "order_counts": {
+    "1": 1648,
+    "5": 6582
+   }
+  },
+  {
+   "k": 9,
+   "order_counts": {
+    "2": 29144
+   }
+  },
+  {
+   "k": 10,
+   "order_counts": {
+    "1": 21082,
+    "5": 83886
+   }
+  },
+  {
+   "k": 11,
+   "order_counts": {
+    "2": 381304
+   }
+  },
+  {
+   "k": 12,
+   "order_counts": {
+    "1": 279710,
+    "5": 1118790
+   }
+  }
+ ],
+ "per_k_sequences": [
+  {
+   "k": 1,
+   "order_counts": {
+    "2": 4
+   }
+  },
+  {
+   "k": 2,
+   "order_counts": {
+    "1": 4,
+    "5": 12
+   }
+  },
+  {
+   "k": 3,
+   "order_counts": {
+    "2": 64
+   }
+  },
+  {
+   "k": 4,
+   "order_counts": {
+    "1": 52,
+    "5": 204
+   }
+  },
+  {
+   "k": 5,
+   "order_counts": {
+    "2": 1024
+   }
+  },
+  {
+   "k": 6,
+   "order_counts": {
+    "1": 820,
+    "5": 3276
+   }
+  },
+  {
+   "k": 7,
+   "order_counts": {
+    "2": 16384
+   }
+  },
+  {
+   "k": 8,
+   "order_counts": {
+    "1": 13108,
+    "5": 52428
+   }
+  },
+  {
+   "k": 9,
+   "order_counts": {
+    "2": 262144
+   }
+  },
+  {
+   "k": 10,
+   "order_counts": {
+    "1": 209716,
+    "5": 838860
+   }
+  },
+  {
+   "k": 11,
+   "order_counts": {
+    "2": 4194304
+   }
+  },
+  {
+   "k": 12,
+   "order_counts": {
+    "1": 3355444,
+    "5": 13421772
+   }
+  }
+ ]
+}

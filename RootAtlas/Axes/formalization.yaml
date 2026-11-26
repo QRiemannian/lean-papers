@@ -1,0 +1,84 @@
+# Unit RA-Axes (RootAtlas/Axes) — per-unit record
+unit: "RA-Axes"
+module_path: "RootAtlas/Axes"
+namespace: "RootAtlas.Axes"
+paper: "The Root Atlas of the Modular Neighborhood"
+pdf_sha256: "e08954fc5b5970ffdab42bd9ebd48fde40cab7ec418052230e9ffc07a3e2e00f"
+source_sha256: "4467dd959a8a030d1a840fa751ebdba450048ac1cbf45767f4cb07e09daa1dc5"
+mathlib_rev: "db584cd6d46c92f209a44c0f1c829460d327499d"
+toolchain: "leanprover/lean4:v4.33.0"
+definitions:
+  - name: "RootAtlas.Axes.heckeS"
+    locus: "(5.2), B1-PUB.md l. 1413; (7.1), l. 2206"
+  - name: "RootAtlas.Axes.heckeT"
+    locus: "(5.2), B1-PUB.md l. 1414"
+  - name: "RootAtlas.Axes.heckeGroup"
+    locus: "(5.2), B1-PUB.md l. 1411-1415; (2.1), l. 335-338"
+  - name: "RootAtlas.Axes.IsBdryFix"
+    locus: "the axis of TST via its fixed points, B1-PUB.md l. 1749; fixed points (7.4), l. 2225-2227"
+  - name: "RootAtlas.Axes.axis"
+    locus: "first use §1.5, B1-PUB.md l. 283; l. 1749; never defined in words"
+  - name: "RootAtlas.Axes.IsUnitPair"
+    locus: "ε_D and Reg, §1.5, B1-PUB.md l. 286-287; restated from specs/RA-022.md §3"
+  - name: "RootAtlas.Axes.IsFundUnit"
+    locus: "ε_D and Reg, §1.5, B1-PUB.md l. 286-287; restated from specs/RA-022.md §3"
+rows:
+  - row: "L:RA-055a"
+    theorems:
+      - "RootAtlas.Axes.ra_055a_TST"
+    status: "PROVED"
+    route: "printed"
+    beyond: false
+    spec: "specs/RA-055a.md §5"
+    note: "Proposition 5.12, (5.36), §5.6, B1-PUB.md l. 1745-1748; convention: S, T the real 2×2 matrices printed in (5.2), (5.36) an exact matrix identity with exact trace 2λ, over q ≥ 3; no definition used; no surface change"
+  - row: "L:RA-055b"
+    theorems: []
+    status: "HELD"
+    count_held: "RC-04"
+    note: "Proposition 5.12's axis clause and (5.37): at q = 3, TST is parabolic and has no axis; correction candidate RC-04; no spec, no statement"
+  - row: "L:RA-056"
+    theorems:
+      - "RootAtlas.Axes.ra_056_closest_approach"
+      - "RootAtlas.Axes.ra_056_cosh_chain"
+    status: "PROVED"
+    route: "printed"
+    v3_mark: "V3: the Lean proof follows the printed one; specs/_V3-RA-Axes.md, 2026-11-23"
+    beyond: false
+    spec: "specs/RA-056.md §5"
+    note: "Proposition 5.13, (5.38), proof (5.40)-(5.41), §5.6, B1-PUB.md l. 1772-1792; convention: SL(2, ℝ) acting on UpperHalfPlane, axis and distance PSL-invariant, distance = Metric.infDist; ½ Reg ℚ(√5) carried by IsFundUnit 5 1 1; no surface change"
+  - row: "L:RA-079"
+    theorems:
+      - "RootAtlas.Axes.ra_079_A"
+      - "RootAtlas.Axes.ra_079_i"
+      - "RootAtlas.Axes.ra_079_ii"
+      - "RootAtlas.Axes.ra_079_iii"
+      - "RootAtlas.Axes.ra_079_v"
+    status: "PROVED"
+    count_held: "RC-24 — on clause (v) only (ra_079_v): the print (l. 2476-2477) is false at q = 3 at class level; the Lean states the matrix reading the correction prints"
+    route: "other"
+    v3_mark: "V3: clause (iii) is not proved through the half-turn product (BUILD-LOG ROUTE-NOTE l. 112); specs/_V3-RA-Axes.md, 2026-11-23"
+    beyond: false
+    spec: "specs/RA-079.md §5"
+    note: "Proposition 7.9, preamble and (i), (ii), (iii), (v), (7.22)-(7.25), §7, B1-PUB.md l. 2448-2466, l. 2476-2480; clause (iv) is RA-080, not here; convention: SL(2, ℝ) acting on UpperHalfPlane; trace and (i) exact; (ii) TST = (TS)²S as the PSL disjunction A = R²S ∨ A = −(R²S), (TS)² exact; half-turn = fixes the point and squares to −1; (v) sign-blind; no surface change"
+  - row: "L:RA-112a"
+    theorems:
+      - "RootAtlas.Axes.ra_112a_home_point"
+    status: "PROVED"
+    route: "printed"
+    beyond: false
+    spec: "specs/RA-112a.md §5"
+    note: "(11.10) at the home point z₀ = e^{iπ/5}, §11, B1-PUB.md l. 3652-3661; convention: SL(2, ℝ) acting on UpperHalfPlane, axis and distance PSL-invariant, distance = Metric.infDist; the orbit minimum (RA-112b) not claimed; no surface change"
+authors:
+  - "Andri Sigurgeirsson Vidalin"
+automation:
+  methods:
+    - "Claude models (Anthropic), as agents"
+statement_sha256_draft: "be625808d12837754475dc4490294e28d0f59bb0aa20826d76fd8d5dc21c1f40"
+statement_sha256: "be625808d12837754475dc4490294e28d0f59bb0aa20826d76fd8d5dc21c1f40"
+v2_signed: "2026-11-23T12:36:47Z"
+proofs_phase:
+  closed: "2026-11-23T13:04:01Z"
+  solution: "RootAtlas/Axes/Solution.lean"
+  theorems_proved: 9
+  comparator: "Your solution is okay! (exit 0, 2026-11-23T13:02:41Z; landrun = the macOS shim, not sandboxed)"
+  axioms: ["propext", "Classical.choice", "Quot.sound"]

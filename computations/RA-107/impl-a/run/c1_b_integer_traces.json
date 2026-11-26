@@ -1,0 +1,305 @@
+{
+ "cumulative": [
+  {
+   "integer_values": [
+    -2
+   ],
+   "k<=": 1
+  },
+  {
+   "integer_values": [
+    -2,
+    2
+   ],
+   "k<=": 2
+  },
+  {
+   "integer_values": [
+    -2,
+    2
+   ],
+   "k<=": 3
+  },
+  {
+   "integer_values": [
+    -2,
+    2
+   ],
+   "k<=": 4
+  },
+  {
+   "integer_values": [
+    -2,
+    2
+   ],
+   "k<=": 5
+  },
+  {
+   "integer_values": [
+    -2,
+    2
+   ],
+   "k<=": 6
+  },
+  {
+   "integer_values": [
+    -2,
+    2
+   ],
+   "k<=": 7
+  },
+  {
+   "integer_values": [
+    -2,
+    2
+   ],
+   "k<=": 8
+  },
+  {
+   "integer_values": [
+    -2,
+    2
+   ],
+   "k<=": 9
+  },
+  {
+   "integer_values": [
+    -2,
+    2
+   ],
+   "k<=": 10
+  },
+  {
+   "integer_values": [
+    -2,
+    2
+   ],
+   "k<=": 11
+  },
+  {
+   "integer_values": [
+    -2,
+    2
+   ],
+   "k<=": 12
+  }
+ ],
+ "definition": "integer traces (y=0) realized by syllable words, per k and cumulatively, with one witness word (smallest sequence = canonical rotation at the first k)",
+ "first_witness": [
+  {
+   "first_k": 1,
+   "value": -2,
+   "witness": [
+    1
+   ]
+  },
+  {
+   "first_k": 2,
+   "value": 2,
+   "witness": [
+    1,
+    1
+   ]
+  }
+ ],
+ "per_k": [
+  {
+   "integer_traces": [
+    {
+     "value": -2,
+     "witness": [
+      1
+     ]
+    }
+   ],
+   "k": 1
+  },
+  {
+   "integer_traces": [
+    {
+     "value": 2,
+     "witness": [
+      1,
+      1
+     ]
+    }
+   ],
+   "k": 2
+  },
+  {
+   "integer_traces": [
+    {
+     "value": -2,
+     "witness": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "k": 3
+  },
+  {
+   "integer_traces": [
+    {
+     "value": 2,
+     "witness": [
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "k": 4
+  },
+  {
+   "integer_traces": [
+    {
+     "value": -2,
+     "witness": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "k": 5
+  },
+  {
+   "integer_traces": [
+    {
+     "value": 2,
+     "witness": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "k": 6
+  },
+  {
+   "integer_traces": [
+    {
+     "value": -2,
+     "witness": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "k": 7
+  },
+  {
+   "integer_traces": [
+    {
+     "value": 2,
+     "witness": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "k": 8
+  },
+  {
+   "integer_traces": [
+    {
+     "value": -2,
+     "witness": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "k": 9
+  },
+  {
+   "integer_traces": [
+    {
+     "value": 2,
+     "witness": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "k": 10
+  },
+  {
+   "integer_traces": [
+    {
+     "value": -2,
+     "witness": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "k": 11
+  },
+  {
+   "integer_traces": [
+    {
+     "value": 2,
+     "witness": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "k": 12
+  }
+ ]
+}

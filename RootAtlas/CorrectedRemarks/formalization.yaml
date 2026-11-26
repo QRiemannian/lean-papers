@@ -1,0 +1,93 @@
+# Unit RootAtlas.CorrectedRemarks (RootAtlas/CorrectedRemarks) — per-unit record (PHASE statements)
+unit: "RootAtlas.CorrectedRemarks"
+module_path: "RootAtlas/CorrectedRemarks"
+namespace: "RootAtlas.CorrectedRemarks"
+paper: "The Root Atlas of the Modular Neighborhood"
+pdf_sha256: "cd949595e58ae4332828abff010b6f45c5867ebcedbcaa3d999d43cd2117f29a"
+source_sha256: "4d107d3373891121afc8f5eeeeaf55d674928aefb41732d579668986316ea741"
+edition: "corrected, served since 2026-11-24"
+mathlib_rev: "db584cd6d46c92f209a44c0f1c829460d327499d"
+toolchain: "leanprover/lean4:v4.33.0"
+definitions:
+  - name: "RootAtlas.CorrectedRemarks.realizedTraceSet"
+    object: "Θ(G), the realized trace set, up to sign"
+    locus: "§1.5 corrected B1-PUB.md l. 282-284; text from specs/RA-046-rem-ce.md §3"
+    origin: "RootAtlas.EvenStages.realizedTraceSet (RootAtlas/EvenStages/Challenge.lean l. 50-52), body byte-identical"
+  - name: "RootAtlas.CorrectedRemarks.RMat"
+    object: "the real 2 × 2 matrices"
+    locus: "(5.2) corrected B1-PUB.md l. 1416-1420; text from specs/RA-050a-attr-ce.md §3"
+    origin: "RootAtlas.Golden.RMat (RootAtlas/Golden/Challenge.lean l. 47), body byte-identical"
+  - name: "RootAtlas.CorrectedRemarks.S"
+    object: "S = [[0, -1], [1, 0]]"
+    locus: "(5.2) corrected B1-PUB.md l. 1418; text from specs/RA-050a-attr-ce.md §3"
+    origin: "RootAtlas.Golden.S (RootAtlas/Golden/Challenge.lean l. 50), body byte-identical"
+  - name: "RootAtlas.CorrectedRemarks.T"
+    object: "T = [[1, λ₅], [0, 1]], λ₅ = φ"
+    locus: "(5.2) corrected B1-PUB.md l. 1419 with (5.15) l. 1540; text from specs/RA-050a-attr-ce.md §3"
+    origin: "RootAtlas.Golden.T (RootAtlas/Golden/Challenge.lean l. 53), body byte-identical"
+  - name: "RootAtlas.CorrectedRemarks.R"
+    object: "R = TS"
+    locus: "(5.16) corrected B1-PUB.md l. 1548; text from specs/RA-050a-attr-ce.md §3"
+    origin: "RootAtlas.Golden.R (RootAtlas/Golden/Challenge.lean l. 56), body byte-identical"
+  - name: "RootAtlas.CorrectedRemarks.word"
+    object: "W = R^{a₁} S ⋯ R^{a_k} S, the cyclic word (a₁, …, a_k) of syllable count k"
+    locus: "(5.17) corrected B1-PUB.md l. 1552; cyclic word l. 1554-1555; text from specs/RA-050a-attr-ce.md §3"
+    origin: "RootAtlas.Golden.word (RootAtlas/Golden/Challenge.lean l. 69), body byte-identical"
+rows:
+  - row: "RA-046-rem-ce"
+    leg: "RA-046-rem-ce"
+    answers: "specs/RA-046.md, RootAtlas.EvenStages.ra_046_rem54_margins"
+    theorems:
+      - "RootAtlas.CorrectedRemarks.ra_046_rem_ce_int_side_ge_three"
+      - "RootAtlas.CorrectedRemarks.ra_046_rem_ce_p2_reals"
+      - "RootAtlas.CorrectedRemarks.ra_046_rem_ce_parity_margin"
+      - "RootAtlas.CorrectedRemarks.ra_046_rem_ce_p3_real"
+    status: "PROVED"
+    spec: "specs/RA-046-rem-ce.md §5"
+    grade: "A-local"
+    beyond: false
+    route: "printed"
+    v3_mark: "V3: the Lean proof follows the printed one; specs/_V3-RA-CorrectedRemarks.md, 2026-11-24"
+  - row: "RA-050a-attr-ce"
+    leg: "RA-050a-attr-ce"
+    answers: "specs/RA-050a.md, RootAtlas.Golden.ra_050a_printed"
+    theorems:
+      - "RootAtlas.CorrectedRemarks.ra_050a_attr_ce_constant_words"
+      - "RootAtlas.CorrectedRemarks.ra_050a_attr_ce_elliptic_S"
+    status: "PROVED"
+    spec: "specs/RA-050a-attr-ce.md §5"
+    grade: "A-local"
+    beyond: false
+    route: "printed"
+    v3_mark: "V3: the printed argument — Theorem 5.5's proof, Step 2 (l. 1591–1592) prints it and the Lean proof follows it; the record had other; specs/_V3-RA-CorrectedRemarks.md, 2026-11-24"
+    route_note_before_v3: "not the printed route (the print attributes ±2 to the constant words from the census over cyclically reduced words of syllable length ≤ 12, l. 1642–1646): the Lean proof computes the constant words in closed form — R S = [[−1, −φ], [0, −1]] and, by φ² = φ + 1, R⁴ S = [[−1, 0], [−φ, −1]], so (R S)^k = (−1)^k [[1, kφ], [0, 1]] and (R⁴ S)^k = (−1)^k [[1, 0], [kφ, 1]] by induction on k; the trace is 2(−1)^k ∈ {2, −2} (both realized, k = 2 and k = 1) and the off-diagonal entry (−1)^k k φ ≠ 0 for k ≥ 1 rules out ±1; S's trace 0 and its (0, 0) entry 0 give the elliptic clause directly"
+  - row: "RA-085a-exact-ce"
+    leg: "RA-085a-exact-ce"
+    answers: "specs/RA-085a.md, RootAtlas.Golden.ra_085a_four_phi"
+    theorems:
+      - "RootAtlas.CorrectedRemarks.ra_085a_exact_ce_four_phi"
+    status: "PROVED"
+    spec: "specs/RA-085a-exact-ce.md §5"
+    grade: "A-local"
+    beyond: false
+    route: "printed"
+    v3_mark: "V3: the Lean proof is the direct evaluation the page's value rests on; specs/_V3-RA-CorrectedRemarks.md, 2026-11-24"
+authors:
+  - "Andri Sigurgeirsson Vidalin"
+automation:
+  methods:
+    - "Claude models (Anthropic), as agents"
+statements_not_checked: []
+statement_sha256_draft: "bc9a3c8d42cec16b0d314b0e1c7603d35451a01e30b6debf3c6d122989563f69"
+statement_sha256: "bc9a3c8d42cec16b0d314b0e1c7603d35451a01e30b6debf3c6d122989563f69"
+v2_signed: "2026-11-24T13:39:08Z"
+proofs_phase:
+  closed: "2026-11-24T13:49:46Z"
+  solution: "RootAtlas/CorrectedRemarks/Solution.lean"
+  solution_sha256: "8ebd9003696e874af19c74eb6c685b43127acda654d3034c592ef58243e6f3c9"
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  prelude_rule: "Solution imports Mathlib — 2026-11-24T13:43:44Z (no neighbour Solution imported; no neighbour theorem used; no bridge lemma)"
+  comparator: "bash tools/comparator.sh RootAtlas/CorrectedRemarks, 2026-11-24T13:49:10Z-13:49:41Z: exit 0, Your solution is okay! (landrun: the macOS shim, not sandboxed)"
+  theorems_proved: 7
+  theorems_stated_open: 0
+  rows_open: 0

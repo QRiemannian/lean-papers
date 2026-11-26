@@ -1,0 +1,43 @@
+# date -u: Mon Nov 23 10:46:22 UTC 2026 · command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-044/impl-b && nice -n 10 /opt/homebrew/bin/python3 -I compute.py
+RA-044 implementation B  (integer matrices in Gamma_0(p)^+, exact; float control)
+python 3.14.4
+
+G(4) carried into Gamma_0(2)^+ ; words W = R^a1 S ... R^ak S, k = 1..8
+  words per syllable count k: [3, 9, 27, 81, 243, 729, 2187, 6561]   total 9840  (expected sum (q-1)^k = 9840)
+  rotations: S -> 0, R^1 -> 1*sqrt2, R^2 -> 0, R^3 -> -1*sqrt2
+  Type-model membership failures: 0  (of 9840 words)
+  max relative |float trace - exact trace|: 2.98e-14
+  traces outside Z u sqrt2 Z: 0 (structural: trace_key asserts p | tr M on the Fricke coset)
+  traces outside the closed form of (8.10): 0
+  integer traces realized (signed): 177  range [-338, 1154]
+  sqrt2-multiples realized (signed): 158  range [-338, 577]*sqrt2
+  distinct trace values:
+    WORDS, signed          332
+    WORDS+ROT, signed      335   <- pinned convention (Remark 5.7, as Sec. 8.4 states)
+    WORDS, up to sign      294
+    WORDS+ROT, up to sign  296
+  control: distinct FLOAT traces of the original Hecke words (+ROT, signed): 335  (agrees with the exact count)
+  printed 335 distinct traces; computed 335 -> REPRODUCES
+  printed 'every trace an integer or an integer multiple of sqrt2' -> REPRODUCES
+
+G(6) carried into Gamma_0(3)^+ ; words W = R^a1 S ... R^ak S, k = 1..7
+  words per syllable count k: [5, 25, 125, 625, 3125, 15625, 78125]   total 97655  (expected sum (q-1)^k = 97655)
+  rotations: S -> 0, R^1 -> 1*sqrt3, R^2 -> 1, R^3 -> 0, R^4 -> -1, R^5 -> -1*sqrt3
+  Type-model membership failures: 0  (of 97655 words)
+  max relative |float trace - exact trace|: 5.78e-14
+  traces outside Z u sqrt3 Z: 0 (structural: trace_key asserts p | tr M on the Fricke coset)
+  traces outside the closed form of Sec. 8.4: 0
+  integer traces realized (signed): 1118  range [-10084, 2702]
+  sqrt3-multiples realized (signed): 1007  range [-5042, 1351]*sqrt3
+  distinct trace values:
+    WORDS, signed         2120
+    WORDS+ROT, signed     2125   <- pinned convention (Remark 5.7, as Sec. 8.4 states)
+    WORDS, up to sign     1928
+    WORDS+ROT, up to sign 1931
+  control: distinct FLOAT traces of the original Hecke words (+ROT, signed): 2125  (agrees with the exact count)
+  printed 2125 distinct traces; computed 2125 -> REPRODUCES
+  printed 'every trace an integer or an integer multiple of sqrt3' -> REPRODUCES
+
+elapsed in program: 0.10 s
+RA-044 impl-b: 4 values · 4 reproduce · 0 differ · 0 undetermined
+wall-clock seconds: 0.15

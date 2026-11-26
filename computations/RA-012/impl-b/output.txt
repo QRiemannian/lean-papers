@@ -1,0 +1,158 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-012/impl-b && nice -n 10 /opt/homebrew/bin/python3 -I compute.py   |   date -u: Mon Nov 23 10:32:27 UTC 2026
+RA-012 implementation B  (method 2: SL(2,Z) matrices of trace t reduced to canonical R/L words)
+python 3.14.4
+
+t= 3  box   3 (and   6: same set)  matrices     8  classes 1  canonical words ['LR']  contents [1]
+t= 4  box   4 (and   8: same set)  matrices    16  classes 2  canonical words ['LLR', 'LRR']  contents [1, 1]
+t= 5  box   6 (and  12: same set)  matrices    20  classes 2  canonical words ['LLLR', 'LRRR']  contents [1, 1]
+t= 6  box   9 (and  18: same set)  matrices    56  classes 3  canonical words ['LLLLR', 'LLRR', 'LRRRR']  contents [1, 2, 1]
+t= 7  box  12 (and  24: same set)  matrices    52  classes 3  canonical words ['LLLLLR', 'LRLR', 'LRRRRR']  contents [1, 3, 1]
+t= 8  box  16 (and  32: same set)  matrices    88  classes 4  canonical words ['LLLLLLR', 'LLLRR', 'LLRRR', 'LRRRRRR']  contents [1, 1, 1, 1]
+t= 9  box  20 (and  40: same set)  matrices    60  classes 2  canonical words ['LLLLLLLR', 'LRRRRRRR']  contents [1, 1]
+t=10  box  25 (and  50: same set)  matrices   208  classes 6  canonical words ['LLLLLLLLR', 'LLLLRR', 'LLRLR', 'LLRRRR', 'LRLRR', 'LRRRRRRRR']  contents [1, 2, 1, 2, 1, 1]
+t=11  box  30 (and  60: same set)  matrices   124  classes 3  canonical words ['LLLLLLLLLR', 'LLLRRR', 'LRRRRRRRRR']  contents [1, 3, 1]
+t=12  box  36 (and  72: same set)  matrices   168  classes 4  canonical words ['LLLLLLLLLLR', 'LLLLLRR', 'LLRRRRR', 'LRRRRRRRRRR']  contents [1, 1, 1, 1]
+cross-checks: canonical key invariant under 6400 conjugations; content constant on every class; every class word matrix lies in the box and reduces to itself
+
+t= 2  parabolic classes found in growing boxes (box, classes): [(4, 8), (8, 16), (16, 32), (32, 64)]; T^n (0 < |n| <= 40) give 80 pairwise distinct canonical words -> unbounded
+t= 0  elliptic: SL(2,Z) classes of trace 0: 2; PSL(2,Z) classes of |trace| 0: 1; positive-definite primitive (c > 0, content 1): 1
+t= 1  elliptic: SL(2,Z) classes of trace 1: 2; PSL(2,Z) classes of |trace| 1: 2; positive-definite primitive (c > 0, content 1): 1
+
+Table 2.2, printed beside computed:
+ t = 0
+  D = t^2 - 4                                                printed: -4                           computed: -4                           REPRODUCES
+  D0 (fundamental discriminant)                              printed: -4                           computed: -4                           REPRODUCES
+  f (conductor, D = f^2 D0)                                  printed: 1                            computed: 1                            REPRODUCES
+  field Q(sqrt m), m                                         printed: -1                           computed: -1                           REPRODUCES
+  h+(D) (positive-definite primitive classes)                printed: 1                            computed: 1                            REPRODUCES
+  oriented = sum_{d|f} h+(d^2 D0) (pinned, l.473-474)        printed: 1                            computed: 1                            REPRODUCES
+  eps (unit group of an imaginary quadratic order)           printed: finite                       computed: finite                       REPRODUCES
+  S-rec. (a symmetric matrix of trace t exists)              printed: no                           computed: no                           REPRODUCES
+ t = 1
+  D = t^2 - 4                                                printed: -3                           computed: -3                           REPRODUCES
+  D0 (fundamental discriminant)                              printed: -3                           computed: -3                           REPRODUCES
+  f (conductor, D = f^2 D0)                                  printed: 1                            computed: 1                            REPRODUCES
+  field Q(sqrt m), m                                         printed: -3                           computed: -3                           REPRODUCES
+  h+(D) (positive-definite primitive classes)                printed: 1                            computed: 1                            REPRODUCES
+  oriented = sum_{d|f} h+(d^2 D0) (pinned, l.473-474)        printed: 1                            computed: 1                            REPRODUCES
+  eps (unit group of an imaginary quadratic order)           printed: finite                       computed: finite                       REPRODUCES
+  S-rec. (a symmetric matrix of trace t exists)              printed: no                           computed: no                           REPRODUCES
+ t = 2
+  D = t^2 - 4                                                printed: 0                            computed: 0                            REPRODUCES
+  oriented classes (count over growing boxes)                printed: inf                          computed: inf                          REPRODUCES
+ t = 3
+  D = t^2 - 4                                                printed: 5                            computed: 5                            REPRODUCES
+  D0 (fundamental discriminant)                              printed: 5                            computed: 5                            REPRODUCES
+  f (conductor, D = f^2 D0)                                  printed: 1                            computed: 1                            REPRODUCES
+  field Q(sqrt m), m                                         printed: 5                            computed: 5                            REPRODUCES
+  h+(D) (classes with content 1)                             printed: 1                            computed: 1                            REPRODUCES
+  oriented (classes of trace t)                              printed: 1                            computed: 1                            REPRODUCES
+  eps = (x + y sqrt D0)/2 as (x, y)  [printed phi]           printed: (1, 1)                       computed: (1, 1)                       REPRODUCES
+  N(eps)                                                     printed: -1                           computed: -1                           REPRODUCES
+  S-rec. (a reciprocal class; = a symmetric class)           printed: yes                          computed: yes                          REPRODUCES
+ t = 4
+  D = t^2 - 4                                                printed: 12                           computed: 12                           REPRODUCES
+  D0 (fundamental discriminant)                              printed: 12                           computed: 12                           REPRODUCES
+  f (conductor, D = f^2 D0)                                  printed: 1                            computed: 1                            REPRODUCES
+  field Q(sqrt m), m                                         printed: 3                            computed: 3                            REPRODUCES
+  h+(D) (classes with content 1)                             printed: 2                            computed: 2                            REPRODUCES
+  oriented (classes of trace t)                              printed: 2                            computed: 2                            REPRODUCES
+  eps = (x + y sqrt D0)/2 as (x, y)  [printed 2+sqrt3]       printed: (4, 1)                       computed: (4, 1)                       REPRODUCES
+  N(eps)                                                     printed: 1                            computed: 1                            REPRODUCES
+  S-rec. (a reciprocal class; = a symmetric class)           printed: no                           computed: no                           REPRODUCES
+ t = 5
+  D = t^2 - 4                                                printed: 21                           computed: 21                           REPRODUCES
+  D0 (fundamental discriminant)                              printed: 21                           computed: 21                           REPRODUCES
+  f (conductor, D = f^2 D0)                                  printed: 1                            computed: 1                            REPRODUCES
+  field Q(sqrt m), m                                         printed: 21                           computed: 21                           REPRODUCES
+  h+(D) (classes with content 1)                             printed: 2                            computed: 2                            REPRODUCES
+  oriented (classes of trace t)                              printed: 2                            computed: 2                            REPRODUCES
+  eps = (x + y sqrt D0)/2 as (x, y)  [printed (5+sqrt21)/2]  printed: (5, 1)                       computed: (5, 1)                       REPRODUCES
+  N(eps)                                                     printed: 1                            computed: 1                            REPRODUCES
+  S-rec. (a reciprocal class; = a symmetric class)           printed: no                           computed: no                           REPRODUCES
+ t = 6
+  D = t^2 - 4                                                printed: 32                           computed: 32                           REPRODUCES
+  D0 (fundamental discriminant)                              printed: 8                            computed: 8                            REPRODUCES
+  f (conductor, D = f^2 D0)                                  printed: 2                            computed: 2                            REPRODUCES
+  field Q(sqrt m), m                                         printed: 2                            computed: 2                            REPRODUCES
+  h+(D) (classes with content 1)                             printed: 2                            computed: 2                            REPRODUCES
+  oriented (classes of trace t)                              printed: 3                            computed: 3                            REPRODUCES
+  eps = (x + y sqrt D0)/2 as (x, y)  [printed 1+sqrt2]       printed: (2, 1)                       computed: (2, 1)                       REPRODUCES
+  N(eps)                                                     printed: -1                           computed: -1                           REPRODUCES
+  S-rec. (a reciprocal class; = a symmetric class)           printed: yes                          computed: yes                          REPRODUCES
+ t = 7
+  D = t^2 - 4                                                printed: 45                           computed: 45                           REPRODUCES
+  D0 (fundamental discriminant)                              printed: 5                            computed: 5                            REPRODUCES
+  f (conductor, D = f^2 D0)                                  printed: 3                            computed: 3                            REPRODUCES
+  field Q(sqrt m), m                                         printed: 5                            computed: 5                            REPRODUCES
+  h+(D) (classes with content 1)                             printed: 2                            computed: 2                            REPRODUCES
+  oriented (classes of trace t)                              printed: 3                            computed: 3                            REPRODUCES
+  eps = (x + y sqrt D0)/2 as (x, y)  [printed phi]           printed: (1, 1)                       computed: (1, 1)                       REPRODUCES
+  N(eps)                                                     printed: -1                           computed: -1                           REPRODUCES
+  S-rec. (a reciprocal class; = a symmetric class)           printed: yes                          computed: yes                          REPRODUCES
+ t = 8
+  D = t^2 - 4                                                printed: 60                           computed: 60                           REPRODUCES
+  D0 (fundamental discriminant)                              printed: 60                           computed: 60                           REPRODUCES
+  f (conductor, D = f^2 D0)                                  printed: 1                            computed: 1                            REPRODUCES
+  field Q(sqrt m), m                                         printed: 15                           computed: 15                           REPRODUCES
+  h+(D) (classes with content 1)                             printed: 4                            computed: 4                            REPRODUCES
+  oriented (classes of trace t)                              printed: 4                            computed: 4                            REPRODUCES
+  eps = (x + y sqrt D0)/2 as (x, y)  [printed 4+sqrt15]      printed: (8, 1)                       computed: (8, 1)                       REPRODUCES
+  N(eps)                                                     printed: 1                            computed: 1                            REPRODUCES
+  S-rec. (a reciprocal class; = a symmetric class)           printed: no                           computed: no                           REPRODUCES
+ t = 9
+  D = t^2 - 4                                                printed: 77                           computed: 77                           REPRODUCES
+  D0 (fundamental discriminant)                              printed: 77                           computed: 77                           REPRODUCES
+  f (conductor, D = f^2 D0)                                  printed: 1                            computed: 1                            REPRODUCES
+  field Q(sqrt m), m                                         printed: 77                           computed: 77                           REPRODUCES
+  h+(D) (classes with content 1)                             printed: 2                            computed: 2                            REPRODUCES
+  oriented (classes of trace t)                              printed: 2                            computed: 2                            REPRODUCES
+  eps = (x + y sqrt D0)/2 as (x, y)  [printed (9+sqrt77)/2]  printed: (9, 1)                       computed: (9, 1)                       REPRODUCES
+  N(eps)                                                     printed: 1                            computed: 1                            REPRODUCES
+  S-rec. (a reciprocal class; = a symmetric class)           printed: no                           computed: no                           REPRODUCES
+ t = 10
+  D = t^2 - 4                                                printed: 96                           computed: 96                           REPRODUCES
+  D0 (fundamental discriminant)                              printed: 24                           computed: 24                           REPRODUCES
+  f (conductor, D = f^2 D0)                                  printed: 2                            computed: 2                            REPRODUCES
+  field Q(sqrt m), m                                         printed: 6                            computed: 6                            REPRODUCES
+  h+(D) (classes with content 1)                             printed: 4                            computed: 4                            REPRODUCES
+  oriented (classes of trace t)                              printed: 6                            computed: 6                            REPRODUCES
+  eps = (x + y sqrt D0)/2 as (x, y)  [printed 5+2sqrt6]      printed: (10, 2)                      computed: (10, 2)                      REPRODUCES
+  N(eps)                                                     printed: 1                            computed: 1                            REPRODUCES
+  S-rec. (a reciprocal class; = a symmetric class)           printed: no                           computed: no                           REPRODUCES
+ t = 11
+  D = t^2 - 4                                                printed: 117                          computed: 117                          REPRODUCES
+  D0 (fundamental discriminant)                              printed: 13                           computed: 13                           REPRODUCES
+  f (conductor, D = f^2 D0)                                  printed: 3                            computed: 3                            REPRODUCES
+  field Q(sqrt m), m                                         printed: 13                           computed: 13                           REPRODUCES
+  h+(D) (classes with content 1)                             printed: 2                            computed: 2                            REPRODUCES
+  oriented (classes of trace t)                              printed: 3                            computed: 3                            REPRODUCES
+  eps = (x + y sqrt D0)/2 as (x, y)  [printed (3+sqrt13)/2]  printed: (3, 1)                       computed: (3, 1)                       REPRODUCES
+  N(eps)                                                     printed: -1                           computed: -1                           REPRODUCES
+  S-rec. (a reciprocal class; = a symmetric class)           printed: yes                          computed: yes                          REPRODUCES
+ t = 12
+  D = t^2 - 4                                                printed: 140                          computed: 140                          REPRODUCES
+  D0 (fundamental discriminant)                              printed: 140                          computed: 140                          REPRODUCES
+  f (conductor, D = f^2 D0)                                  printed: 1                            computed: 1                            REPRODUCES
+  field Q(sqrt m), m                                         printed: 35                           computed: 35                           REPRODUCES
+  h+(D) (classes with content 1)                             printed: 4                            computed: 4                            REPRODUCES
+  oriented (classes of trace t)                              printed: 4                            computed: 4                            REPRODUCES
+  eps = (x + y sqrt D0)/2 as (x, y)  [printed 6+sqrt35]      printed: (12, 1)                      computed: (12, 1)                      REPRODUCES
+  N(eps)                                                     printed: 1                            computed: 1                            REPRODUCES
+  S-rec. (a reciprocal class; = a symmetric class)           printed: no                           computed: no                           REPRODUCES
+
+Caption and text:
+  types: t=0,1 elliptic, t=2 parabolic, t>=3 hyperbolic      printed: as printed                   computed: as printed                   REPRODUCES
+  (2.13) symmetric rep at t=3: symmetric, det 1, trace t, reciprocal printed: ((1, 1), (1, 2))             computed: ((1, 1), (1, 2))             REPRODUCES
+  (2.13) symmetric rep at t=6: symmetric, det 1, trace t, reciprocal printed: ((1, 2), (2, 5))             computed: ((1, 2), (2, 5))             REPRODUCES
+  (2.13) symmetric rep at t=7: symmetric, det 1, trace t, reciprocal printed: ((2, 3), (3, 5))             computed: ((2, 3), (3, 5))             REPRODUCES
+  (2.13) symmetric rep at t=11: symmetric, det 1, trace t, reciprocal printed: ((1, 3), (3, 10))            computed: ((1, 3), (3, 10))            REPRODUCES
+  S-reciprocal traces of the table                           printed: {3, 6, 7, 11}                computed: {3, 6, 7, 11}                REPRODUCES
+  number of hyperbolic rows                                  printed: 10                           computed: 10                           REPRODUCES
+  "32 checks, 32 pass, 0 fail" (l. 481-482)                  printed: 32 / 32 / 0                  NOT DETERMINED (a count of the earlier instrument's own checks, not a quantity of the table)
+
+Reading notes: oriented at t = 0, 1 reproduces under the pinned definition (l. 473-474); as a count of
+conjugacy classes it would read 2, 2 in SL(2,Z) and 1, 2 in PSL(2,Z) (see README).
+
+RA-012 impl-b: 116 values · 115 reproduce · 0 differ · 1 undetermined
+# exit status 0   |   wall-clock seconds: 0.103

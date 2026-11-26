@@ -2,7 +2,7 @@
 
 - opened: 2026-10-28T22:36:55Z · own-words claim written: 2026-10-28T22:37:15Z (before any spec or Lean was opened) · signed: 2026-10-28T22:38:31Z · seat V₂ (fresh context; never M, never the prover, never V₁)
 - dispatch: Orchestrator A, 2026-10-28; cause: the wall's word 3 ("one fresh M/V₂ pass re-freezes the statement on the δ route U9 found"); M ruled STANDS (`specs/MS-32b.md` § `## M revisit — 2026-10-28T22:33:11Z`)
-- served PDF: `~/Claude/projects/qriemannian-site/public/pdfs/modular-surface-characterization.pdf`, sha256 `b4841489ec6bea619f8d5525ce4c788b86e0109e51d6e9d2cb252690f5b13af5` — match (22:36:55Z)
+- served PDF: `https://qriemannian.ai/pdfs/modular-surface-characterization.pdf`, sha256 `b4841489ec6bea619f8d5525ce4c788b86e0109e51d6e9d2cb252690f5b13af5` — match (22:36:55Z)
 - pages read by `pdftotext -layout -f 12 -l 14` (cover = p01, folio = page − 1): §3.4 whole, from its heading on PDF p12 (folio 11) to its close on PDF p13 (folio 12), with the §4 opening on p13–p14 as the section's end marker. The sentence under review is on PDF p13 (folio 12).
 - `ModularSurface/Now/Challenge.lean` sha256 at open (22:38Z read) and at signing (22:38:31Z): `648a9eecd38f30ab6be4905c53fee7d7f41e1fafb57930717037f44da308f2f2` (= `statement_sha256`, = `statement_sha256_draft`).
 - `ModularSurface/Now/Solution.lean`: NOT opened (a prover is writing it beside this seat; directory listing only).

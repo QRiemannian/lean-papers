@@ -1,0 +1,26 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-075/impl-b && nice -n 10 /opt/homebrew/bin/python3 -I compute.py   |   date -u: Mon Nov 23 10:35:28 UTC 2026
+RA-075 implementation B  (method 2: SL(2,Z) classes of trace 7 and 34 with symmetric representatives)
+python 3.14.4
+
+t = 7: 3 classes; 4 symmetric matrices [((2, -3), (-3, 5)), ((2, 3), (3, 5)), ((5, -3), (-3, 2)), ((5, 3), (3, 2))]
+        threading classes (symmetric reps): ['LRLR'] ; reciprocal classes (cross-check): ['LRLR']
+t = 34: 19 classes; 4 symmetric matrices [((5, -12), (-12, 29)), ((5, 12), (12, 29)), ((29, -12), (-12, 5)), ((29, 12), (12, 5))]
+        threading classes (symmetric reps): ['LLRRLLRR'] ; reciprocal classes (cross-check): ['LLRRLLRR']
+squares of the trace-3 classes: ['LRLR']
+trace-6 classes ['LLLLR', 'LLRR', 'LRRRR'], reciprocal among them ['LLRR']; squares of the reciprocal one(s): ['LLRRLLRR']; squares of all three: ['LLLLRLLLLR', 'LLRRLLRR', 'LRRRRLRRRR']
+
+(7.16) and the text, printed beside computed:
+  t=7: t + 2 a square, n                                     printed: 3                            computed: 3                            REPRODUCES
+  t=7: (7.16) t^2 - 4 = (t - 2) n^2                          printed: 45 = 5*9                     computed: 45 = 5*9                     REPRODUCES
+  t=7: the criterion (a symmetric matrix of trace t) is met  printed: met                          computed: met                          REPRODUCES
+  t=34: t + 2 a square, n                                    printed: 6                            computed: 6                            REPRODUCES
+  t=34: (7.16) t^2 - 4 = (t - 2) n^2                         printed: 1152 = 32*36                 computed: 1152 = 32*36                 REPRODUCES
+  t=34: the criterion (a symmetric matrix of trace t) is met printed: met                          computed: met                          REPRODUCES
+  t=7: the threading classes are the squares of the trace-3 classes printed: squares of trace-3           computed: squares of trace-3 ['LRLR']  REPRODUCES
+  t=7: at word level (LR)^2                                  printed: (LR)^2 -> LRLR               computed: (LR)^2 -> LRLR               REPRODUCES
+  t=34: the threading classes are the squares of the trace-6 class printed: squares of trace-6           computed: squares of reciprocal trace-6 ['LLRRLLRR'] REPRODUCES
+  t=34: at word level (L^2R^2)^2                             printed: (L^2R^2)^2 -> LLRRLLRR       computed: (L^2R^2)^2 -> LLRRLLRR       REPRODUCES
+  threading at t=7, 34 is only of this kind (no other threading class) printed: only                         computed: only                         REPRODUCES
+
+RA-075 impl-b: 11 values · 11 reproduce · 0 differ · 0 undetermined
+# exit status 0   |   wall-clock seconds: 0.088

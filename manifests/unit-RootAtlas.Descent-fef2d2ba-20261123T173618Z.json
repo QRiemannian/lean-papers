@@ -1,0 +1,675 @@
+{
+  "clock": "2026-11-23T17:36:18Z",
+  "commit": "df60960",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_rev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "lake_build_seconds": 5.52,
+  "checks": [
+    {
+      "check": "lake_build",
+      "status": "PASS",
+      "detail": "exit 0 on 2 target(s) (the unit's modules by name) in 5.52s"
+    },
+    {
+      "check": "no_sorry_no_axiom",
+      "status": "PASS",
+      "detail": "2 .lean files scanned"
+    },
+    {
+      "check": "axioms",
+      "status": "PASS",
+      "detail": "1 Solution module(s), 74 theorem(s), all within {propext Classical.choice Quot.sound}"
+    },
+    {
+      "check": "comparator",
+      "status": "PASS",
+      "detail": "1 unit(s) okay (landrun: /Users/qriemannian/Claude/projects/comparator/scripts/fake-landrun.sh)"
+    },
+    {
+      "check": "challenge_digest",
+      "status": "PASS",
+      "detail": "1 Challenge.lean digest(s) equal the signed statement_sha256"
+    },
+    {
+      "check": "retired_names",
+      "status": "PASS",
+      "detail": "0 hits for the four retired names"
+    }
+  ],
+  "build_targets": [
+    {
+      "target": "RootAtlas.Descent.Challenge",
+      "exit": 0
+    },
+    {
+      "target": "RootAtlas.Descent.Solution",
+      "exit": 0
+    }
+  ],
+  "axioms": [
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_parity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_fm_sq._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.tracesN1.eq_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ra_028_some_fails",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ra_026_sufficiency._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_tracesN1_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.BinForm.comp._proof_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_det",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ra_025_transport",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_K.eq_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ra_025_attach",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_disc_comp",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ra_028_level",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.BinForm.ext",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_mul_w",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_lin_congr",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_classDescends_conj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_fm_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ra_028_some_descends",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_tracesN2_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_fm_sq._simp_1_8",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ra_028_some_fails._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_trace_conj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_content_dvd",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_comp_comp",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ra_025_class_invariant",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_val.eq_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ra_028_lists._proof_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_fm.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.tracesN2.eq_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_content_dvd_comp",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_tracesN1_iff._simp_1_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_attach_conj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_trace_K",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_fm_sq._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_fm_sq._simp_1_6",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_fm_sq._simp_1_4",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_fm_sq._simp_1_7",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ra_025_attach._proof_1_7",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_local",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_n_eq_one_iff",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_dvd_content",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ra_026_sufficiency",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_fixedForm_conj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ra_028_some_fails._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.BinForm.content.eq_1",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_coset_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_val_congr",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ra_028_lists",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.BinForm.mk.injEq",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_coe_mul_inv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_primitive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ra_025_necessity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_content_comp",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_comp_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_step34",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ra_025_attach._proof_1_5",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.BinForm.mk.inj",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.BinForm.ext_iff",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.BinForm.comp.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ra_025_attach._proof_1_6",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_mem_gamma0R",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_step2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.attach.eq_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_unit_form",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ra_025_attach._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.BinForm.mk.sizeOf_spec",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_crt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ra_028_all_descend",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_fixedForm_K",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.BinForm.disc.eq_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ra_025_attach._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.fixedForm.eq_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Descent.Solution",
+      "theorem": "RootAtlas.Descent.ds_fm_sq._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    }
+  ],
+  "challenge_digests": [
+    {
+      "unit": "./RootAtlas/Descent",
+      "sha256": "10d4bcf2f27390a4c9a156545069612da12b0358e3d4a29037ec2aec30fd8d95",
+      "signed": "10d4bcf2f27390a4c9a156545069612da12b0358e3d4a29037ec2aec30fd8d95"
+    }
+  ],
+  "file_hashes": {
+    "./RootAtlas/Descent/Challenge.lean": "10d4bcf2f27390a4c9a156545069612da12b0358e3d4a29037ec2aec30fd8d95",
+    "./RootAtlas/Descent/Solution.lean": "fef2d2ba383f1ab2900b005b6f4388b4d1c4972783e287d71838f0546dc547ea",
+    "./RootAtlas/Descent/comparator.json": "a3fca292e977b0e01d1c8f3a6405767c8bbb36646f131858cbdc88fa22267336",
+    "./RootAtlas/Descent/formalization.yaml": "700aadd4c6ee6f3f47302a72608b8da804a4b21c1d77cee13dc839b0a1550034"
+  },
+  "verdict": "PASS",
+  "mode": "unit",
+  "unit": "RootAtlas/Descent",
+  "arms": "lake_build no_sorry_no_axiom axioms comparator challenge_digest retired_names (lake build: the unit's Challenge and Solution modules by name)"
+}

@@ -68,7 +68,7 @@ Header of the Challenge: `import Mathlib`, `open scoped MatrixGroups`, `open Upp
 - **RZ-33b (after the M-amend):** that (0) states the equation's symmetry as V₁ asked and (ii-b) stays non-trivial-only. Earlier wording, kept: whether "the functional equation … has reflection symmetry s ↔ 1 − s" is faithfully the triple (5.2) at s, (5.2) at 1 − s, and χ(s)χ(1 − s) = 1 on s ∉ ℤ — in particular that the product identity is the content of "symmetry" (without it the two instances say nothing), and that no Λ / zero-set conjunct is owed by the corrected sentence. And "fixed point s = 1/2" read as the full fixed-point set {1/2}.
 - **RZ-41b:** the "(cusp)" reading — the boundary fixed point lies in ℚ ∪ {∞} — as the parenthesis's content rather than an added claim; and that carrying the hyperbolic/elliptic trace equivalences again (under γ ≠ ±I) is the Condition column of the trichotomy, not a duplication that changes the count.
 
-## Working files (scratch, `/private/tmp/claude-501/-Users-qriemannian-Claude-projects-Orchestrator/1cbfdf96-4d96-4fe9-8752-12649b31135b/scratchpad/m-u11/`; a later stage may read them)
+## Working files (scratch, `<scratchpad>/m-u11/`; a later stage may read them)
 - `p14.txt`, `p17-18.txt`, `p31.txt` — the served pages by `pdftotext -layout`.
 - `Probe.lean` + `Probe.out` — both statements (namespace `RiemannZeta.Corrected`) and the route names, compiled with `lake env lean` (exit 0, two `sorry` warnings); `Probe2.lean`/`.out`, `Probe3.lean`/`.out` — further `#check`s.
 - `check_chi.py` — χ(s)χ(1 − s) = 1 and both equation residuals at 40 digits; the parabolic enumeration on SL(2, ℤ) ∩ [−6, 6]⁴.

@@ -1,0 +1,171 @@
+# Unit RA-AxisStabilizer (RootAtlas/AxisStabilizer) — per-unit record — BEYOND THE AGREED SCOPE
+unit: "RA-AxisStabilizer"
+module_path: "RootAtlas/AxisStabilizer"
+namespace: "RootAtlas.AxisStabilizer"
+paper: "The Root Atlas of the Modular Neighborhood"
+scope: beyond-agreed
+scope_note: "the unit is beyond the agreed scope; where it lands it carries the label PROVED BEYOND THE AGREED SCOPE"
+pdf_sha256: "e08954fc5b5970ffdab42bd9ebd48fde40cab7ec418052230e9ffc07a3e2e00f"
+pdf_note: "read 2026-11-23T15:10:54Z by shasum -a 256 on qriemannian-site/public/pdfs/root-atlas-modular-neighborhood.pdf; equal to the brief's; Theorem 6.8 on p. 50, Proposition 7.9 (iv) on p. 60"
+source_sha256: "4467dd959a8a030d1a840fa751ebdba450048ac1cbf45767f4cb07e09daa1dc5"
+mathlib_rev: "db584cd6d46c92f209a44c0f1c829460d327499d"
+toolchain: "leanprover/lean4:v4.33.0"
+definitions:
+  - name: "RootAtlas.AxisStabilizer.wMat"
+    key: "Fr"
+    locus: "the Fricke involution w_p = (1/√p)[[0, −1], [p, 0]], (3.1), B1-PUB.md l. 729; text from specs/RA-065.md §5"
+    restated_from: "RootAtlas/Necklace/Challenge.lean l. 33"
+    users: ["L:RA-065"]
+  - name: "RootAtlas.AxisStabilizer.Tmat"
+    key: "Fr"
+    locus: "T = [[1, 1], [0, 1]], (3.5), B1-PUB.md l. 756; text from specs/RA-065.md §5"
+    restated_from: "RootAtlas/Necklace/Challenge.lean l. 38"
+    users: ["L:RA-065"]
+  - name: "RootAtlas.AxisStabilizer.floorN"
+    key: "Fr"
+    locus: "the floor element N = Tⁿ w_p, (3.5), Proposition 3.1, B1-PUB.md l. 752-762; n per floor, (6.19), l. 2060-2066; text from specs/RA-065.md §5"
+    restated_from: "RootAtlas/Necklace/Challenge.lean l. 44"
+    users: ["L:RA-065"]
+  - name: "RootAtlas.AxisStabilizer.IsTypeI"
+    key: "Fr"
+    locus: "Γ0(p) ⊂ SL(2, ℤ) read in SL(2, ℝ), B1-PUB.md l. 725-726; text from specs/RA-065.md §5"
+    restated_from: "RootAtlas/Necklace/Challenge.lean l. 49"
+    users: ["L:RA-065"]
+  - name: "RootAtlas.AxisStabilizer.FrickePlus"
+    key: "Fr"
+    locus: "Γ0(p)⁺ = ⟨Γ0(p), w_p⟩, (3.2), B1-PUB.md l. 733; text from specs/RA-065.md §5"
+    restated_from: "RootAtlas/Necklace/Challenge.lean l. 54"
+    users: ["L:RA-065"]
+  - name: "RootAtlas.AxisStabilizer.IsEll"
+    key: "Bd"
+    locus: "elliptic, |tr g| < 2, B1-PUB.md l. 1913; Theorem 6.8 Leg 2, l. 2076-2085; text from specs/RA-065.md §5"
+    restated_from: "RootAtlas/Necklace/Challenge.lean l. 60"
+    users: ["L:RA-065"]
+  - name: "RootAtlas.AxisStabilizer.IsBdryFix"
+    key: "Ax"
+    locus: "a real fixed point of the Möbius map of M, B1-PUB.md l. 1911; text from specs/RA-065.md §5"
+    restated_from: "RootAtlas/Necklace/Challenge.lean l. 65"
+    users: ["L:RA-065", "L:RA-080"]
+  - name: "RootAtlas.AxisStabilizer.axis"
+    key: "Ax"
+    locus: "the axis, the geodesic between two distinct real fixed points, B1-PUB.md l. 1911; Thm 6.8 l. 2045; Prop 7.9 (iii) l. 2462; text from specs/RA-065.md §5"
+    restated_from: "RootAtlas/Necklace/Challenge.lean l. 70"
+    users: ["L:RA-065", "L:RA-080"]
+  - name: "RootAtlas.AxisStabilizer.IsSemicircle"
+    key: "Ax"
+    locus: "'the semicircle of centre e and radius r', §6.2, B1-PUB.md l. 1922-1923; text from specs/RA-065.md §5"
+    restated_from: "RootAtlas/Necklace/Challenge.lean l. 76"
+    users: ["L:RA-065"]
+  - name: "RootAtlas.AxisStabilizer.uCoord"
+    key: "Bd"
+    locus: "the multiplicative coordinate u(z) = (r − (x − e))/y, (6.14), B1-PUB.md l. 1926-1928; no w_p normalisation (RC-03); text from specs/RA-065.md §5"
+    restated_from: "RootAtlas/Necklace/Challenge.lean l. 81"
+    users: ["L:RA-065"]
+  - name: "RootAtlas.AxisStabilizer.IsBead"
+    key: "Bd"
+    locus: "bead: an elliptic fixed point of Γ0(p)⁺ lying on A, §6.2, B1-PUB.md l. 1913-1914; text from specs/RA-065.md §5"
+    restated_from: "RootAtlas/Necklace/Challenge.lean l. 86"
+    users: ["L:RA-065"]
+  - name: "RootAtlas.AxisStabilizer.StabAxis"
+    key: "St"
+    locus: "the setwise stabiliser {g ∈ G : g(A) = A}, Thm 6.8 (6.17), B1-PUB.md l. 2046-2048; Prop 7.9 (iv), l. 2472; text from specs/RA-065.md §5"
+    restated_from: "new"
+    users: ["L:RA-065", "L:RA-080"]
+  - name: "RootAtlas.AxisStabilizer.IsHalfTurn"
+    key: "St"
+    locus: "a half-turn, g * g = -1 (trace 0, 'the rotation by π'), Thm 6.8 Leg 2, B1-PUB.md l. 2076-2078; Prop 7.9 (ii), l. 2458; text from specs/RA-065.md §5"
+    restated_from: "new"
+    users: ["L:RA-065", "L:RA-080"]
+  - name: "RootAtlas.AxisStabilizer.reflSet"
+    key: "St"
+    locus: "the reflection set: points of A fixed by a half-turn of the setwise stabiliser, Thm 6.8 (6.18), B1-PUB.md l. 2050; l. 2077-2080; text from specs/RA-065.md §5"
+    restated_from: "new"
+    users: ["L:RA-065"]
+  - name: "RootAtlas.AxisStabilizer.BeadLadder"
+    key: "St"
+    locus: "Theorem 6.8 at one floor, (6.17)-(6.18), B1-PUB.md l. 2045-2053; no hypothesis inside; text from specs/RA-065.md §5"
+    restated_from: "new"
+    users: ["L:RA-065"]
+  - name: "RootAtlas.AxisStabilizer.heckeS"
+    key: "Hk"
+    locus: "S = [[0, −1], [1, 0]] in SL(2, ℝ), (5.2), B1-PUB.md l. 1411-1415; (2.1), l. 335-338; text from specs/RA-080.md §5"
+    restated_from: "RootAtlas/Axes/Challenge.lean l. 37"
+    users: ["L:RA-080"]
+  - name: "RootAtlas.AxisStabilizer.heckeT"
+    key: "Hk"
+    locus: "T = [[1, λ], [0, 1]] in SL(2, ℝ), (5.2), B1-PUB.md l. 1411-1415; text from specs/RA-080.md §5"
+    restated_from: "RootAtlas/Axes/Challenge.lean l. 41"
+    users: ["L:RA-080"]
+  - name: "RootAtlas.AxisStabilizer.heckeGroup"
+    key: "Hk"
+    locus: "the Hecke group ⟨S, T⟩ ≤ SL(2, ℝ), full preimage of G(q) at λ = 2 cos(π/q), (2.1), B1-PUB.md l. 335-338; (5.2), l. 1411-1415; text from specs/RA-080.md §5"
+    restated_from: "RootAtlas/Axes/Challenge.lean l. 46"
+    users: ["L:RA-080"]
+  - name: "RootAtlas.AxisStabilizer.IsConeOrder"
+    key: "Hk"
+    locus: "cone point of order m: the stabiliser of z in G modulo ±1 is cyclic of order m, Prop 7.9 (ii), B1-PUB.md l. 2459-2460; (iv), l. 2468-2471; text from specs/RA-080.md §5"
+    restated_from: "new"
+    users: ["L:RA-080"]
+  - name: "RootAtlas.AxisStabilizer.arcFromI"
+    key: "Hk"
+    locus: "the unit-speed coordinate along the axis read unsigned, hyperbolic distance from i, Prop 7.9 (iv), B1-PUB.md l. 2469; (7.24), l. 2464; text from specs/RA-080.md §5"
+    restated_from: "new"
+    users: ["L:RA-080"]
+rows:
+  - row: "L:RA-065"
+    theorems:
+      - "RootAtlas.AxisStabilizer.ra_065_floor2"
+      - "RootAtlas.AxisStabilizer.ra_065_floor5"
+    status: "PROVED"
+    status_note: "row status brought to the proofs-phase status of this same record at the 2026-11-23 record pass; the unit manifest axioms arm lists every theorem of the row"
+    route: "other"
+    beyond: false
+    grade: "A-local"
+    spec: "specs/RA-065.md §5 (V1-GREEN 2026-11-23T15:09:08Z)"
+    note: "Theorem 6.8 (the bead ladder), (6.17)-(6.18), §6.3, B1-PUB.md l. 2045-2053, pdf p. 50; at p = 2 (n = 2, ε = 1 + √2) and p = 5 (n = 1, ε = φ); (6.17) modulo ±1 as Stab = {±Nᵏ, ±σNᵏ} with σ * σ = -1, σNσ⁻¹ = N⁻¹, Nᵏ ≠ ±1; σ the half-turn at the top of A (u = 1), never w_p; route other: RC-03 touches the printed Assembly, l. 2105 (w_p's fixed point is not on A), so the Lean proof takes its own route; no ELAB-FIX"
+  - row: "L:RA-080"
+    theorems:
+      - "RootAtlas.AxisStabilizer.ra_080_cone_points"
+      - "RootAtlas.AxisStabilizer.ra_080_stabilizer"
+    status: "PROVED"
+    status_note: "row status brought to the proofs-phase status of this same record at the 2026-11-23 record pass; the unit manifest axioms arm lists every theorem of the row"
+    route: "other"
+    beyond: false
+    count_held: "RC-06"
+    grade: "A-local"
+    spec: "specs/RA-080.md §5 (V1-GREEN 2026-11-23T15:09:08Z)"
+    note: "Proposition 7.9 (iv), (7.26), §7.4, B1-PUB.md l. 2468-2474, pdf p. 60; G(4) = ⟨S, T⟩ ≤ SL(2, ℝ) at λ = 2 cos(π/4); cone orders read modulo ±1; arcFromI the unsigned distance from i; stated as served (a staged correction, RC-06, touches the clause's statement in two alternative forms; neither is stated); no ELAB-FIX"
+authors:
+  - "Andri Sigurgeirsson Vidalin"
+automation:
+  methods:
+    - "Claude models (Anthropic), as agents"
+statement_sha256_draft: "6996290c8a5e07641d41e6d60264fcbe7398e76b68a18081083d4090778666a2"
+statement_sha256: "6996290c8a5e07641d41e6d60264fcbe7398e76b68a18081083d4090778666a2"
+v2_signed: "2026-11-23T15:18:48Z"
+proofs_phase:
+  status: "PROVED"
+  theorems_proved:
+    - "RootAtlas.AxisStabilizer.ra_065_floor2"
+    - "RootAtlas.AxisStabilizer.ra_065_floor5"
+    - "RootAtlas.AxisStabilizer.ra_080_cone_points"
+    - "RootAtlas.AxisStabilizer.ra_080_stabilizer"
+  theorems_stated_open: []
+  rows_open: []
+  parts:
+    - part: 1
+      brief: "units/AxisStabilizer/SEAT-L-proofs.md"
+      brief_sha256: "e750f9412784cdaf2f2690855420da4d95b9b666e7df5f122cbdae10f3d3039f"
+      opened: "2026-11-23T15:21:58Z"
+      closed: "2026-11-23T16:03:57Z"
+      plan: "units/AxisStabilizer/scratch/L-proofs/PLAN.md"
+      note: "one part closed every row of the plan (rows 1-4); parts 2-6 not used"
+  solution_sha256: "75549fd008478af598415871ed73712655c8d97f182e06b91e869d9ae5198412"
+  solution_lines: 2940
+  imports: "Mathlib only"
+  axioms: "propext, Classical.choice, Quot.sound (each of the four theorems)"
+  sorry_census: 0
+  comparator: "0 · 2026-11-23T16:03:47Z"
+rows_status:
+  "L:RA-065": "PROVED"
+  "L:RA-080": "PROVED"

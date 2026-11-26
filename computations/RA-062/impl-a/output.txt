@@ -1,0 +1,135 @@
+# Mon Nov 23 11:00:51 UTC 2026 · command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-062/impl-a && nice -n 10 /opt/homebrew/bin/python3 -I compute.py
+# interpreter: Python 3.14.4 at /opt/homebrew/opt/python@3.14/bin/python3.14 · mpmath 1.3.0
+RA-062 implementation A  (bead search on the axis, exact arithmetic in Q(sqrt p))
+python 3.14.4
+
+p = 2: N = T^2 w_2, axis A: centre 1, radius^2 1/2 (r = 1/2*sqrt2); eps = 1 + 1*sqrt2; Reg = 0.88137358702
+  first return's box P1 ((a, c) in [-60, 60]^2): k = -5..5 (11 beads)
+  ADDENDUM box D2 (alpha / a in [-60, 60], b over every allowed divisor): 13 beads; not a power of eps: 0; k found: -5..7 consecutive: True  (0.01 s)
+    k = 6 (outside P1): fixed by [('fricke', 2, (-58, 17, -198, 58)), ('fricke', 2, (58, -17, 198, -58))]
+    k = 7 (outside P1): fixed by [('fricke', 4, (-100, 29, -338, 98)), ('fricke', 4, (-98, 29, -338, 100)), ('fricke', 4, (98, -29, 338, -100)), ('fricke', 4, (100, -29, 338, -98))]
+    k    s = ln u       k Reg order visible  u = eps^k              one fixing element (int matrix; Fricke ones carry 1/sqrt p)
+   -5 -4.40686794 -4.40686794     4      no  -41 + 29*sqrt2         fricke (-100, 169, -58, 98)
+   -4 -3.52549435 -3.52549435     2      no  17 - 12*sqrt2          fricke (-58, 99, -34, 58)
+   -3 -2.64412076 -2.64412076     4     yes  -7 + 5*sqrt2           even (-17, 29, -10, 17)
+   -2 -1.76274717 -1.76274717     2      no  3 - 2*sqrt2            fricke (-10, 17, -6, 10)
+   -1 -0.881373587 -0.881373587     4     yes  -1 + 1*sqrt2           even (-3, 5, -2, 3)
+    0         0.0         0.0     2      no  1                      fricke (-2, 3, -2, 2)
+    1 0.881373587 0.881373587     4     yes  1 + 1*sqrt2            even (-1, 1, -2, 1)
+    2  1.76274717  1.76274717     2      no  3 + 2*sqrt2            fricke (-2, 1, -6, 2)
+    3  2.64412076  2.64412076     4     yes  7 + 5*sqrt2            even (-3, 1, -10, 3)
+    4  3.52549435  3.52549435     2      no  17 + 12*sqrt2          fricke (-10, 3, -34, 10)
+    5  4.40686794  4.40686794     4     yes  41 + 29*sqrt2          even (-17, 5, -58, 17)
+    6  5.28824152  5.28824152     2      no  99 + 70*sqrt2          fricke (-58, 17, -198, 58)
+    7  6.16961511  6.16961511     4      no  239 + 169*sqrt2        fricke (-100, 29, -338, 98)
+  cross-check: |s - k Reg| max = 4.07e-38; on-axis residual of the float-recomputed fixed points max = 2.3e-41
+  k = -5: order 4, no even-coset element in the box (D2); the square of (1/sqrt2)(-100, 169, -58, 98) is (99, -169, 58, -99) in Gamma_0(2), trace 0, fixing the same point: True -> visible (box edge)
+  k = 7: order 4, no even-coset element in the box (D2); the square of (1/sqrt2)(-100, 29, -338, 98) is (99, -29, 338, -99) in Gamma_0(2), trace 0, fixing the same point: True -> visible (box edge)
+  k = 0 bead: fixed by [('fricke', (-2, 3, -2, 2)), ('fricke', (2, -3, 2, -2))]; w_2 = (1/sqrt 2)(0, -1, 2, 0) fixes i/sqrt 2, on A: False; w_2 among the fixing elements: False
+  T w_2 T^-1 = (1/sqrt 2)(2, -3, 2, -2); it fixes the k = 0 bead: True
+
+p = 5: N = T^1 w_5, axis A: centre 1/2, radius^2 1/20 (r = 1/10*sqrt5); eps = 1/2 + 1/2*sqrt5; Reg = 0.48121182506
+  first return's box P1 ((a, c) in [-60, 60]^2): k = -8..9 (18 beads)
+  ADDENDUM box D2 (alpha / a in [-60, 60], b over every allowed divisor): 19 beads; not a power of eps: 0; k found: -8..10 consecutive: True  (0.01 s)
+    k = 10 (outside P1): fixed by [('fricke', 2, (-170, 47, -615, 170)), ('fricke', 2, (170, -47, 615, -170))]
+    k    s = ln u       k Reg order visible  u = eps^k              one fixing element (int matrix; Fricke ones carry 1/sqrt p)
+   -8  -3.8496946  -3.8496946     2      no  47/2 - 21/2*sqrt5      fricke (-170, 123, -235, 170)
+   -7 -3.36848278 -3.36848278     2     yes  -29/2 + 13/2*sqrt5     even (-47, 34, -65, 47)
+   -6 -2.88727095 -2.88727095     2      no  9 - 4*sqrt5            fricke (-65, 47, -90, 65)
+   -5 -2.40605913 -2.40605913     2     yes  -11/2 + 5/2*sqrt5      even (-18, 13, -25, 18)
+   -4  -1.9248473  -1.9248473     2      no  7/2 - 3/2*sqrt5        fricke (-25, 18, -35, 25)
+   -3 -1.44363548 -1.44363548     2     yes  -2 + 1*sqrt5           even (-7, 5, -10, 7)
+   -2 -0.96242365 -0.96242365     2      no  3/2 - 1/2*sqrt5        fricke (-10, 7, -15, 10)
+   -1 -0.481211825 -0.481211825     2     yes  -1/2 + 1/2*sqrt5       even (-3, 2, -5, 3)
+    0         0.0         0.0     2      no  1                      fricke (-5, 3, -10, 5)
+    1 0.481211825 0.481211825     2     yes  1/2 + 1/2*sqrt5        even (-2, 1, -5, 2)
+    2  0.96242365  0.96242365     2      no  3/2 + 1/2*sqrt5        fricke (-5, 2, -15, 5)
+    3  1.44363548  1.44363548     2     yes  2 + 1*sqrt5            even (-3, 1, -10, 3)
+    4   1.9248473   1.9248473     2      no  7/2 + 3/2*sqrt5        fricke (-10, 3, -35, 10)
+    5  2.40605913  2.40605913     2     yes  11/2 + 5/2*sqrt5       even (-7, 2, -25, 7)
+    6  2.88727095  2.88727095     2      no  9 + 4*sqrt5            fricke (-25, 7, -90, 25)
+    7  3.36848278  3.36848278     2     yes  29/2 + 13/2*sqrt5      even (-18, 5, -65, 18)
+    8   3.8496946   3.8496946     2      no  47/2 + 21/2*sqrt5      fricke (-65, 18, -235, 65)
+    9  4.33090643  4.33090643     2     yes  38 + 17*sqrt5          even (-47, 13, -170, 47)
+   10  4.81211825  4.81211825     2      no  123/2 + 55/2*sqrt5     fricke (-170, 47, -615, 170)
+  cross-check: |s - k Reg| max = 1.44e-38; on-axis residual of the float-recomputed fixed points max = 3.59e-42
+  k = 0 bead: fixed by [('fricke', (-5, 3, -10, 5)), ('fricke', (5, -3, 10, -5))]; w_5 = (1/sqrt 5)(0, -1, 5, 0) fixes i/sqrt 5, on A: False; w_5 among the fixing elements: False
+
+period check: 2 arccosh(6/2) / Reg(sqrt2) = 4.0; 2 arccosh(3/2) / ln phi = 4.0
+
+ADDENDUM 2, p = 2 beads by k -- page frame (centre 1): [-5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 7]
+                              program frame (centre 0): [-5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5]; off the ladder []
+  on the common k the two frames agree on order and on box-free visibility: True (box-limited visibility differs only at k = [-5]: the even-coset involution is outside the box in one frame)
+  VALUE: p=2 k=-3 s                                   printed: -2.644121    computed: -2.644120761 (rounding)            -> REPRODUCES
+  VALUE: p=2 k=-3 order                               printed: 4            computed: 4                                  -> REPRODUCES
+  VALUE: p=2 k=-3 u                                   printed: -7 + 5*sqrt2 computed: -7 + 5*sqrt2                       -> REPRODUCES
+  VALUE: p=2 k=-3 visible                             printed: yes          computed: yes                                -> REPRODUCES
+  VALUE: p=2 k=-2 s                                   printed: -1.762747    computed: -1.762747174 (both)                -> REPRODUCES
+  VALUE: p=2 k=-2 order                               printed: 2            computed: 2                                  -> REPRODUCES
+  VALUE: p=2 k=-2 u                                   printed: 3 - 2*sqrt2  computed: 3 - 2*sqrt2                        -> REPRODUCES
+  VALUE: p=2 k=-2 visible                             printed: no           computed: no                                 -> REPRODUCES
+  VALUE: p=2 k=-1 s                                   printed: -0.881374    computed: -0.881373587 (rounding)            -> REPRODUCES
+  VALUE: p=2 k=-1 order                               printed: 4            computed: 4                                  -> REPRODUCES
+  VALUE: p=2 k=-1 u                                   printed: -1 + 1*sqrt2 computed: -1 + 1*sqrt2                       -> REPRODUCES
+  VALUE: p=2 k=-1 visible                             printed: yes          computed: yes                                -> REPRODUCES
+  VALUE: p=2 k= 0 s                                   printed: 0.000000     computed: 0.0 (both)                         -> REPRODUCES
+  VALUE: p=2 k= 0 order                               printed: 2            computed: 2                                  -> REPRODUCES
+  VALUE: p=2 k= 0 u                                   printed: 1            computed: 1                                  -> REPRODUCES
+  VALUE: p=2 k= 0 visible                             printed: no           computed: no                                 -> REPRODUCES
+  VALUE: p=2 k= 0 the stabiliser is w_2               printed: (= w_2)      computed: (1/sqrt 2)(-2, 3, -2, 2), not w_2; w_2's fixed point i/sqrt 2 is not on A [RC-03] -> DIFFERS (printed (= w_2), computed (1/sqrt 2)(-2, 3, -2, 2), not w_2; w_2's fixed point i/sqrt 2 is not on A [RC-03])
+  VALUE: p=2 k= 1 s                                   printed: 0.881374     computed: 0.881373587 (rounding)             -> REPRODUCES
+  VALUE: p=2 k= 1 order                               printed: 4            computed: 4                                  -> REPRODUCES
+  VALUE: p=2 k= 1 u                                   printed: 1 + 1*sqrt2  computed: 1 + 1*sqrt2                        -> REPRODUCES
+  VALUE: p=2 k= 1 visible                             printed: yes          computed: yes                                -> REPRODUCES
+  VALUE: p=2 k= 2 s                                   printed: 1.762747     computed: 1.762747174 (both)                 -> REPRODUCES
+  VALUE: p=2 k= 2 order                               printed: 2            computed: 2                                  -> REPRODUCES
+  VALUE: p=2 k= 2 u                                   printed: 3 + 2*sqrt2  computed: 3 + 2*sqrt2                        -> REPRODUCES
+  VALUE: p=2 k= 2 visible                             printed: no           computed: no                                 -> REPRODUCES
+  VALUE: p=2 k= 3 s                                   printed: 2.644121     computed: 2.644120761 (rounding)             -> REPRODUCES
+  VALUE: p=2 k= 3 order                               printed: 4            computed: 4                                  -> REPRODUCES
+  VALUE: p=2 k= 3 u                                   printed: 7 + 5*sqrt2  computed: 7 + 5*sqrt2                        -> REPRODUCES
+  VALUE: p=2 k= 3 visible                             printed: yes          computed: yes                                -> REPRODUCES
+  VALUE: p=2 every bead found at k Reg with u = eps^k printed: yes          computed: 13 beads, 0 off the ladder         -> REPRODUCES
+  VALUE: p=2 orders alternate 4 and 2                 printed: yes          computed: 4 at odd k, 2 at even k            -> REPRODUCES
+  VALUE: p=2 eleven consecutive k, -5..5, box +-60 (D2, program frame) printed: 11, -5..5    computed: 11, -5..5 (page frame: 13, -5..7)  -> REPRODUCES
+  VALUE: p=2 beads per period 4 Reg                   printed: 4            computed: 4                                  -> REPRODUCES
+  VALUE: p=2 of which visible                         printed: 2            computed: 2                                  -> REPRODUCES
+  VALUE: p=5 k=-2 s                                   printed: -0.962424    computed: -0.9624236501 (rounding)           -> REPRODUCES
+  VALUE: p=5 k=-2 order                               printed: 2            computed: 2                                  -> REPRODUCES
+  VALUE: p=5 k=-2 u                                   printed: 3/2 - 1/2*sqrt5 computed: 3/2 - 1/2*sqrt5                    -> REPRODUCES
+  VALUE: p=5 k=-2 visible                             printed: no           computed: no                                 -> REPRODUCES
+  VALUE: p=5 k=-1 s                                   printed: -0.481212    computed: -0.4812118251 (rounding)           -> REPRODUCES
+  VALUE: p=5 k=-1 order                               printed: 2            computed: 2                                  -> REPRODUCES
+  VALUE: p=5 k=-1 u                                   printed: -1/2 + 1/2*sqrt5 computed: -1/2 + 1/2*sqrt5                   -> REPRODUCES
+  VALUE: p=5 k=-1 visible                             printed: yes          computed: yes                                -> REPRODUCES
+  VALUE: p=5 k= 0 s                                   printed: 0.000000     computed: 0.0 (both)                         -> REPRODUCES
+  VALUE: p=5 k= 0 order                               printed: 2            computed: 2                                  -> REPRODUCES
+  VALUE: p=5 k= 0 u                                   printed: 1            computed: 1                                  -> REPRODUCES
+  VALUE: p=5 k= 0 visible                             printed: no           computed: no                                 -> REPRODUCES
+  VALUE: p=5 k= 0 the stabiliser is w_5               printed: (= w_5)      computed: (1/sqrt 5)(-5, 3, -10, 5), not w_5; w_5's fixed point i/sqrt 5 is not on A [RC-03] -> DIFFERS (printed (= w_5), computed (1/sqrt 5)(-5, 3, -10, 5), not w_5; w_5's fixed point i/sqrt 5 is not on A [RC-03])
+  VALUE: p=5 k= 1 s                                   printed: 0.481212     computed: 0.4812118251 (rounding)            -> REPRODUCES
+  VALUE: p=5 k= 1 order                               printed: 2            computed: 2                                  -> REPRODUCES
+  VALUE: p=5 k= 1 u                                   printed: 1/2 + 1/2*sqrt5 computed: 1/2 + 1/2*sqrt5                    -> REPRODUCES
+  VALUE: p=5 k= 1 visible                             printed: yes          computed: yes                                -> REPRODUCES
+  VALUE: p=5 k= 2 s                                   printed: 0.962424     computed: 0.9624236501 (rounding)            -> REPRODUCES
+  VALUE: p=5 k= 2 order                               printed: 2            computed: 2                                  -> REPRODUCES
+  VALUE: p=5 k= 2 u                                   printed: 3/2 + 1/2*sqrt5 computed: 3/2 + 1/2*sqrt5                    -> REPRODUCES
+  VALUE: p=5 k= 2 visible                             printed: no           computed: no                                 -> REPRODUCES
+  VALUE: p=5 k= 3 s                                   printed: 1.443635     computed: 1.443635475 (both)                 -> REPRODUCES
+  VALUE: p=5 k= 3 order                               printed: 2            computed: 2                                  -> REPRODUCES
+  VALUE: p=5 k= 3 u                                   printed: 2 + 1*sqrt5  computed: 2 + 1*sqrt5                        -> REPRODUCES
+  VALUE: p=5 k= 3 visible                             printed: yes          computed: yes                                -> REPRODUCES
+  VALUE: p=5 k= 4 s                                   printed: 1.924847     computed: 1.9248473 (both)                   -> REPRODUCES
+  VALUE: p=5 k= 4 order                               printed: 2            computed: 2                                  -> REPRODUCES
+  VALUE: p=5 k= 4 u                                   printed: 7/2 + 3/2*sqrt5 computed: 7/2 + 3/2*sqrt5                    -> REPRODUCES
+  VALUE: p=5 k= 4 visible                             printed: no           computed: no                                 -> REPRODUCES
+  VALUE: p=5 every bead found at k Reg with u = eps^k printed: yes          computed: 19 beads, 0 off the ladder         -> REPRODUCES
+  VALUE: p=5 every order is 2                         printed: yes          computed: [2]                                -> REPRODUCES
+  VALUE: p=5 nineteen consecutive k, -8..10, same box (D2) printed: 19, -8..10   computed: 19, -8..10 under D2                -> REPRODUCES
+  VALUE: p=5 beads per period 4 Reg                   printed: 4            computed: 4                                  -> REPRODUCES
+  VALUE: p=5 of which visible                         printed: 2            computed: 2                                  -> REPRODUCES
+
+runtime: 0.04 s
+RA-062 impl-a: 68 values · 66 reproduce · 2 differ · 0 undetermined
+# exit status: 0
+# wall-clock seconds: 0.08

@@ -1,0 +1,161 @@
+# Unit RootAtlas.Surds (RootAtlas/Surds) — per-unit record
+unit: "RootAtlas.Surds"
+module_path: "RootAtlas/Surds"
+namespace: "RootAtlas.Surds"
+paper: "The Root Atlas of the Modular Neighborhood"
+pdf_sha256: "e08954fc5b5970ffdab42bd9ebd48fde40cab7ec418052230e9ffc07a3e2e00f"
+source_sha256: "4467dd959a8a030d1a840fa751ebdba450048ac1cbf45767f4cb07e09daa1dc5"
+mathlib_rev: "db584cd6d46c92f209a44c0f1c829460d327499d"
+toolchain: "leanprover/lean4:v4.33.0"
+definitions:
+  - name: "RootAtlas.Surds.gap"
+    locus: "(2.2), §2.1, B1-PUB.md l. 353 (M-T1, the first expression √(4 − λ_m²), λ_m = 2cos(π/m) of (2.1) l. 337-339 inline)"
+    used_by: ["RA-006", "RA-010", "RA-014a"]
+    spec: "specs/RA-006.md §3.1"
+  - name: "RootAtlas.Surds.H"
+    locus: "(2.3), §2.1, B1-PUB.md l. 357 (M-T2, the half-product over 1..⌈m/2⌉ − 1, transcribed literally)"
+    used_by: ["RA-006", "RA-008", "RA-010", "RA-014a", "RA-019", "RA-097"]
+    spec: "specs/RA-006.md §3.1"
+  - name: "RootAtlas.Surds.IsFundDisc"
+    locus: "'the fundamental discriminant D₀', §2.1, B1-PUB.md l. 364-367 ((2.4) l. 367) and (2.12) l. 441; body restated from ms13IsFundDisc (ModularSurface/Now/Solution.lean:387)"
+    used_by: ["RA-006", "RA-011", "RA-014a"]
+    spec: "specs/RA-006.md §3.1"
+rows:
+  - row: "RA-006"
+    theorems:
+      - "RootAtlas.Surds.ra_006_gap"
+      - "RootAtlas.Surds.ra_006_conductor"
+      - "RootAtlas.Surds.ra_006_eigen_gap"
+    status: "PROVED"
+    route: printed
+    beyond: false
+    spec: "specs/RA-006.md §5"
+    note: "§2.1, the manufacturing mechanisms (2.2)-(2.4), B1-PUB.md l. 333-376; the three definitions of §3.1 are part of the statement; M-V3 and (2.5) cited, not targets"
+  - row: "RA-008"
+    theorems:
+      - "RootAtlas.Surds.ra_008_prod_sin"
+      - "RootAtlas.Surds.ra_008_fold"
+      - "RootAtlas.Surds.ra_008_deg"
+    status: "PROVED"
+    route: printed
+    beyond: false
+    spec: "specs/RA-008.md §5"
+    note: "Proposition 2.1 (2.6)-(2.7), §2.1, B1-PUB.md l. 378-400; deg_ℚ carried with IsIntegral beside natDegree ≤ 2"
+  - row: "RA-010"
+    theorems:
+      - "RootAtlas.Surds.ra_010_coincidence"
+      - "RootAtlas.Surds.ra_010_triple_unique"
+      - "RootAtlas.Surds.ra_010_cos_eq_sin"
+    status: "PROVED"
+    route: printed
+    beyond: false
+    spec: "specs/RA-010.md §5"
+    note: "Remark 2.3 (2.11), §2.1, B1-PUB.md l. 415-420; uniqueness over every order m ≥ 2"
+  - row: "RA-011"
+    theorems:
+      - "RootAtlas.Surds.ra_011_separation"
+      - "RootAtlas.Surds.ra_011_table"
+      - "RootAtlas.Surds.ra_011_rows"
+      - "RootAtlas.Surds.ra_011_returns"
+    status: "PROVED"
+    route: printed
+    beyond: false
+    spec: "specs/RA-011.md §5"
+    note: "Proposition 2.4 and Table 2.1, §2.1, B1-PUB.md l. 422-433; the caption read over its whole range 3 ≤ t ≤ 12"
+  - row: "RA-014a"
+    theorems:
+      - "RootAtlas.Surds.ra_014a_forced"
+      - "RootAtlas.Surds.ra_014a_forced_instances"
+      - "RootAtlas.Surds.ra_014a_sqrt2_torsion"
+      - "RootAtlas.Surds.ra_014a_involution"
+      - "RootAtlas.Surds.ra_014a_only_there"
+      - "RootAtlas.Surds.ra_014a_sqrt2_traveling"
+      - "RootAtlas.Surds.ra_014a_sqrt3"
+      - "RootAtlas.Surds.ra_014a_sqrt5"
+    status: "PROVED"
+    route: printed
+    beyond: false
+    spec: "specs/RA-014a.md §5"
+    note: "split leg of RA-014 (V1-SPLIT-OK); §2.3, Tables 2.3-2.5, Propositions 2.6-2.7, (2.15), B1-PUB.md l. 494-553; every cell checkable at the pin; (2.15) over every odd n, n = 1 included"
+  - row: "RA-014b"
+    theorems:
+      - "RootAtlas.Surds.ra_014b_r3e"
+      - "RootAtlas.Surds.ra_014b_r5d"
+    status: "STATED"
+    open: "OPEN — the values L(1, χ) need HurwitzZeta.sinZeta a 1 (equivalently hurwitzZetaOdd a 0; R3-e at a = 1/3, via hurwitzZetaOdd_one_sub at s = 1) and HurwitzZeta.cosZeta a 1 (R5-d at a = 1/5, 2/5); the pin carries closed forms only at cosZeta a (2k), sinZeta a (2k+1) with k ≠ 0, hurwitzZetaEven a 0 and cosZeta a 0, and LFunction_eq_LSeries only for 1 < re s. Tried: a search of Mathlib/NumberTheory/LSeries at the pin for any evaluation at s = 1 (LFunction_dft, LFunction_stdAddChar_eq_expZeta, the odd functional equation); the missing value is an analytic development (conditional convergence at s = 1 or the odd kernel at s = 0), beyond this seat. Both theorems stated and frozen in Challenge.lean, absent from Solution.lean and comparator.json."
+    route: printed
+    beyond: false
+    spec: "specs/RA-014b.md §5"
+    note: "split leg of RA-014 (V1-SPLIT-OK); Table 2.4 R3-e (l. 532) and Table 2.5 R5-d (l. 541); NEEDS-DEVELOPMENT — no closed form of `DirichletCharacter.LFunction χ 1` for any character is at the pin (gap named in item 4)."
+  - row: "RA-019"
+    theorems:
+      - "RootAtlas.Surds.ra_019_h10"
+    status: "PROVED"
+    route: printed
+    beyond: false
+    spec: "specs/RA-019.md §5"
+    note: "Remark 2.12 (2.24), §2, B1-PUB.md l. 700-708; the nineteen printed decimals as the interval [2.2360679774997896964, 2.2360679774997896965)"
+  - row: "RA-041"
+    theorems:
+      - "RootAtlas.Surds.ra_041_sq"
+      - "RootAtlas.Surds.ra_041_rational_iff"
+      - "RootAtlas.Surds.ra_041_values"
+    status: "PROVED"
+    route: printed
+    beyond: false
+    spec: "specs/RA-041.md §5"
+    note: "Proposition 4.9 (4.10)-(4.13), §4.4, B1-PUB.md l. 1312-1344; Niven (4.12) cited, at the pin as `niven`"
+  - row: "RA-042a"
+    theorems:
+      - "RootAtlas.Surds.ra_042a_term_by_term"
+      - "RootAtlas.Surds.ra_042a_one_enumeration"
+    status: "PROVED"
+    route: printed
+    beyond: false
+    spec: "specs/RA-042a.md §5"
+    note: "numeric half of split leg RA-042 (the rung half is RA-042b, Generation unit); Corollary 4.10 (4.14), §4.4, B1-PUB.md l. 1346-1363; the level side read as √p < 2 (Prop 4.1, l. 1163-1164)"
+  - row: "RA-054"
+    theorems:
+      - "RootAtlas.Surds.ra_054_square_trace"
+      - "RootAtlas.Surds.ra_054_values"
+      - "RootAtlas.Surds.ra_054_no_integer_representative"
+    status: "PROVED"
+    route: printed
+    beyond: false
+    spec: "specs/RA-054.md §5"
+    note: "Remark 5.11 (5.34)-(5.35), §5, B1-PUB.md l. 1730-1739; T, S written inline; conjugation in SL(2, ℝ), target ±SL(2, ℤ)"
+  - row: "RA-097"
+    theorems:
+      - "RootAtlas.Surds.ra_097_two_routes"
+      - "RootAtlas.Surds.ra_097_factor"
+      - "RootAtlas.Surds.ra_097_seam_iff"
+      - "RootAtlas.Surds.ra_097_vieta"
+      - "RootAtlas.Surds.ra_097_sum_reading"
+      - "RootAtlas.Surds.ra_097_silver_open"
+    status: "PROVED"
+    route: printed
+    beyond: true
+    beyond_theorem: "RootAtlas.Surds.ra_097_seam_iff"
+    spec: "specs/RA-097.md §5"
+    note: "Proposition 9.3 (9.12)-(9.14) and Remark 9.4 (served edition: 'one polynomial, two readings'), §9.2, B1-PUB.md l. 3098-3117; the biconditionals of (9.14) read over every real x ≠ 0 (the printed φ-statement is the instance x = φ)"
+authors:
+  - "Andri Sigurgeirsson Vidalin"
+automation:
+  methods:
+    - "Claude models (Anthropic), as agents"
+statements_not_checked: []
+statement_sha256_draft: "545f08584f475d0e4c24fd1cb551c50fc0483b9b79cfa4cca82bd9951459d2a6"
+statement_sha256_draft_clock: "2026-11-23T11:48:33Z"
+statement_sha256: "545f08584f475d0e4c24fd1cb551c50fc0483b9b79cfa4cca82bd9951459d2a6"
+v2_signed: "2026-11-23T11:54:30Z"
+proofs_phase:
+  closed: "2026-11-23T12:15:39Z"
+  solution_sha256: "59f5ed9736bc67c9f920d8fb19098021ba263969929dabe0bafca3c389bc056f"
+  prelude_rule: "Solution imports Mathlib only"
+  theorems_proved: 36
+  theorems_stated_open: 2
+  theorems_total: 38
+  rows_proved: 10
+  rows_open: ["RA-014b"]
+  comparator: "exit 0, 'Your solution is okay!' at 2026-11-23T12:14:41Z (36 names; landrun shim, not sandboxed)"
+  axioms: "all 36 within propext, Classical.choice, Quot.sound"

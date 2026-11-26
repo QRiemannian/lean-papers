@@ -1,0 +1,10 @@
+{
+    "challenge_module": "RootAtlas.FixedPoints.Challenge",
+    "solution_module": "RootAtlas.FixedPoints.Solution",
+    "theorem_names": [
+        "RootAtlas.FixedPoints.ra_095a_fp_A",
+        "RootAtlas.FixedPoints.ra_095a_fp_conj"
+    ],
+    "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+    "enable_nanoda": false
+}

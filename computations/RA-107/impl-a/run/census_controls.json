@@ -1,0 +1,51 @@
+{
+ "C-i": {
+  "PASS": true,
+  "all_equal_(1,0)": true,
+  "determinants_checked": 22369620
+ },
+ "C-ii": {
+  "PASS": true,
+  "all_k>=2_strictly_above_2phi": true,
+  "ladder_k1": {
+   "decimal": "3.236067977500",
+   "min_abs_trace_pair": [
+    0,
+    2
+   ],
+   "minimizing_classes": [
+    [
+     2
+    ],
+    [
+     3
+    ]
+   ],
+   "n_minimizing_classes": 2
+  }
+ },
+ "C-ii_depth": 12,
+ "C-iii": {
+  "3_present": false,
+  "PASS": true,
+  "count_2<|t|<2phi_over_all_sequences": 0,
+  "sqrt5_present": false
+ },
+ "X_reference_crosscheck": {
+  "PASS": true,
+  "elementwise_equal_traces": {
+   "1": true,
+   "2": true,
+   "3": true,
+   "4": true,
+   "5": true,
+   "6": true,
+   "7": true,
+   "8": true,
+   "9": true
+  },
+  "k_range": "1..9"
+ },
+ "classes_equal_necklace_formula": true,
+ "trace_and_order_rotation_invariant": true
+}

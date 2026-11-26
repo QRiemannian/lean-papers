@@ -1,0 +1,57 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-105c/impl-a && nice -n 10 /opt/homebrew/bin/python3 -I -B compute.py   # date -u: Mon Nov 23 10:38:10 UTC 2026
+RA-105c implementation A -- h+, all classes and primitive classes, t = 3..12, by reduced-form cycles
+python 3.14.4
+
+    t   h+  all  prim   non-primitive classes (class, root trace s, power k, word)
+    3    1    1     1   
+    4    2    2     2   
+    5    2    2     2   
+    6    2    3     3   
+    7    2    3     2   class 1: s=3, k=2, LRLR
+    8    4    4     4   
+    9    2    2     2   
+   10    4    6     6   
+   11    2    3     3   
+   12    4    4     4   
+
+  t=3: h+(t^2-4)                               printed 1                                  computed 1                                  REPRODUCES
+  t=3: all classes                             printed 1                                  computed 1                                  REPRODUCES
+  t=3: primitive                               printed 1                                  computed 1                                  REPRODUCES
+  t=4: h+(t^2-4)                               printed 2                                  computed 2                                  REPRODUCES
+  t=4: all classes                             printed 2                                  computed 2                                  REPRODUCES
+  t=4: primitive                               printed 2                                  computed 2                                  REPRODUCES
+  t=5: h+(t^2-4)                               printed 2                                  computed 2                                  REPRODUCES
+  t=5: all classes                             printed 2                                  computed 2                                  REPRODUCES
+  t=5: primitive                               printed 2                                  computed 2                                  REPRODUCES
+  t=6: h+(t^2-4)                               printed 2                                  computed 2                                  REPRODUCES
+  t=6: all classes                             printed 3                                  computed 3                                  REPRODUCES
+  t=6: primitive                               printed 3                                  computed 3                                  REPRODUCES
+  t=7: h+(t^2-4)                               printed 2                                  computed 2                                  REPRODUCES
+  t=7: all classes                             printed 3                                  computed 3                                  REPRODUCES
+  t=7: primitive                               printed 2                                  computed 2                                  REPRODUCES
+  t=8: h+(t^2-4)                               printed 4                                  computed 4                                  REPRODUCES
+  t=8: all classes                             printed 4                                  computed 4                                  REPRODUCES
+  t=8: primitive                               printed 4                                  computed 4                                  REPRODUCES
+  t=9: h+(t^2-4)                               printed 2                                  computed 2                                  REPRODUCES
+  t=9: all classes                             printed 2                                  computed 2                                  REPRODUCES
+  t=9: primitive                               printed 2                                  computed 2                                  REPRODUCES
+  t=10: h+(t^2-4)                              printed 4                                  computed 4                                  REPRODUCES
+  t=10: all classes                            printed 6                                  computed 6                                  REPRODUCES
+  t=10: primitive                              printed 6                                  computed 6                                  REPRODUCES
+  t=11: h+(t^2-4)                              printed 2                                  computed 2                                  REPRODUCES
+  t=11: all classes                            printed 3                                  computed 3                                  REPRODUCES
+  t=11: primitive                              printed 3                                  computed 3                                  REPRODUCES
+  t=12: h+(t^2-4)                              printed 4                                  computed 4                                  REPRODUCES
+  t=12: all classes                            printed 4                                  computed 4                                  REPRODUCES
+  t=12: primitive                              printed 4                                  computed 4                                  REPRODUCES
+
+  primitive differs from all at exactly one trace printed 1                                  computed 1                                  REPRODUCES
+  Rem 10.4: h+ and primitive disagree at       printed [6, 10, 11]                        computed [6, 10, 11]                        REPRODUCES
+  Rem 10.6: traces carrying a non-primitive class printed [7]                                computed [7]                                REPRODUCES
+  (10.7) the root: tr A = 3, tr(A^2) = 3^2 - 2 = 7 printed (3, 2, 7)                          computed (3, 2, 7)                          REPRODUCES
+  (10.8) t^2 - 4 = 45 = 3^2 * 5                printed 45                                 computed 45                                 REPRODUCES
+  (10.8) D0                                    printed 5                                  computed 5                                  REPRODUCES
+  (10.8) f                                     printed 3                                  computed 3                                  REPRODUCES
+RA-105c impl-a: 37 values · 37 reproduce · 0 differ · 0 undetermined
+runtime: 0.000 s
+wall-clock seconds: 0.039

@@ -1,0 +1,12 @@
+{
+    "challenge_module": "RootAtlas.AxisStabilizer.Challenge",
+    "solution_module": "RootAtlas.AxisStabilizer.Solution",
+    "theorem_names": [
+        "RootAtlas.AxisStabilizer.ra_065_floor2",
+        "RootAtlas.AxisStabilizer.ra_065_floor5",
+        "RootAtlas.AxisStabilizer.ra_080_cone_points",
+        "RootAtlas.AxisStabilizer.ra_080_stabilizer"
+    ],
+    "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+    "enable_nanoda": false
+}

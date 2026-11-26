@@ -1,0 +1,55 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-075/impl-a && nice -n 10 /opt/homebrew/bin/python3 -I -B compute.py   # date -u: Mon Nov 23 10:38:10 UTC 2026
+RA-075 implementation A -- t = 7 and t = 34: threading search over reduced forms
+python 3.14.4
+
+t = 7:  t^2 - 4 = 45,  t - 2 = 5,  t + 2 = 9 = 1*3^2
+  t=7: (7.16) t^2 - 4 = (t - 2) n^2 with n^2 = t + 2         printed (45, 3)          computed (45, 3)          REPRODUCES
+  t=7: level p of (3.4) (the p = 1 branch)                   printed 1                computed 1                REPRODUCES
+    classes of trace 7: 3;  threading (symmetric-shape cycle): [1]
+      class 0: content 1, word LR^5, symmetric-shape forms []
+      class 1: content 3, word LRLR, symmetric-shape forms [(-3, 3, 3), (3, 3, -3)]
+      class 2: content 1, word L^5R, symmetric-shape forms []
+  t=7: the criterion of Thm 7.4 is met (some class threads)  printed True             computed True             REPRODUCES
+    threading class 1: = (class 0 of trace 3)^2;  root word LR;  class word LRLR;  root reciprocal: True
+  t=7: every threading class is the square of a trace-3 class printed True             computed True             REPRODUCES
+  t=7: number of threading classes                           printed 1                computed 1                REPRODUCES
+  t=7: the root's word (cyclic)                              printed LR               computed LR               REPRODUCES
+t = 34:  t^2 - 4 = 1152,  t - 2 = 32,  t + 2 = 36 = 1*6^2
+  t=34: (7.16) t^2 - 4 = (t - 2) n^2 with n^2 = t + 2        printed (1152, 6)        computed (1152, 6)        REPRODUCES
+  t=34: level p of (3.4) (the p = 1 branch)                  printed 1                computed 1                REPRODUCES
+    classes of trace 34: 19;  threading (symmetric-shape cycle): [12]
+      class 0: content 1, word LR^32, symmetric-shape forms []
+      class 1: content 6, word LR^4LR^4, symmetric-shape forms []
+      class 2: content 1, word LR^2LR^7, symmetric-shape forms []
+      class 3: content 3, word LRLR^10, symmetric-shape forms []
+      class 4: content 2, word LRLRLR^3, symmetric-shape forms []
+      class 5: content 1, word L^3R^4LR, symmetric-shape forms []
+      class 6: content 1, word L^3RLR^4, symmetric-shape forms []
+      class 7: content 1, word L^4R^3LR, symmetric-shape forms []
+      class 8: content 1, word L^4RLR^3, symmetric-shape forms []
+      class 9: content 2, word L^2R^16, symmetric-shape forms []
+      class 10: content 2, word L^3RLRLR, symmetric-shape forms []
+      class 11: content 3, word L^10RLR, symmetric-shape forms []
+      class 12: content 12, word L^2R^2L^2R^2, symmetric-shape forms [(-12, 24, 12), (12, 24, -12)]
+      class 13: content 1, word L^7RL^2R, symmetric-shape forms []
+      class 14: content 4, word L^4R^8, symmetric-shape forms []
+      class 15: content 6, word L^4RL^4R, symmetric-shape forms []
+      class 16: content 4, word L^8R^4, symmetric-shape forms []
+      class 17: content 2, word L^16R^2, symmetric-shape forms []
+      class 18: content 1, word L^32R, symmetric-shape forms []
+  t=34: the criterion of Thm 7.4 is met (some class threads) printed True             computed True             REPRODUCES
+    threading class 12: = (class 1 of trace 6)^2;  root word L^2R^2;  class word L^2R^2L^2R^2;  root reciprocal: True
+  t=34: every threading class is the square of a trace-6 class printed True             computed True             REPRODUCES
+  t=34: number of threading classes                          printed 1                computed 1                REPRODUCES
+  t=34: the root's word (cyclic)                             printed LLRR             computed LLRR             REPRODUCES
+
+  (LR)^2 = ((2, 3), (3, 5))
+  (LR)^2: trace                                              printed 7                computed 7                REPRODUCES
+  (LR)^2: symmetric and in the threading class               printed True             computed True             REPRODUCES
+  (L^2R^2)^2 = ((5, 12), (12, 29))
+  (L^2R^2)^2: trace                                          printed 34               computed 34               REPRODUCES
+  (L^2R^2)^2: symmetric and in the threading class           printed True             computed True             REPRODUCES
+  trace of the root, s^2 - 2 = t at s = 3, 6                 printed (7, 34)          computed (7, 34)          REPRODUCES
+RA-075 impl-a: 17 values · 17 reproduce · 0 differ · 0 undetermined
+runtime: 0.001 s
+wall-clock seconds: 0.04

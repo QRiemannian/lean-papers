@@ -1,0 +1,35 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-027/impl-b && nice -n 10 /opt/homebrew/bin/python3 -I compute.py   |   date -u: Mon Nov 23 10:34:38 UTC 2026
+RA-027 implementation B  (method 2: the matrix descent search of Thm 3.6(a), classes by R/L words)
+python 3.14.4  sympy 1.14.0
+
+symbolic: (3.21) N^2 = [[pa^2+bc, bn],[pcn, bc+pd^2]] and (3.22) form(N^2) = n (pc, p(d-a), -b): identities hold
+
+classes of trace 6 (discriminant 32): 3  ['LLLLR', 'LLRR', 'LRRRR']
+  descent search box |a|,|b|,|c| <=  2:     6 Fricke-coset elements N, classes of N^2 reached: ['LLRR']
+  descent search box |a|,|b|,|c| <=  4:     6 Fricke-coset elements N, classes of N^2 reached: ['LLRR']
+  descent search box |a|,|b|,|c| <=  8:    18 Fricke-coset elements N, classes of N^2 reached: ['LLRR']
+  descent search box |a|,|b|,|c| <= 16:    18 Fricke-coset elements N, classes of N^2 reached: ['LLRR']
+  descent search box |a|,|b|,|c| <= 32:    50 Fricke-coset elements N, classes of N^2 reached: ['LLRR']
+  (the set is the same in every box; by (3.22) no N^2 has odd content, so no content-1 class can be reached)
+
+Example 3.7, printed beside computed:
+  (3.33) t + 2 = 8 = p n^2                                   printed: 8 = 2*2^2                    computed: 8 = 2*2^2                    REPRODUCES
+  (3.33) p                                                   printed: 2                            computed: 2                            REPRODUCES
+  (3.33) n                                                   printed: 2                            computed: 2                            REPRODUCES
+  classes of discriminant 32                                 printed: 3                            computed: 3                            REPRODUCES
+  form (-4, 4, 1): content                                   printed: 1                            computed: 1                            REPRODUCES
+  form (-4, 4, 1): descends from Gamma0(2)+                  printed: no                           computed: no                           REPRODUCES
+  form (-4, 4, 1): reduced (Gauss: 0<B<sqrt D, sqrt D-B<2|A|<sqrt D+B) printed: reduced                      computed: reduced                      REPRODUCES
+  form (-2, 4, 2): content                                   printed: 2                            computed: 2                            REPRODUCES
+  form (-2, 4, 2): descends from Gamma0(2)+                  printed: yes                          computed: yes                          REPRODUCES
+  form (-2, 4, 2): reduced (Gauss: 0<B<sqrt D, sqrt D-B<2|A|<sqrt D+B) printed: reduced                      computed: reduced                      REPRODUCES
+  form (-1, 4, 4): content                                   printed: 1                            computed: 1                            REPRODUCES
+  form (-1, 4, 4): descends from Gamma0(2)+                  printed: no                           computed: no                           REPRODUCES
+  form (-1, 4, 4): reduced (Gauss: 0<B<sqrt D, sqrt D-B<2|A|<sqrt D+B) printed: reduced                      computed: reduced                      REPRODUCES
+  the three printed forms are the three classes              printed: yes                          computed: yes                          REPRODUCES
+  exactly one content is even                                printed: 1                            computed: 1                            REPRODUCES
+  exactly one class descends                                 printed: 1                            computed: 1                            REPRODUCES
+  (-2,4,2) is the symmetric class: matrix [[1,-2],[-2,5]] symmetric printed: symmetric                    computed: symmetric                    REPRODUCES
+
+RA-027 impl-b: 17 values · 17 reproduce · 0 differ · 0 undetermined
+# exit status 0   |   wall-clock seconds: 0.217

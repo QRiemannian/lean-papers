@@ -1,0 +1,148 @@
+{
+  "clock": "2026-11-24T13:27:48Z",
+  "commit": "4d08711",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_rev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "lake_build_seconds": 4.89,
+  "checks": [
+    {
+      "check": "lake_build",
+      "status": "PASS",
+      "detail": "exit 0 on 2 target(s) (the unit's modules by name) in 4.89s"
+    },
+    {
+      "check": "no_sorry_no_axiom",
+      "status": "PASS",
+      "detail": "2 .lean files scanned"
+    },
+    {
+      "check": "axioms",
+      "status": "PASS",
+      "detail": "1 Solution module(s), 9 theorem(s), all within {propext Classical.choice Quot.sound}"
+    },
+    {
+      "check": "comparator",
+      "status": "PASS",
+      "detail": "1 unit(s) okay (landrun: /Users/qriemannian/Claude/projects/comparator/scripts/fake-landrun.sh)"
+    },
+    {
+      "check": "challenge_digest",
+      "status": "PASS",
+      "detail": "1 Challenge.lean digest(s) equal the signed statement_sha256"
+    },
+    {
+      "check": "retired_names",
+      "status": "PASS",
+      "detail": "0 hits for the four retired names"
+    }
+  ],
+  "build_targets": [
+    {
+      "target": "RootAtlas.CorrectedCosets.Challenge",
+      "exit": 0
+    },
+    {
+      "target": "RootAtlas.CorrectedCosets.Solution",
+      "exit": 0
+    }
+  ],
+  "axioms": [
+    {
+      "module": "RootAtlas.CorrectedCosets.Solution",
+      "theorem": "RootAtlas.CorrectedCosets.cc_not_isSquare",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedCosets.Solution",
+      "theorem": "RootAtlas.CorrectedCosets.ra_002b_ce_disjoint_union",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedCosets.Solution",
+      "theorem": "RootAtlas.CorrectedCosets.cc_int_mul_sqrt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedCosets.Solution",
+      "theorem": "RootAtlas.CorrectedCosets.cc_disjoint",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedCosets.Solution",
+      "theorem": "RootAtlas.CorrectedCosets.cc_wMat_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedCosets.Solution",
+      "theorem": "RootAtlas.CorrectedCosets.cc_irrational_sqrt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedCosets.Solution",
+      "theorem": "RootAtlas.CorrectedCosets.cc_disjoint._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedCosets.Solution",
+      "theorem": "RootAtlas.CorrectedCosets.ra_002b_ce_level_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedCosets.Solution",
+      "theorem": "RootAtlas.CorrectedCosets.wMat.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "challenge_digests": [
+    {
+      "unit": "./RootAtlas/CorrectedCosets",
+      "sha256": "9b5582298d8a427a2fddd84140026a2beeaff28f8725da0bb23d40645d332b77",
+      "signed": "9b5582298d8a427a2fddd84140026a2beeaff28f8725da0bb23d40645d332b77"
+    }
+  ],
+  "file_hashes": {
+    "./RootAtlas/CorrectedCosets/Challenge.lean": "9b5582298d8a427a2fddd84140026a2beeaff28f8725da0bb23d40645d332b77",
+    "./RootAtlas/CorrectedCosets/Solution.lean": "211c45d5f5b3e5ea5300d1c6a569905bdec43d1bde829620427a17a937f2fe94",
+    "./RootAtlas/CorrectedCosets/comparator.json": "616f3a69086fb2c82a93b4ee10d2372c23321a47c04f6cdc2f371a6bfdde7c62",
+    "./RootAtlas/CorrectedCosets/formalization.yaml": "3125cbbd65c5848933edada71ff7446c82f85a264fb105f81afae0d6817588d6"
+  },
+  "verdict": "PASS",
+  "mode": "unit",
+  "unit": "RootAtlas/CorrectedCosets",
+  "arms": "lake_build no_sorry_no_axiom axioms comparator challenge_digest retired_names (lake build: the unit's Challenge and Solution modules by name)"
+}

@@ -14,6 +14,11 @@ name = "mathlib"
 scope = "leanprover-community"
 rev = "db584cd6d46c92f209a44c0f1c829460d327499d"
 
+[[require]]
+name = "claude-papers-lean"
+git = "https://github.com/QRiemannian/claude-papers-lean.git"
+rev = "2350f9a745a500de1bba72ca2da5a7fb9910dde6"
+
 [[lean_lib]]
 name = "LeanPapers"
 
@@ -24,3 +29,7 @@ globs = ["RiemannZeta.*"]
 [[lean_lib]]
 name = "ModularSurface"
 globs = ["ModularSurface.*"]
+
+[[lean_lib]]
+name = "RootAtlas"
+globs = ["RootAtlas.*"]

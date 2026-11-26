@@ -1,0 +1,22 @@
+# date -u: Mon Nov 23 10:46:23 UTC 2026 · command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-N2/impl-b && nice -n 10 /opt/homebrew/bin/python3 -I compute.py
+RA-N2 implementation B  (integer matrices in Gamma_0(3)^+, exact; float control)
+python 3.14.4
+
+G(6) carried into Gamma_0(3)^+ ; words W = R^a1 S ... R^ak S, k = 1..7
+  words per syllable count k: [5, 25, 125, 625, 3125, 15625, 78125]   total 97655
+  rotations: S -> 0, R^1 -> 1*sqrt3, R^2 -> 1, R^3 -> 0, R^4 -> -1, R^5 -> -1*sqrt3
+  Type-model membership failures: 0  (of 97655 words)
+  max relative |float trace - exact trace|: 5.78e-14
+  control: distinct FLOAT traces (+ROT, signed): 2125
+  the value 0 is realized by: ['Fricke coset'] (rotations S, R^3; counted once)
+
+  distinct trace values, sign-distinguished (+ROT)     printed  2125  computed  2125  -> REPRODUCES
+  distinct trace values, up to sign (+ROT)             printed  1931  computed  1931  -> REPRODUCES
+  mixed traces (outside Z u sqrt3 Z)                   printed     0  computed     0  -> REPRODUCES
+  non-zero integer traces divisible by 3               printed     0  computed     0  -> REPRODUCES
+  (control: float distinct count 2125 agrees)
+  (words-only counts, for the record: signed 2120, up to sign 1928)
+
+elapsed in program: 0.09 s
+RA-N2 impl-b: 4 values · 4 reproduce · 0 differ · 0 undetermined
+wall-clock seconds: 0.13

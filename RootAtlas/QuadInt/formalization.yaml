@@ -1,0 +1,33 @@
+# Unit RA-QuadInt (RootAtlas/QuadInt) — per-unit record (leg RA-078)
+unit: "RA-QuadInt"
+module_path: "RootAtlas/QuadInt"
+paper: "The Root Atlas of the Modular Neighborhood"
+pdf_sha256: "e08954fc5b5970ffdab42bd9ebd48fde40cab7ec418052230e9ffc07a3e2e00f"
+source_sha256: "4467dd959a8a030d1a840fa751ebdba450048ac1cbf45767f4cb07e09daa1dc5"
+mathlib_rev: "db584cd6d46c92f209a44c0f1c829460d327499d"
+toolchain: "leanprover/lean4:v4.33.0"
+definitions:
+  - name: "RootAtlas.QuadInt.IsReciprocalTrace"
+    locus: "§7.1 B1-PUB.md l. 2209–2211 (reciprocal class, [M] = [M⁻¹]); §1.5 l. 280–282 (traces up to sign); existential reading as at Thm 7.4 l. 2320"
+  - name: "RootAtlas.QuadInt.IsUnitPair"
+    locus: "§1.5 B1-PUB.md l. 286–287 (fundamental units of the field); the coordinate form of (7.21), l. 2433–2434"
+  - name: "RootAtlas.QuadInt.IsFundUnit"
+    locus: "Prop 7.8 B1-PUB.md l. 2420 (the fundamental unit of ℚ(√(t²−4))); §1.5 l. 286–287 (the convention)"
+rows:
+  - row: "L:RA-078"
+    theorems: ["RootAtlas.QuadInt.ra_078_a", "RootAtlas.QuadInt.ra_078_b_converse_fails", "RootAtlas.QuadInt.ra_078_b_fifteen", "RootAtlas.QuadInt.ra_078_b_fails"]
+    status: "PROVED"
+    route: "printed"
+    beyond: false
+    note: "Proposition 7.8 (a), (b), (7.19)–(7.21), B1-PUB.md l. 2419–2437. Convention: trace t reciprocal = some M : SL(2, ℤ) of trace t or −t whose image in PSL(2, ℤ) (Matrix.ProjectiveSpecialLinearGroup (Fin 2) ℤ, through QuotientGroup.mk) is conjugate in PSL(2, ℤ) to its inverse; (7.20) an exact SL(2, ℤ) identity with ModularGroup.S; N(ε) read on the maximal order of ℚ(√d), d the squarefree part of t² − 4 (t ^ 2 - 4 = f ^ 2 * d, Squarefree d). Stated with the definitions IsReciprocalTrace, IsUnitPair, IsFundUnit (spec §5 text). Surface changes: none (spec §5 text copied byte-identically). The scan clause of (b), l. 2426–2428 (Theorem 7.4's criterion over 3 ≤ t ≤ 60 with 0 failures, and the failure list as complete), is not stated by this leg and is reported up as the candidate computed sub-leg RA-078b-scan, as the spec's §6 says."
+authors:
+  - "Andri Sigurgeirsson Vidalin"
+automation:
+  methods:
+    - "Claude models (Anthropic), as agents"
+statement_sha256_draft: "fbd02bc0a4f43c4e5c5019926934c633903ec1d929260d2dd90ba0cc4e66546f"
+statement_sha256: "fbd02bc0a4f43c4e5c5019926934c633903ec1d929260d2dd90ba0cc4e66546f"
+v2_signed: "2026-11-23T12:05:23Z"
+proofs_phase:
+  closed: "2026-11-23T12:24:49Z"
+  axioms: ["propext", "Classical.choice", "Quot.sound"]

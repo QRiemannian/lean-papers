@@ -1,0 +1,89 @@
+# date -u: Mon Nov 23 10:46:34 UTC 2026 · command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-067/impl-b && nice -n 10 /opt/homebrew/bin/python3 -I compute.py
+RA-067 implementation B  (direct t_min search in Gamma_0(p); exact rung comparison)
+python 3.14.4, numpy 2.4.6
+
+Population of Thm 3.3 (fundamental D in [5, 204], N(eps_D) = -1): 28 discriminants
+  D    p    n  n0  t_min  witness in Gamma_0(p)        systole (from witnesses)  truth  criterion
+   5    5    1   1     3  (4, -1, 5, -1)               sqrt5                     True   True
+   8    2    2   2     4  (1, 1, 2, 3)                 2*sqrt2                   True   True
+  13   13    1   1     4  (6, -1, 13, -2)              sqrt13                    True   True
+  17   17    2   1     5  (10, -3, 17, -5)             sqrt17                    False  False
+  29   29    1   1     3  (7, -1, 29, -4)              3                         False  False
+  37   37    2   1     4  (17, -6, 37, -13)            4                         False  False
+  40   10    2   1     8  (9, -1, 10, -1)              sqrt10                    False  False
+  41   41   10   1     3  (8, -1, 41, -5)              3                         False  False
+  53   53    1   1     8  (15, -2, 53, -7)             sqrt53                    True   True
+  61   61    5   1     3  (19, -5, 61, -16)            3                         False  False
+  65   65    2   1    12  (16, -1, 65, -4)             sqrt65                    False  False
+  73   73  250   1     4  (23, -6, 73, -19)            4                         False  False
+  85   85    1   1     5  (12, -1, 85, -7)             5                         False  False
+  89   89  106   1     3  (11, -1, 89, -8)             3                         False  False
+  97   97 1138   1     4  (12, -1, 97, -8)             4                         False  False
+ 101  101    2   1     3  (24, -5, 101, -21)           3                         False  False
+ 104   26    2   1     4  (11, -3, 26, -7)             4                         False  False
+ 109  109   25   1     3  (12, -1, 109, -9)            3                         False  False
+ 113  113  146   1     6  (14, -1, 113, -8)            6                         False  False
+ 137  137  298   1     6  (65, -28, 137, -59)          6                         False  False
+ 145  145    2   1     3  (54, -19, 145, -51)          3                         False  False
+ 149  149    5   1     3  (42, -11, 149, -39)          3                         False  False
+ 157  157   17   1     4  (74, -33, 157, -70)          4                         False  False
+ 173  173    1   1     5  (32, -5, 173, -27)           5                         False  False
+ 181  181   97   1     3  (15, -1, 181, -12)           3                         False  False
+ 185  185   10   1     5  (33, -5, 185, -28)           5                         False  False
+ 193  193 253970   1     4  (16, -1, 193, -12)           4                         False  False
+ 197  197    2   1     8  (62, -17, 197, -54)          8                         False  False
+
+Proposition 6.10 Verification, on the population:
+  true positives                                             printed 4                      computed 4                      -> REPRODUCES
+  false positives                                            printed 0                      computed 0                      -> REPRODUCES
+  false negatives                                            printed 0                      computed 0                      -> REPRODUCES
+  true negatives                                             printed 24                     computed 24                     -> REPRODUCES
+  the four positives                                         printed [5, 8, 13, 53]         computed [5, 8, 13, 53]         -> REPRODUCES
+  D admitted by rung geometry alone, rejected by the 2nd clause printed [29, 85, 173]          computed [29, 85, 173]          -> REPRODUCES
+  D = 29: the integer trace that beats sqrt 29               printed 3                      computed 3                      -> REPRODUCES
+  D = 85: the integer trace that beats sqrt 85               printed 5                      computed 5                      -> REPRODUCES
+  D = 173: the integer trace that beats sqrt 173             printed 5                      computed 5                      -> REPRODUCES
+  D = 29: 5 is a quadratic residue mod 29 (x^2 = 5 by search) printed True                   computed True                   -> REPRODUCES
+  sqrt 29 to the printed digits (rounding; trunc 5.3851, round 5.3852) printed 5.3852                 computed 5.3852                 -> REPRODUCES
+  sqrt 85 to the printed digits (truncation and rounding; trunc 9.2195, round 9.2195) printed 9.2195                 computed 9.2195                 -> REPRODUCES
+  sqrt 173 to the printed digits (truncation and rounding; trunc 13.1529, round 13.1529) printed 13.1529                computed 13.1529                -> REPRODUCES
+
+The sweep: every squarefree p, 2 <= p <= 20000, criterion n0 sqrt p < t_min(p)
+  squarefree p examined: 12159
+  levels passing: [2, 3, 5, 6, 7, 10, 13, 14, 15, 17, 21, 30, 34, 38, 42, 53, 58, 65, 130, 186, 246, 370, 390, 966, 2046]
+  number of levels                                           printed 25                     computed 25                     -> REPRODUCES
+  the list (6.26)                                            printed [2, 3, 5, 6, 7, 10, 13, 14, 15, 17, 21, 30, 34, 38, 42, 53, 58, 65, 130, 186, 246, 370, 390, 966, 2046] computed [2, 3, 5, 6, 7, 10, 13, 14, 15, 17, 21, 30, 34, 38, 42, 53, 58, 65, 130, 186, 246, 370, 390, 966, 2046] -> REPRODUCES
+  the largest                                                printed 2046                   computed 2046                   -> REPRODUCES
+  internal cross-check (scalar witness search vs vectorized sweep, p <= 3000 and every hit): mismatches none
+  t_min at the 25 levels, with witnesses:
+    p =     2  n0 = 2  n0 sqrt p =    2.8284  t_min =   4  witness (1, 1, 2, 3)
+    p =     3  n0 = 2  n0 sqrt p =    3.4641  t_min =   4  witness (2, 1, 3, 2)
+    p =     5  n0 = 1  n0 sqrt p =    2.2361  t_min =   3  witness (4, -1, 5, -1)
+    p =     6  n0 = 1  n0 sqrt p =    2.4495  t_min =   4  witness (5, -1, 6, -1)
+    p =     7  n0 = 1  n0 sqrt p =    2.6458  t_min =   5  witness (6, -1, 7, -1)
+    p =    10  n0 = 1  n0 sqrt p =    3.1623  t_min =   8  witness (9, -1, 10, -1)
+    p =    13  n0 = 1  n0 sqrt p =    3.6056  t_min =   4  witness (6, -1, 13, -2)
+    p =    14  n0 = 1  n0 sqrt p =    3.7417  t_min =   6  witness (9, -2, 14, -3)
+    p =    15  n0 = 1  n0 sqrt p =    3.8730  t_min =   5  witness (7, -1, 15, -2)
+    p =    17  n0 = 1  n0 sqrt p =    4.1231  t_min =   5  witness (10, -3, 17, -5)
+    p =    21  n0 = 1  n0 sqrt p =    4.5826  t_min =   5  witness (13, -5, 21, -8)
+    p =    30  n0 = 1  n0 sqrt p =    5.4772  t_min =   8  witness (19, -7, 30, -11)
+    p =    34  n0 = 1  n0 sqrt p =    5.8310  t_min =   6  witness (15, -4, 34, -9)
+    p =    38  n0 = 1  n0 sqrt p =    6.1644  t_min =  10  witness (15, -2, 38, -5)
+    p =    42  n0 = 1  n0 sqrt p =    6.4807  t_min =   8  witness (19, -5, 42, -11)
+    p =    53  n0 = 1  n0 sqrt p =    7.2801  t_min =   8  witness (15, -2, 53, -7)
+    p =    58  n0 = 1  n0 sqrt p =    7.6158  t_min =  10  witness (21, -4, 58, -11)
+    p =    65  n0 = 1  n0 sqrt p =    8.0623  t_min =  12  witness (16, -1, 65, -4)
+    p =   130  n0 = 1  n0 sqrt p =   11.4018  t_min =  12  witness (61, -23, 130, -49)
+    p =   186  n0 = 1  n0 sqrt p =   13.6382  t_min =  16  witness (71, -21, 186, -55)
+    p =   246  n0 = 1  n0 sqrt p =   15.6844  t_min =  26  witness (97, -28, 246, -71)
+    p =   370  n0 = 1  n0 sqrt p =   19.2354  t_min =  20  witness (153, -55, 370, -133)
+    p =   390  n0 = 1  n0 sqrt p =   19.7484  t_min =  22  witness (41, -2, 390, -19)
+    p =   966  n0 = 1  n0 sqrt p =   31.0805  t_min =  34  witness (95, -6, 966, -61)
+    p =  2046  n0 = 1  n0 sqrt p =   45.2327  t_min =  46  witness (551, -136, 2046, -505)
+
+Not checked here: the complexity statement O(sqrt p * omega(p) * p), and that the list is
+complete beyond p = 20000 (the paper does not claim it).
+elapsed in program: 1.73 s
+RA-067 impl-b: 16 values · 16 reproduce · 0 differ · 0 undetermined
+wall-clock seconds: 1.82

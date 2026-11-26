@@ -2,7 +2,7 @@
 
 - seat: M (statement author), FAN-OUT-PLAN-v1 §4 step 2. Brief: `Orchestrator/Chat-Design/cc-handoff/projects/reputation-play/lean-scoping/seats/M-U4-2026-10-28.md`
 - authority: the served RZ PDF, sha256 `2d5287e7bd039434cfa14324ddb329b745f45aa9649f278fd53252d70f533e54`. I re-checked the digest with `shasum -a 256` when the seat opened. Loci were read by `pdftotext -layout` at PDF pages p02, p17, p18, p20, p21, p22, p24, p25 and p33. The MS paper is not touched by this unit.
-- mathlib pin: `db584cd6d46c92f209a44c0f1c829460d327499d` (the lake-manifest `rev`). Every name below was found by `/usr/bin/grep -rn` under `~/Claude/projects/lean-papers/.lake/packages/mathlib/Mathlib/`. A closing cross-check ran every backticked name in the U4 specs against an index of the 189 767 declaration lines at the pin. It returned no misses beyond: the `@[to_additive]`-generated `tsum` and `Equiv.tsum_eq`; the scope `MatrixGroups`; and this unit's own proposed defs `RZ.*`.
+- mathlib pin: `db584cd6d46c92f209a44c0f1c829460d327499d` (the lake-manifest `rev`). Every name below was found by `/usr/bin/grep -rn` under `<repo>/.lake/packages/mathlib/Mathlib/`. A closing cross-check ran every backticked name in the U4 specs against an index of the 189 767 declaration lines at the pin. It returned no misses beyond: the `@[to_additive]`-generated `tsum` and `Equiv.tsum_eq`; the scope `MatrixGroups`; and this unit's own proposed defs `RZ.*`.
 - clocks: seat opened 2026-10-28T17:00:55Z. First artefact `RZ-43a.md` at 17:06:44Z. Summary clock 2026-10-28T17:22:33Z.
 - no git, no web, no Lean compiled, nothing under the lab's non-public research trees read. The word the brief bars appears in no spec, and neither do the retired names; grep over the 16 U4 spec files came back empty.
 

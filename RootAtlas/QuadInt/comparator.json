@@ -1,0 +1,12 @@
+{
+    "challenge_module": "RootAtlas.QuadInt.Challenge",
+    "solution_module": "RootAtlas.QuadInt.Solution",
+    "theorem_names": [
+        "RootAtlas.QuadInt.ra_078_a",
+        "RootAtlas.QuadInt.ra_078_b_converse_fails",
+        "RootAtlas.QuadInt.ra_078_b_fifteen",
+        "RootAtlas.QuadInt.ra_078_b_fails"
+    ],
+    "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+    "enable_nanoda": false
+}

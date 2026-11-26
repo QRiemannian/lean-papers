@@ -85,7 +85,7 @@ CC-CANDIDATE: none.
 - **Import.** The delta proofs are shortest if U9's `Solution.lean` may cite U4's proved theorems; the units' convention so far restates rather than imports (U7's note). If restating, L copies the relevant proof steps from U4's `Solution.lean` (the 63b τ computation; the 64c power-basis computation).
 - **The theorem names proposed:** `rz_14a_area_fd`, `rz_05_translation_length`, `rz_06b_systole_at_F2`, `rz_09_Q_sqrt5_invariants`, `rz_13_min_real_quadratic_discr`, `rz_14b_vol_X1`, `rz_14b_gaussBonnet_value`.
 
-No git run, no web, no Lean compiled, nothing under the lab's non-public research trees read. Scratch: `/private/tmp/claude-501/-Users-qriemannian-Claude-projects-Orchestrator/1cbfdf96-4d96-4fe9-8752-12649b31135b/scratchpad/u9/` (page dumps only; no later stage needs them).
+No git run, no web, no Lean compiled, nothing under the lab's non-public research trees read. Scratch: `<scratchpad>/u9/` (page dumps only; no later stage needs them).
 
 ## CO decisions at M's return (2026-10-28T20:41:53Z, Orchestrator A)
 1. **Counting a row through a delta plus a sibling:** a row whose printed statement is carried by its own delta theorem TOGETHER with a named sibling theorem that the gate has already passed (rz_63b, rz_64c — proved, in the manifest, counted under the beyond-scope label) reads CHECKED in `ledger/STATUS.md` with BOTH theorems named in the evidence column ("by `rz_05_…` with `rz_63b_geometric` (U4)"). Reversible by a ledger line; the wall sees the form at its next read.

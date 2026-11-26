@@ -1,0 +1,65 @@
+# date -u: Mon Nov 23 10:46:19 UTC 2026 · command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-034/impl-b && nice -n 10 /opt/homebrew/bin/python3 -I compute.py
+RA-034 implementation B  (bounded-entry enumeration of Gamma_0(p)^+, exact integers)
+python 3.14.4
+
+fundamental D in [5, 204] with N(eps_D) = -1: 28
+  [5, 8, 13, 17, 29, 37, 40, 41, 53, 61, 65, 73, 85, 89, 97, 101, 104, 109, 113, 137, 145, 149, 157, 173, 181, 185, 193, 197]
+
+  D      u     v      t    p   n   tr N      floor systole (coset, witness)              N systolic?  mechanism
+   5      1     1       3    5   1  sqrt5     sqrt5    Fricke      (-125, -3001, 5, 120)        YES    -
+   8      2     1       6    2   2  2*sqrt2   2*sqrt2  Fricke      (-44, -881, 2, 40)           YES    -
+  13      3     1      11   13   1  sqrt13    sqrt13   Fricke      (-429, -13729, 13, 416)      YES    -
+  17      8     2      66   17   2  2*sqrt17  sqrt17   Fricke      (-629, -22645, 17, 612)      no     (1) n > n0: a lower rung is hyperbolic and shorter
+  29      5     1      27   29   1  sqrt29    3        Gamma_0(p)  (-36, -41, 29, 33)           no     (2) an integer trace beats n0 sqrt p
+  37     12     2     146   37   2  2*sqrt37  4        Gamma_0(p)  (-54, -73, 37, 50)           no     (1) n > n0: a lower rung is hyperbolic and shorter
+  40      6     1      38   10   2  2*sqrt10  sqrt10   Fricke      (-300, -8701, 10, 290)       no     (1) n > n0: a lower rung is hyperbolic and shorter
+  41     64    10    4098   41  10  10*sqrt41 3        Gamma_0(p)  (-49, -55, 41, 46)           no     (1) n > n0: a lower rung is hyperbolic and shorter
+  53      7     1      51   53   1  sqrt53    sqrt53   Fricke      (-3869, -278569, 53, 3816)   YES    -
+  61     39     5    1523   61   5  5*sqrt61  3        Gamma_0(p)  (-80, -101, 61, 77)          no     (1) n > n0: a lower rung is hyperbolic and shorter
+  65     16     2     258   65   2  2*sqrt65  sqrt65   Fricke      (-5525, -464101, 65, 5460)   no     (1) n > n0: a lower rung is hyperbolic and shorter
+  73   2136   250 4562498   73 250  250*sqrt73 4        Gamma_0(p)  (-54, -37, 73, 50)           no     (1) n > n0: a lower rung is hyperbolic and shorter
+  85      9     1      83   85   1  sqrt85    5        Gamma_0(p)  (-97, -105, 85, 92)          no     (2) an integer trace beats n0 sqrt p
+  89   1000   106 1000002   89 106  106*sqrt89 3        Gamma_0(p)  (-100, -109, 89, 97)         no     (1) n > n0: a lower rung is hyperbolic and shorter
+  97  11208  1138 125619266   97 1138  1138*sqrt97 4        Gamma_0(p)  (-109, -118, 97, 105)        no     (1) n > n0: a lower rung is hyperbolic and shorter
+ 101     20     2     402  101   2  2*sqrt101 3        Gamma_0(p)  (-80, -61, 101, 77)          no     (1) n > n0: a lower rung is hyperbolic and shorter
+ 104     10     1     102   26   2  2*sqrt26  4        Gamma_0(p)  (-45, -71, 26, 41)           no     (1) n > n0: a lower rung is hyperbolic and shorter
+ 109    261    25   68123  109  25  25*sqrt109 3        Gamma_0(p)  (-121, -131, 109, 118)       no     (1) n > n0: a lower rung is hyperbolic and shorter
+ 113   1552   146 2408706  113 146  146*sqrt113 6        Gamma_0(p)  (-127, -136, 113, 121)       no     (1) n > n0: a lower rung is hyperbolic and shorter
+ 137   3488   298 12166146  137 298  298*sqrt137 6        Gamma_0(p)  (-78, -41, 137, 72)          no     (1) n > n0: a lower rung is hyperbolic and shorter
+ 145     24     2     578  145   2  2*sqrt145 3        Gamma_0(p)  (-94, -59, 145, 91)          no     (1) n > n0: a lower rung is hyperbolic and shorter
+ 149     61     5    3723  149   5  5*sqrt149 3        Gamma_0(p)  (-110, -79, 149, 107)        no     (1) n > n0: a lower rung is hyperbolic and shorter
+ 157    213    17   45371  157  17  17*sqrt157 4        Gamma_0(p)  (-87, -46, 157, 83)          no     (1) n > n0: a lower rung is hyperbolic and shorter
+ 173     13     1     171  173   1  sqrt173   5        Gamma_0(p)  (-146, -119, 173, 141)       no     (2) an integer trace beats n0 sqrt p
+ 181   1305    97 1703027  181  97  97*sqrt181 3        Gamma_0(p)  (-196, -209, 181, 193)       no     (1) n > n0: a lower rung is hyperbolic and shorter
+ 185    136    10   18498  185  10  10*sqrt185 5        Gamma_0(p)  (-157, -129, 185, 152)       no     (1) n > n0: a lower rung is hyperbolic and shorter
+ 193 3528264 253970 12448646853698  193 253970  253970*sqrt193 4        Gamma_0(p)  (-209, -222, 193, 205)       no     (1) n > n0: a lower rung is hyperbolic and shorter
+ 197     28     2     786  197   2  2*sqrt197 8        Gamma_0(p)  (-143, -98, 197, 135)        no     (1) n > n0: a lower rung is hyperbolic and shorter
+
+Remark 3.15:
+  population size (N(eps_D) = -1, fundamental, 5 <= D <= 204)      printed 28                 computed 28                 -> REPRODUCES
+  D at which N realizes the systole of its floor                   printed [5, 8, 13, 53]     computed [5, 8, 13, 53]     -> REPRODUCES
+  first failure                                                    printed 17                 computed 17                 -> REPRODUCES
+  D = 17: floor trace n sqrt p                                     printed 2*sqrt17           computed 2*sqrt17           -> REPRODUCES
+  D = 17: sqrt17 is a closed geodesic of Gamma_0(17)^+ (hyperbolic, in group) printed True               computed True               -> REPRODUCES
+  D = 8: n                                                         printed 2                  computed 2                  -> REPRODUCES
+  D = 8: first rung sqrt2 elliptic of order 4 (M^2 trace 0, M^4 = -I) printed True               computed True               -> REPRODUCES
+  D = 8: the second rung (2 sqrt 2) is the floor systole           printed True               computed True               -> REPRODUCES
+  D = 29: floor trace                                              printed sqrt29             computed sqrt29             -> REPRODUCES
+  D = 29: sqrt 29 ~ 5.385 (three decimals, rounded; exact bracket) printed True               computed True               -> REPRODUCES
+  D = 29: Gamma_0(29) contains an element of trace 3               printed True               computed True               -> REPRODUCES
+  D = 29: 5 is a square mod 29 (roots by direct search)            printed True               computed True               -> REPRODUCES
+    witness of trace 3 in Gamma_0(29): (-36, -41, 29, 33);  x^2 = 5 mod 29 at x = [11, 18]
+    failures: 24;  mechanism (1): 21   mechanism (2): 3   other: 0
+  two mechanisms account for the failures (failures outside (1) u (2)) printed 0                  computed 0                  -> REPRODUCES
+    failures carrying BOTH mechanisms (n > n0 and an integer trace below n0 sqrt p): [37, 41, 61, 73, 89, 97, 101, 104, 109, 113, 137, 145, 149, 157, 181, 185, 193, 197]
+    internal cross-check, wider box (B = 2p + 40, lower-left multiples 1..3) disagrees at: none
+    mechanism (2) failures: [29, 85, 173]
+
+Remark 3.14:
+  norm -1 side: eigenvalue on the floor = eps_D ((3.11), (3.18) exact), of 28 printed 28                 computed 28                 -> REPRODUCES
+  norm +1 side: lambda_N = sqrt(eps_D) of degree 4, over all 34 +1 D in range printed 34                 computed 34                 -> REPRODUCES
+    (+1 discriminants in range: [12, 21, 24, 28, 33, 44, 56, 57, 60, 69, 76, 77, 88, 92, 93, 105, 120, 124, 129, 133, 136, 140, 141, 152, 156, 161, 165, 168, 172, 177, 184, 188, 201, 204])
+
+elapsed in program: 2.91 s
+RA-034 impl-b: 15 values · 15 reproduce · 0 differ · 0 undetermined
+wall-clock seconds: 2.95

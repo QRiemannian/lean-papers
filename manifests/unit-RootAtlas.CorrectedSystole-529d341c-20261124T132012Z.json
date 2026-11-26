@@ -1,0 +1,145 @@
+{
+  "clock": "2026-11-24T13:20:12Z",
+  "commit": "b2c232d",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_rev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "lake_build_seconds": 4.69,
+  "checks": [
+    {
+      "check": "lake_build",
+      "status": "PASS",
+      "detail": "exit 0 on 2 target(s) (the unit's modules by name) in 4.69s"
+    },
+    {
+      "check": "no_sorry_no_axiom",
+      "status": "PASS",
+      "detail": "2 .lean files scanned"
+    },
+    {
+      "check": "axioms",
+      "status": "PASS",
+      "detail": "1 Solution module(s), 9 theorem(s), all within {propext Classical.choice Quot.sound}"
+    },
+    {
+      "check": "comparator",
+      "status": "PASS",
+      "detail": "1 unit(s) okay (landrun: /Users/qriemannian/Claude/projects/comparator/scripts/fake-landrun.sh)"
+    },
+    {
+      "check": "challenge_digest",
+      "status": "PASS",
+      "detail": "1 Challenge.lean digest(s) equal the signed statement_sha256"
+    },
+    {
+      "check": "retired_names",
+      "status": "PASS",
+      "detail": "0 hits for the four retired names"
+    }
+  ],
+  "build_targets": [
+    {
+      "target": "RootAtlas.CorrectedSystole.Challenge",
+      "exit": 0
+    },
+    {
+      "target": "RootAtlas.CorrectedSystole.Solution",
+      "exit": 0
+    }
+  ],
+  "axioms": [
+    {
+      "module": "RootAtlas.CorrectedSystole.Solution",
+      "theorem": "RootAtlas.CorrectedSystole.cs_frickeCoset_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedSystole.Solution",
+      "theorem": "RootAtlas.CorrectedSystole.ra_066b_ce_rung_systole",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedSystole.Solution",
+      "theorem": "RootAtlas.CorrectedSystole.cs_n0_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedSystole.Solution",
+      "theorem": "RootAtlas.CorrectedSystole.cs_gamma0Plus_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedSystole.Solution",
+      "theorem": "RootAtlas.CorrectedSystole.cs_len_le_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedSystole.Solution",
+      "theorem": "RootAtlas.CorrectedSystole.cs_tMin_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedSystole.Solution",
+      "theorem": "RootAtlas.CorrectedSystole.ra_066b_ce_rung_systole._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedSystole.Solution",
+      "theorem": "RootAtlas.CorrectedSystole.len._proof_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.CorrectedSystole.Solution",
+      "theorem": "RootAtlas.CorrectedSystole.ra_066b_ce_rung_systole._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "challenge_digests": [
+    {
+      "unit": "./RootAtlas/CorrectedSystole",
+      "sha256": "5b2d853c64d975b33a0c5400343498af2cf480744617ded614a7d4c0e4f77231",
+      "signed": "5b2d853c64d975b33a0c5400343498af2cf480744617ded614a7d4c0e4f77231"
+    }
+  ],
+  "file_hashes": {
+    "./RootAtlas/CorrectedSystole/Challenge.lean": "5b2d853c64d975b33a0c5400343498af2cf480744617ded614a7d4c0e4f77231",
+    "./RootAtlas/CorrectedSystole/Solution.lean": "529d341c3d2e5fb0f021f4db757849f71ca20b3bc85a193bfb0dc14d1b6fa1e2",
+    "./RootAtlas/CorrectedSystole/comparator.json": "73b53a126771f8221f7bfa43fd8c2eafc8043f6f7bd84687f481c24833c5b11a",
+    "./RootAtlas/CorrectedSystole/formalization.yaml": "8ae53d55fa080570ff37df9e7740d743e930dd9b4b076f1b634737785fdedc81"
+  },
+  "verdict": "PASS",
+  "mode": "unit",
+  "unit": "RootAtlas/CorrectedSystole",
+  "arms": "lake_build no_sorry_no_axiom axioms comparator challenge_digest retired_names (lake build: the unit's Challenge and Solution modules by name)"
+}

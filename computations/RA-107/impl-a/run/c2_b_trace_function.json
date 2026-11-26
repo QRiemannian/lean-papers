@@ -1,0 +1,10 @@
+{
+ "PASS": true,
+ "definition": "is 'image order != 5' a function of the trace? tested: (order != 5) == (y even) on every sequence k<=12",
+ "sequences_tested": 22369620,
+ "statement": "image order != 5  <=>  tr W mod 2 in F2  <=>  y = 0 mod 2",
+ "trace_values_with_both_passing_and_failing_words": {
+  "12": 0
+ },
+ "violations_of_(order!=5 <=> y even)": 0
+}

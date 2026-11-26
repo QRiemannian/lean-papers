@@ -1,0 +1,29 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-087b/impl-b && nice -n 10 /opt/homebrew/bin/python3 -I compute.py   |   date -u: Mon Nov 23 10:36:26 UTC 2026
+RA-087b implementation B  (method 2: matrix conjugacy enumeration, classes as cyclic R/L words)
+python 3.14.4
+
+Thm 8.1 Verification table, printed beside computed:
+ t = 3  (box 3 and 9 give the same classes; 8 matrices)
+  cyclic words [printed RL]                                  printed: LR                           computed: LR                           REPRODUCES
+  classes                                                    printed: 1                            computed: 1                            REPRODUCES
+  unoriented closed geodesics                                printed: 1                            computed: 1                            REPRODUCES
+  their kinds                                                printed: reciprocal:1                 computed: reciprocal:1                 REPRODUCES
+ t = 4  (box 4 and 12 give the same classes; 16 matrices)
+  cyclic words [printed R^2L, RL^2]                          printed: LLR, LRR                     computed: LLR, LRR                     REPRODUCES
+  classes                                                    printed: 2                            computed: 2                            REPRODUCES
+  unoriented closed geodesics                                printed: 1                            computed: 1                            REPRODUCES
+  their kinds                                                printed: inverse pair:1               computed: inverse pair:1               REPRODUCES
+ t = 5  (box 6 and 18 give the same classes; 20 matrices)
+  cyclic words [printed R^3L, RL^3]                          printed: LLLR, LRRR                   computed: LLLR, LRRR                   REPRODUCES
+  classes                                                    printed: 2                            computed: 2                            REPRODUCES
+  unoriented closed geodesics                                printed: 1                            computed: 1                            REPRODUCES
+  their kinds                                                printed: inverse pair:1               computed: inverse pair:1               REPRODUCES
+ t = 6  (box 9 and 27 give the same classes; 56 matrices)
+  cyclic words [printed R^4L, RL^4, R^2L^2]                  printed: LLLLR, LLRR, LRRRR           computed: LLLLR, LLRR, LRRRR           REPRODUCES
+  classes                                                    printed: 3                            computed: 3                            REPRODUCES
+  unoriented closed geodesics                                printed: 2                            computed: 2                            REPRODUCES
+  their kinds                                                printed: inverse pair:1, reciprocal:1 computed: inverse pair:1, reciprocal:1 REPRODUCES
+cross-checks: canonical key invariant under 800 conjugations; content constant on each class; each class word matrix reduces to itself; each printed word, multiplied out as a matrix, reduces to its own rotation class
+
+RA-087b impl-b: 16 values · 16 reproduce · 0 differ · 0 undetermined
+# exit status 0   |   wall-clock seconds: 0.042

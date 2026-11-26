@@ -1,0 +1,229 @@
+{
+ "condition_at_p": "tr W mod p in F_p (subfield of F_{p^2} = Z[phi]/(p))  <=>  y = 0 mod p",
+ "definition": "C3: over all sequences k<=8 (87380), words of NON-integer trace (y != 0) passing the inert-prime conditions y = 0 mod p",
+ "empties_with_17_at_depth8": true,
+ "image_of_G5_mod_p": {
+  "13": {
+   "image_order": 2413320,
+   "|PSL(2,p)|": 1092,
+   "|PSL(2,p^2)|": 2413320
+  },
+  "17": "NOT COMPUTED (|PSL(2,289)| = 12068640; closure too large for this seat's budget)",
+  "2": {
+   "image_order": 10,
+   "|PSL(2,p)|": 6,
+   "|PSL(2,p^2)|": 60
+  },
+  "3": {
+   "image_order": 60,
+   "|PSL(2,p)|": 12,
+   "|PSL(2,p^2)|": 360
+  },
+  "7": {
+   "image_order": 58800,
+   "|PSL(2,p)|": 168,
+   "|PSL(2,p^2)|": 58800
+  }
+ },
+ "shrinking": {
+  "p=2": {
+   "modulus_y_divisible_by": 2,
+   "noninteger_classes": 4382,
+   "noninteger_distinct_values": 859,
+   "noninteger_sequences": 31444
+  },
+  "p=2,3": {
+   "modulus_y_divisible_by": 6,
+   "noninteger_classes": 2635,
+   "noninteger_distinct_values": 440,
+   "noninteger_sequences": 18966
+  },
+  "p=2,3,7": {
+   "modulus_y_divisible_by": 42,
+   "noninteger_classes": 437,
+   "noninteger_distinct_values": 54,
+   "noninteger_sequences": 3196
+  },
+  "p=2,3,7,13": {
+   "modulus_y_divisible_by": 546,
+   "noninteger_classes": 4,
+   "noninteger_distinct_values": 1,
+   "noninteger_sequences": 32
+  },
+  "p=2,3,7,13,17": {
+   "modulus_y_divisible_by": 9282,
+   "noninteger_classes": 0,
+   "noninteger_distinct_values": 0,
+   "noninteger_sequences": 0
+  }
+ },
+ "stratum_form_check": {
+  "13": {
+   "pass_trace_in_Fp": 6766,
+   "sequences": 87380,
+   "violations_of_stratum_equivalence": 0
+  },
+  "17": {
+   "pass_trace_in_Fp": 5120,
+   "sequences": 87380,
+   "violations_of_stratum_equivalence": 0
+  },
+  "2": {
+   "pass_trace_in_Fp": 31460,
+   "sequences": 87380,
+   "violations_of_stratum_equivalence": 0
+  },
+  "3": {
+   "pass_trace_in_Fp": 52388,
+   "sequences": 87380,
+   "violations_of_stratum_equivalence": 0
+  },
+  "7": {
+   "pass_trace_in_Fp": 12944,
+   "sequences": 87380,
+   "violations_of_stratum_equivalence": 0
+  }
+ },
+ "survivors_p2_3_7_13": {
+  "classes": 4,
+  "distinct_values": 1,
+  "list": [
+   {
+    "class": [
+     1,
+     3,
+     2,
+     2,
+     2,
+     4,
+     2,
+     3
+    ],
+    "decimal": "2440.893116",
+    "k": 8,
+    "passes_17": false,
+    "reason_not_integer": "y = 1092 != 0",
+    "trace": [
+     674,
+     1092
+    ],
+    "y_factorization": [
+     2,
+     2,
+     3,
+     7,
+     13
+    ],
+    "y_mod_546": 0
+   },
+   {
+    "class": [
+     1,
+     3,
+     2,
+     4,
+     2,
+     2,
+     2,
+     3
+    ],
+    "decimal": "2440.893116",
+    "k": 8,
+    "passes_17": false,
+    "reason_not_integer": "y = 1092 != 0",
+    "trace": [
+     674,
+     1092
+    ],
+    "y_factorization": [
+     2,
+     2,
+     3,
+     7,
+     13
+    ],
+    "y_mod_546": 0
+   },
+   {
+    "class": [
+     1,
+     3,
+     2,
+     4,
+     2,
+     3,
+     3,
+     3
+    ],
+    "decimal": "2440.893116",
+    "k": 8,
+    "passes_17": false,
+    "reason_not_integer": "y = 1092 != 0",
+    "trace": [
+     674,
+     1092
+    ],
+    "y_factorization": [
+     2,
+     2,
+     3,
+     7,
+     13
+    ],
+    "y_mod_546": 0
+   },
+   {
+    "class": [
+     1,
+     3,
+     3,
+     3,
+     2,
+     4,
+     2,
+     3
+    ],
+    "decimal": "2440.893116",
+    "k": 8,
+    "passes_17": false,
+    "reason_not_integer": "y = 1092 != 0",
+    "trace": [
+     674,
+     1092
+    ],
+    "y_factorization": [
+     2,
+     2,
+     3,
+     7,
+     13
+    ],
+    "y_mod_546": 0
+   }
+  ],
+  "per_k_classes": {
+   "8": 4
+  },
+  "sequences": 32
+ },
+ "trace_symmetries_k<=8": {
+  "flip_a->5-a": {
+   "other": 0,
+   "sequences": 87380,
+   "trace_equal": 87380,
+   "trace_negated": 0
+  },
+  "reversal": {
+   "other": 0,
+   "sequences": 87380,
+   "trace_equal": 87380,
+   "trace_negated": 0
+  },
+  "reversal+flip (inverse class)": {
+   "other": 0,
+   "sequences": 87380,
+   "trace_equal": 87380,
+   "trace_negated": 0
+  }
+ }
+}

@@ -1,0 +1,118 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-109/impl-b && nice -n 10 /opt/homebrew/bin/python3 -I -B compute.py · date -u: 2026-11-23T10:49:36Z
+RA-109 implementation B  (closed forms at q = 4, 6; the pair's second implementation at q = 5;
+  section E, added on the addendum: the q = 4, 6 census by integer matrices in the Fricke floors)
+python 3.14.4
+
+== A. the enumerated populations (l. 3509-3511) ==
+  [REPRODUCES] words at q = 4, syllable depth 11: sum_(k=1..11) 3^k
+      printed:  265,719
+      computed: 265719
+  [REPRODUCES] words at q = 5, syllable depth 9: sum_(k=1..9) 4^k
+      printed:  349,524
+      computed: 349524
+  [REPRODUCES] words at q = 6, syllable depth 8: sum_(k=1..8) 5^k
+      printed:  488,280
+      computed: 488280
+
+== B. q = 5: the 349,524 words, the second implementation ==
+  enumerated: 349524 words, 6136 distinct literal traces (sign-distinguished), 0.3 s
+  cross-check: exact row-count of Z[phi] in the box == brute force at X = 3, 7, 12, 25: PASS
+  cross-check: ring count / (4 X^2 / sqrt5) within 1e-3 of 1 at X = 400, 800: PASS
+  X | N signed (no rotation traces arise) | N signed + 5 rotation traces | N up to sign | ring Z[phi] in box (all signs, 0 once)
+    (25, 41, 46, 36, 1121)
+    (50, 93, 98, 84, 4473)
+    (100, 212, 217, 191, 17889)
+    (200, 456, 461, 413, 71555)
+    (400, 991, 996, 906, 286217)
+    (800, 1919, 1924, 1766, 1144867)
+  fitted exponents, six-point grid 25..800: signed 1.1168 · signed + rotation 1.0873 · up to sign 1.1282 · the ring itself 1.9994;  signed on the fine grid X = round(25*2^(j/4)), 21 points: 1.1234
+  [REPRODUCES] q = 5 fitted exponent in the ring (pinned: the words' own literal traces, sign-distinguished; six points X = 25..800 doubling)
+      printed:  1.117
+      computed: 1.1168 -> 1.117  (other conventions: +rotation 1.087, up to sign 1.128; fine grid 1.123)
+  density in the hull Z[phi], as printed: 'counted in the Minkowski box ... for 25 <= X <= 800'
+    over every integer X in 25..800: density from 0.03657 (X = 25) to 0.00168 (X = 800); min 0.00168, max 0.03657  (1.2 s)
+    over every REAL X in [25, 800] (bounds N(n)/R(n+1), N(n+1)/R(n)): density lies in [0.00168, 0.03925]
+    (denominator up to sign instead: doubles every figure; min 0.00335)
+    at CC-A1's recovered box X = rho/8: rho = 4680+7578φ = 16941.4616 (largest |t| or |t^sigma|), X = 2117.68; N = 3905, ring = 8022261, density = 0.000487, saturation 0.636
+  [DIFFERS] q = 5 density in the hull, over the printed box range 25 <= X <= 800
+      printed:  0.0005
+      computed: 0.00168 ... 0.03925 over the whole range (no X in it gives a value rounding to 0.0005); at X = rho/8 = 2117.68 (outside the printed range): 3905/8022261 = 0.000487 -> 0.0005
+
+== C. q = 4, 6: the closed forms of Theorem 8.2 (8.10) and §8.4, counted exactly ==
+  Theta(G(4)) = 2Z u sqrt2 Z ; Theta(G(6)) = {t in Z : 3 does not divide t} u sqrt3 Z ; both signs ('up to sign' in the
+  statements, every value of the right-hand side realized), 0 once; t^sigma = +-t on both lines, so the box is |t| <= X.
+  cross-check: closed-form counts == brute-force membership counts, X = 1..60, both q: PASS
+  cross-check: a det-1 Type-shaped witness of exactly that trace exists for every closed-form value |t| <= 25, both q: PASS
+  cross-check: G(4) ball of 6268 PSL elements (word length <= 12): 147 traces, none mixed, none outside the closed form: PASS
+  cross-check: G(6) ball of 11008 PSL elements (word length <= 12): 265 traces, none mixed, none outside the closed form: PASS
+  q = 4: X, N_closed, hull: [(25, 59, 85), (50, 121, 171), (100, 241, 341), (200, 483, 683), (400, 965, 1365), (800, 1931, 2731)]
+     closed-form exponent on the six points 1.0043; density in the hull at the six points [0.6941, 0.7076, 0.7067, 0.7072, 0.707, 0.7071]; at X = 10^6: 0.707107; limit 0.707107
+     (the q = 4 cells of Table 11.1 are figures of the enumeration: decided in section E below)
+  q = 6: X, N_closed, hull: [(25, 63, 79), (50, 125, 157), (100, 249, 315), (200, 499, 631), (400, 995, 1261), (800, 1991, 2523)]
+     closed-form exponent on the six points 0.9969; density in the hull at the six points [0.7975, 0.7962, 0.7905, 0.7908, 0.7891, 0.7891]; at X = 10^6: 0.788675; limit 0.788675
+     (the q = 6 cells of Table 11.1 are figures of the enumeration: decided in section E below)
+  [REPRODUCES] q = 4, 6: count in the box grows linearly in X and the density in the hull tends to a positive constant
+      printed:  linear; positive constant
+      computed: N(2X)/N(X) -> 2: True; density at X = 10^6: 0.707107 (1/sqrt2 = 0.707107), 0.788675 ((3+sqrt3)/6 = 0.788675)
+     (the printed q = 4, 6 cells 0.31 and 0.35 lie below these constants, as 'the enumerated figures in those
+      two rows measure the truncation' says)
+
+== D. pure and mixed traces (l. 3497-3505) ==
+  [REPRODUCES] G(4): every realized trace a rational integer or an integer multiple of sqrt2, never mixed
+      printed:  never mixed
+      computed: the closed form (8.10) has no mixed element; ball control above: none mixed
+  [REPRODUCES] G(6): no mixed traces
+      printed:  none
+      computed: the closed form of §8.4 has no mixed element; ball control above: none mixed
+  [REPRODUCES] G(5): mixed traces 3 + phi and 4 + 3 phi occur (classes SU^1SU^4, SU^2SU^3 of Prop 7.10)
+      printed:  3+phi, 4+3phi occur
+      computed: tr(1,4) = 3+1φ, tr(2,3) = 4+3φ (exact; both in the q = 5 enumeration: True)
+
+== E. q = 4, 6: the census by the Fricke-floor method (ADDENDUM-c3b-table-11-1.md) ==
+  the words W = R^a1 S ... R^ak S of G(q) carried by diag(1, sqrt p) into Gamma_0(p)^+ (p = 2, 3) and multiplied as
+  integer matrices; helpers mul / reduce / check_type / trace_key reused unmodified from side b's RA-044 program
+  the reused copy, re-run in this folder, prints its own summary: 'RA-044 impl-b: 4 values · 4 reproduce · 0 differ · 0 undetermined'
+  q = 4: 265719 words (integer matrices, Type model asserted per word), 2927 distinct signed traces; equal to the literal Z[sqrt2] census of g5enum (second path): PASS; all inside the closed form: PASS (0.4 s)
+     rotation trace values [('R', -1), ('R', 1), ('Z', 0)]; of them realized by words: []; words' traces with rotation values left out: 2927
+  q = 6: 488280 words (integer matrices, Type model asserted per word), 7721 distinct signed traces; equal to the literal Z[sqrt3] census of g5enum (second path): PASS; all inside the closed form: PASS (0.6 s)
+     rotation trace values [('R', -1), ('R', 1), ('Z', -1), ('Z', 0), ('Z', 1)]; of them realized by words: []; words' traces with rotation values left out: 7721
+  q = 4, depth 11: N(X) on the six points, per convention, and the fitted exponent
+     signed, rotation values left out        2927 values  N = [32, 68, 138, 276, 555, 1081]  e = 1.0136
+     signed, all word traces                 2927 values  N = [32, 68, 138, 276, 555, 1081]  e = 1.0136
+     signed, words + rotation traces         2930 values  N = [35, 71, 141, 279, 558, 1084]  e = 0.9906
+     up to sign, rotation values left out    2648 values  N = [26, 56, 115, 233, 467, 922]  e = 1.0268
+  [REPRODUCES] q = 4 fitted exponent in the ring (census, depth 11; the box range 25..800 is the page's, so readings (i) and (ii) coincide for this cell)
+      printed:  1.014
+      computed: 1.0136 -> 1.014 (signed, rotation values left out, CC-A1's convention); conventions reaching the print: ['signed, rotation values left out', 'signed, all word traces']
+     density, reading (i), every real X in [25, 800]: [0.3592, 0.4135] (X = 25: 0.3765, X = 800: 0.3958); up-to-sign denominator doubles these
+     density, reading (ii), X = rho/8: rho = 11482*sqrt2 = 16238.0001, X = 2029.75: N = 2165, hull = 6929, density = 0.312455, saturation 0.740
+     reading (ii) under the other conventions: {'signed, rotation values left out': 0.3125, 'signed, all word traces': 0.3125, 'signed, words + rotation traces': 0.3129, 'up to sign, rotation values left out': 0.2741}; reaching the print: ['signed, rotation values left out', 'signed, all word traces', 'signed, words + rotation traces']
+  [DIFFERS] q = 4 density in the hull: (i) over the printed range 25 <= X <= 800 · (ii) at CC-A1's X = rho/8
+      printed:  0.31
+      computed: (i) 0.3592 ... 0.4135 (no X in the range gives 0.31) · (ii) 2165/6929 = 0.312455 -> 0.31
+  q = 6, depth 8: N(X) on the six points, per convention, and the fitted exponent
+     signed, rotation values left out        7721 values  N = [35, 71, 148, 297, 602, 1206]  e = 1.0226
+     signed, all word traces                 7721 values  N = [35, 71, 148, 297, 602, 1206]  e = 1.0226
+     signed, words + rotation traces         7726 values  N = [40, 76, 153, 302, 607, 1211]  e = 0.9878
+     up to sign, rotation values left out    7023 values  N = [28, 56, 118, 240, 483, 971]  e = 1.0266
+  [REPRODUCES] q = 6 fitted exponent in the ring (census, depth 8; the box range 25..800 is the page's, so readings (i) and (ii) coincide for this cell)
+      printed:  1.023
+      computed: 1.0226 -> 1.023 (signed, rotation values left out, CC-A1's convention); conventions reaching the print: ['signed, rotation values left out', 'signed, all word traces']
+     density, reading (i), every real X in [25, 800]: [0.4217, 0.4824] (X = 25: 0.4430, X = 800: 0.4780); up-to-sign denominator doubles these
+     density, reading (ii), X = rho/8: rho = 37634 = 37634.0000, X = 4704.25: N = 5188, hull = 14841, density = 0.349572, saturation 0.672
+     reading (ii) under the other conventions: {'signed, rotation values left out': 0.3496, 'signed, all word traces': 0.3496, 'signed, words + rotation traces': 0.3499, 'up to sign, rotation values left out': 0.3037}; reaching the print: ['signed, rotation values left out', 'signed, all word traces', 'signed, words + rotation traces']
+  [DIFFERS] q = 6 density in the hull: (i) over the printed range 25 <= X <= 800 · (ii) at CC-A1's X = rho/8
+      printed:  0.35
+      computed: (i) 0.4217 ... 0.4824 (no X in the range gives 0.35) · (ii) 5188/14841 = 0.349572 -> 0.35
+  the factor, reading (i), common integer box X in 25..800: q4/q5 from 10.3 to 236.1, q6/q5 from 12.1 to 285.2 (overall 10.3 ... 285.2)
+  the factor, reading (ii), each row at its own X = rho/8: q4/q5 = 641.9, q6/q5 = 718.1
+  rule for 'about 700': the factor rounds to 700 at the hundreds (650 <= f < 750)
+  [DIFFERS] 'G(5) occupies a proportion smaller by a factor of about 700' (both G(4) and G(6))
+      printed:  about 700
+      computed: (i) 10 ... 285 at common boxes in the printed range · (ii) 641.9 (q = 4) and 718.1 (q = 6) at the rows' own boxes — only q = 6 rounds to 700
+
+
+RA-109 impl-b: 14 values · 10 reproduce · 4 differ · 0 undetermined
+runtime (in-program): 3.2 s
+# exit status: 0
+# wall-clock seconds: 3.2

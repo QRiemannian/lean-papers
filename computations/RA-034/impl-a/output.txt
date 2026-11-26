@@ -1,0 +1,70 @@
+# Mon Nov 23 10:44:32 UTC 2026 · command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-034/impl-a && nice -n 10 /opt/homebrew/bin/python3 -I compute.py
+# interpreter: Python 3.14.4 at /opt/homebrew/opt/python@3.14/bin/python3.14 · mpmath 1.3.0
+RA-034 implementation A  (t_min by residuosity + CRT, exact integers)
+python 3.14.4
+
+fundamental D in [5, 204]: N(eps) = -1: 28;  N(eps) = +1: 34
+
+   D    p    n  n0 tmin    n sqrt p  systole?  mech(1) n>=2,sqrt p>2  mech(2) tmin < n0 sqrt p
+   5    5    1   1    3      2.2361       YES                                                  
+   8    2    2   2    4      2.8284       YES                                                  
+  13   13    1   1    4      3.6056       YES                                                  
+  17   17    2   1    5      8.2462        no                       x                          
+  29   29    1   1    3      5.3852        no                                                 x
+  37   37    2   1    4     12.1655        no                       x                         x
+  40   10    2   1    8      6.3246        no                       x                          
+  41   41   10   1    3     64.0312        no                       x                         x
+  53   53    1   1    8      7.2801       YES                                                  
+  61   61    5   1    3     39.0512        no                       x                         x
+  65   65    2   1   12     16.1245        no                       x                          
+  73   73  250   1    4   2136.0009        no                       x                         x
+  85   85    1   1    5      9.2195        no                                                 x
+  89   89  106   1    3   1000.0020        no                       x                         x
+  97   97 1138   1    4  11208.0002        no                       x                         x
+ 101  101    2   1    3     20.0998        no                       x                         x
+ 104   26    2   1    4     10.1980        no                       x                         x
+ 109  109   25   1    3    261.0077        no                       x                         x
+ 113  113  146   1    6   1552.0013        no                       x                         x
+ 137  137  298   1    6   3488.0006        no                       x                         x
+ 145  145    2   1    3     24.0832        no                       x                         x
+ 149  149    5   1    3     61.0328        no                       x                         x
+ 157  157   17   1    4    213.0094        no                       x                         x
+ 173  173    1   1    5     13.1529        no                                                 x
+ 181  181   97   1    3   1305.0015        no                       x                         x
+ 185  185   10   1    5    136.0147        no                       x                         x
+ 193  193 253970   1    4 3528264.0000        no                       x                         x
+ 197  197    2   1    8     28.0713        no                       x                         x
+
+N realizes the systole of its floor at D = [5, 8, 13, 53]; failures: 24, first 17
+failures by mechanism: (1) only [17, 40, 65]; (2) only [29, 85, 173]; both [37, 41, 61, 73, 89, 97, 101, 104, 109, 113, 137, 145, 149, 157, 181, 185, 193, 197]; neither []
+
+D = 17: p = 17, n = 2: floor trace 2 sqrt 17; the first rung sqrt 17 = 4.123106 > 2, element (1/sqrt 17)(0, 1, -17, 17) -> hyperbolic, a closed geodesic of the floor
+D = 8: p = 2, n = 2; first rung sqrt 2 = 1.414214 < 2: elliptic; (sqrt2 M)^4 = (-4, 0, 0, -4) = 4(-I), (sqrt2 M)^2 = (-2, 2, -4, 2) != +-2I -> order 4 in PSL: True
+D = 29: p = 29, n = 1, floor trace sqrt 29 = 5.385165; tmin(29) = 3, witness (25, -19, 29, -22); 5 = 3^2 - 4, 5^14 mod 29 = 1, roots [11, 18]
+
+norm-(+1) side, t = Tr(eps_D) = u: lambda_N^2 = eps_D, and degree 4 iff neither t + 2 nor t - 2 is a square
+  [(12, 4, 1), (21, 5, 1), (24, 10, 2), (28, 16, 3), (33, 46, 8), (44, 20, 3), (56, 30, 4), (57, 302, 40)] ... (34 in all)
+  lambda_N^2 = eps_D at all of them: True; lambda_N quadratic (t +- 2 a square) at: []
+  first eight: [12, 21, 24, 28, 33, 44, 56, 57]
+
+  VALUE: l.1120 population size                                  printed: 28           computed: 28                                 -> REPRODUCES
+  VALUE: l.1121-22 N realizes the systole exactly at             printed: {5,8,13,53}  computed: [5, 8, 13, 53]                     -> REPRODUCES
+  VALUE: l.1122 the first failure                                printed: D = 17       computed: D = 17                             -> REPRODUCES
+  VALUE: l.1124-25 D=17: floor trace                             printed: 2 sqrt 17    computed: 2 sqrt 17                          -> REPRODUCES
+  VALUE: l.1125 D=17: sqrt 17 is a closed geodesic of the floor  printed: yes          computed: rung 1 hyperbolic, witnessed       -> REPRODUCES
+  VALUE: l.1126 D=8: n = 2                                       printed: 2            computed: 2                                  -> REPRODUCES
+  VALUE: l.1126-27 D=8: sqrt 2 < 2 elliptic, order-4 cone point  printed: yes          computed: order 4                            -> REPRODUCES
+  VALUE: l.1128-29 D=29: floor trace sqrt 29 = 5.385             printed: 5.385        computed: 1 sqrt 29 = 5.385165 (both)        -> REPRODUCES
+  VALUE: l.1129 D=29: Gamma_0(29) contains trace 3               printed: yes          computed: witness (25, -19, 29, -22)         -> REPRODUCES
+  VALUE: l.1130 since 5 is a QR mod 29                           printed: yes          computed: 5^14 = 1 mod 29                    -> REPRODUCES
+  VALUE: l.1122-23 two mechanisms account for every failure      printed: yes          computed: (1) 21, (2) 21, both 18, neither 0 -> REPRODUCES
+  VALUE: l.1114 norm -1: lambda_N = eps_D (all 28)               printed: yes          computed: True                               -> REPRODUCES
+  VALUE: l.1115-16 norm -1: doubling downstairs eps -> eps^2     printed: yes          computed: True                               -> REPRODUCES
+  VALUE: l.1116 norm +1: lambda_N = sqrt(eps_D)                  printed: yes          computed: 34 D checked                       -> REPRODUCES
+  VALUE: l.1116-17 norm +1: a unit of a quartic field            printed: yes          computed: quadratic at []                    -> REPRODUCES
+residuosity tests made: 80; Euler's criterion and the Jacobi symbol agreed on every one
+
+runtime: 0.05 s
+RA-034 impl-a: 15 values · 15 reproduce · 0 differ · 0 undetermined
+# exit status: 0
+# wall-clock seconds: 0.09

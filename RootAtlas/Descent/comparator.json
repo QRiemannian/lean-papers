@@ -1,0 +1,18 @@
+{
+    "challenge_module": "RootAtlas.Descent.Challenge",
+    "solution_module": "RootAtlas.Descent.Solution",
+    "theorem_names": [
+        "RootAtlas.Descent.ra_025_attach",
+        "RootAtlas.Descent.ra_025_transport",
+        "RootAtlas.Descent.ra_025_class_invariant",
+        "RootAtlas.Descent.ra_025_necessity",
+        "RootAtlas.Descent.ra_026_sufficiency",
+        "RootAtlas.Descent.ra_028_level",
+        "RootAtlas.Descent.ra_028_lists",
+        "RootAtlas.Descent.ra_028_all_descend",
+        "RootAtlas.Descent.ra_028_some_fails",
+        "RootAtlas.Descent.ra_028_some_descends"
+    ],
+    "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+    "enable_nanoda": false
+}

@@ -1,0 +1,173 @@
+{
+  "clock": "2026-11-23T19:15:52Z",
+  "commit": "a3b5435",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_rev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "lake_build_seconds": 4.81,
+  "checks": [
+    {
+      "check": "lake_build",
+      "status": "PASS",
+      "detail": "exit 0 on 2 target(s) (the unit's modules by name) in 4.81s"
+    },
+    {
+      "check": "no_sorry_no_axiom",
+      "status": "PASS",
+      "detail": "2 .lean files scanned"
+    },
+    {
+      "check": "axioms",
+      "status": "PASS",
+      "detail": "1 Solution module(s), 13 theorem(s), all within {propext Classical.choice Quot.sound}"
+    },
+    {
+      "check": "comparator",
+      "status": "FAIL",
+      "detail": "SKIPPED with units present: no landrun on PATH and COMPARATOR_LANDRUN unset"
+    },
+    {
+      "check": "challenge_digest",
+      "status": "PASS",
+      "detail": "1 Challenge.lean digest(s) equal the signed statement_sha256"
+    },
+    {
+      "check": "retired_names",
+      "status": "PASS",
+      "detail": "0 hits for the four retired names"
+    }
+  ],
+  "build_targets": [
+    {
+      "target": "RootAtlas.FixedPoints.Challenge",
+      "exit": 0
+    },
+    {
+      "target": "RootAtlas.FixedPoints.Solution",
+      "exit": 0
+    }
+  ],
+  "axioms": [
+    {
+      "module": "RootAtlas.FixedPoints.Solution",
+      "theorem": "RootAtlas.FixedPoints.ra_095a_fp_conj._simp_1_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.FixedPoints.Solution",
+      "theorem": "RootAtlas.FixedPoints.ra_095a_fp_conj._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.FixedPoints.Solution",
+      "theorem": "RootAtlas.FixedPoints.ra_095a_fp_conj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.FixedPoints.Solution",
+      "theorem": "RootAtlas.FixedPoints.fp_coe_mem_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.FixedPoints.Solution",
+      "theorem": "RootAtlas.FixedPoints.fp_A_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.FixedPoints.Solution",
+      "theorem": "RootAtlas.FixedPoints.ra_095a_fp_A",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.FixedPoints.Solution",
+      "theorem": "RootAtlas.FixedPoints.ra_095a_fp_A._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.FixedPoints.Solution",
+      "theorem": "RootAtlas.FixedPoints.A._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.FixedPoints.Solution",
+      "theorem": "RootAtlas.FixedPoints.ra_095a_fp_conj._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.FixedPoints.Solution",
+      "theorem": "RootAtlas.FixedPoints.ra_095a_fp_A._simp_1_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.FixedPoints.Solution",
+      "theorem": "RootAtlas.FixedPoints.fp_infty_mem_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.FixedPoints.Solution",
+      "theorem": "RootAtlas.FixedPoints.fp_conj_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.FixedPoints.Solution",
+      "theorem": "RootAtlas.FixedPoints.ra_095a_fp_A._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    }
+  ],
+  "challenge_digests": [
+    {
+      "unit": "./RootAtlas/FixedPoints",
+      "sha256": "4876a19a163732fad02238d03e772c881d7ec6de77b23656008a4520b83c7830",
+      "signed": "4876a19a163732fad02238d03e772c881d7ec6de77b23656008a4520b83c7830"
+    }
+  ],
+  "file_hashes": {
+    "./RootAtlas/FixedPoints/Challenge.lean": "4876a19a163732fad02238d03e772c881d7ec6de77b23656008a4520b83c7830",
+    "./RootAtlas/FixedPoints/Solution.lean": "0afd190b019a5f18f21ead78e89626ac88db2dba6bfbb041a993ba7e9030376c",
+    "./RootAtlas/FixedPoints/comparator.json": "c22714d7a8d7b2a63abd0a457216a599fd2fad1e8019edd054af2439835ff4fd",
+    "./RootAtlas/FixedPoints/formalization.yaml": "7b98ecb2c7cbb14b5e1df9d0b09a34c675a1d22d22ad0e8b967f03eadaec0dee"
+  },
+  "verdict": "FAIL",
+  "mode": "unit",
+  "unit": "RootAtlas/FixedPoints",
+  "arms": "lake_build no_sorry_no_axiom axioms comparator challenge_digest retired_names (lake build: the unit's Challenge and Solution modules by name)"
+}

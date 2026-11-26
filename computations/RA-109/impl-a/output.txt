@@ -1,0 +1,78 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-109/impl-a && nice -n 10 /usr/bin/time -l /opt/homebrew/bin/python3 -I -B compute.py > output.txt (time report: seats/c3a/RA-109.time) · date -u: Mon Nov 23 10:34:01 UTC 2026
+RA-109 implementation A -- method 1 (word counts and fitted exponents by census)
+python 3.14.4
+
+[1] reused files, digests
+  cw/census.py       278a3df45cd7b2e39b8085a370db7512578c366fe75902f7544c6b3c7f8175f4 == source
+  cw/run_census.py   56447f27e82b4fcd5afa0f08c5eb04e0939ef3033f70bf1584018786b8adeeea == source
+
+[2] the census: cw/run_census.run(q, s, n, K, lambda) -- its own printed lines
+    | G4 q=4 K=11 words=265719 maxabs=11482,11482
+    |   distinct signed traces: 2927
+    |   distinct up to sign: 2648
+  q=4: 265719 words, 2927 distinct signed traces (0.1 s)
+    | G5 q=5 K=9 words=349524 maxabs=4680,7578
+    |   distinct signed traces: 6136
+    |   distinct up to sign: 5829
+  q=5: 349524 words, 6136 distinct signed traces (0.1 s)
+    | G6 q=6 K=8 words=488280 maxabs=37634,18817
+    |   distinct signed traces: 7721
+    |   distinct up to sign: 7023
+  q=6: 488280 words, 7721 distinct signed traces (0.1 s)
+
+[3] internal cross-check: pure-Python big-int products from S and T (not from cw/census.py's blocks)
+  q=4: 265719 words, 2927 distinct traces, sets equal to the census: True (0.5 s)
+  q=5: 349524 words, 6136 distinct traces, sets equal to the census: True (0.5 s)
+  q=6: 488280 words, 7721 distinct traces, sets equal to the census: True (0.8 s)
+
+[4] N(X) in the box |t| <= X, |t^sigma| <= X (exact), and the least-squares exponent over X = [25, 50, 100, 200, 400, 800]
+  q=4 signed, rot out      N = [32, 68, 138, 276, 555, 1081]              exponent 1.0136
+  q=4 signed, rot in       N = [35, 71, 141, 279, 558, 1084]              exponent 0.9906
+  q=4 up to sign, rot out  N = [26, 56, 115, 233, 467, 922]               exponent 1.0268
+  q=4 saturation N(X)/2927 (signed, rot out): [0.0109, 0.0232, 0.0471, 0.0943, 0.1896, 0.3693]
+  q=5 signed, rot out      N = [41, 93, 212, 456, 991, 1919]              exponent 1.1168
+  q=5 signed, rot in       N = [46, 98, 217, 461, 996, 1924]              exponent 1.0873
+  q=5 up to sign, rot out  N = [36, 84, 191, 413, 906, 1766]              exponent 1.1282
+  q=5 saturation N(X)/6136 (signed, rot out): [0.0067, 0.0152, 0.0346, 0.0743, 0.1615, 0.3127]
+  q=6 signed, rot out      N = [35, 71, 148, 297, 602, 1206]              exponent 1.0226
+  q=6 signed, rot in       N = [40, 76, 153, 302, 607, 1211]              exponent 0.9878
+  q=6 up to sign, rot out  N = [28, 56, 118, 240, 483, 971]               exponent 1.0266
+  q=6 saturation N(X)/7721 (signed, rot out): [0.0045, 0.0092, 0.0192, 0.0385, 0.078, 0.1562]
+
+[5] hull counts (exact; brute force agrees at X = 10, 25 for every q) and densities N/H
+  q=4 over the printed range: H = [85, 171, 341, 683, 1365, 2731] ; density = ['0.376471', '0.397661', '0.404692', '0.404100', '0.406593', '0.395826']
+  q=5 over the printed range: H = [1121, 4473, 17889, 71555, 286217, 1144867] ; density = ['0.036574', '0.020791', '0.011851', '0.006373', '0.003462', '0.001676']
+  q=6 over the printed range: H = [79, 157, 315, 631, 1261, 2523] ; density = ['0.443038', '0.452229', '0.469841', '0.470681', '0.477399', '0.478002']
+  q=4 rho = (0, 11482) = 16238.0001 ; X = rho/8 = 2029.75 ; N = 2165 ; H = 6929 ; density 0.312455 ; saturation 0.740
+  q=5 rho = (4680, 7578) = 16941.4616 ; X = rho/8 = 2117.68 ; N = 3905 ; H = 8022261 ; density 0.000487 ; saturation 0.636
+  q=6 rho = (37634, 0) = 37634.0000 ; X = rho/8 = 4704.25 ; N = 5188 ; H = 14841 ; density 0.349572 ; saturation 0.672
+
+[6] pure and mixed traces in the census populations
+  q=4: mixed values (x != 0 and y != 0): 0
+  q=5: mixed values (x != 0 and y != 0): 6125
+  q=6: mixed values (x != 0 and y != 0): 0
+  q=4: odd integer traces: []
+  q=6: integer traces divisible by 3: [] ; smallest |integer traces|: [2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 19]
+  q=5: 3+phi present True, 4+3phi present True
+
+[7] the printed values beside the computed ones
+  G(4): mixed traces a + b sqrt2, ab != 0 (depth 11)   printed: none       computed: 0                                        REPRODUCES  -- proved by Thm 8.2; the census is a bounded control
+  G(4): odd integer traces (depth 11)                  printed: none       computed: 0                                        REPRODUCES
+  G(5): mixed traces occur; 3+phi and 4+3phi among them printed: yes        computed: yes (6125 mixed values)                  REPRODUCES
+  G(6): mixed traces (depth 8)                         printed: none       computed: 0                                        REPRODUCES
+  G(6): integer traces obey a congruence mod 3 (3 | t never) printed: yes        computed: yes                                      REPRODUCES  -- the congruence read as 3 does not divide t, per §8.4
+  Table 11.1 q=4: words                                printed: 265,719    computed: 265,719                                  REPRODUCES
+  Table 11.1 q=5: words                                printed: 349,524    computed: 349,524                                  REPRODUCES
+  Table 11.1 q=6: words                                printed: 488,280    computed: 488,280                                  REPRODUCES
+  Table 11.1 q=4: fitted exponent in the ring          printed: 1.014      computed: 1.014                                    REPRODUCES  -- signed, rot out, X = 25..800 doubling (pinned from CC-A1 (a))
+  Table 11.1 q=5: fitted exponent in the ring          printed: 1.117      computed: 1.117                                    REPRODUCES  -- signed, rot out, X = 25..800 doubling (pinned from CC-A1 (a))
+  Table 11.1 q=6: fitted exponent in the ring          printed: 1.023      computed: 1.023                                    REPRODUCES  -- signed, rot out, X = 25..800 doubling (pinned from CC-A1 (a))
+  Table 11.1 q=4: density in the hull                  printed: 0.31       computed: 0.3765..0.4066 over 25<=X<=800           DIFFERS  -- CC-A1: at X = rho/8 = 2029.75 the density is 0.312455 (2165/6929), which rounds to 0.31
+  Table 11.1 q=5: density in the hull                  printed: 0.0005     computed: 0.0017..0.0366 over 25<=X<=800           DIFFERS  -- CC-A1: at X = rho/8 = 2117.68 the density is 0.000487 (3905/8022261), which rounds to 0.0005
+  Table 11.1 q=6: density in the hull                  printed: 0.35       computed: 0.4430..0.4780 over 25<=X<=800           DIFFERS  -- CC-A1: at X = rho/8 = 4704.25 the density is 0.349572 (5188/14841), which rounds to 0.35
+  the non-arithmetic group's exponent is not the smallest printed: yes        computed: yes                                      REPRODUCES
+  ratios of densities at a common X over the range: q4/q5 ['10.3', '19.1', '34.1', '63.4', '117.4', '236.1'] ; q6/q5 ['12.1', '21.8', '39.6', '73.9', '137.9', '285.2']
+  G(5)'s proportion smaller by a factor of about 700   printed: ~700       computed: 10..236 (q4), 12..285 (q6) over the range DIFFERS  -- CC-A1 (c): at the table's boxes X = rho/8 the factors are 641.9 and 718.1
+
+RA-109 impl-a: 16 values · 12 reproduce · 4 differ · 0 undetermined
+wall-clock seconds: 2.2

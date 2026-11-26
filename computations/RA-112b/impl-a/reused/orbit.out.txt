@@ -1,0 +1,7 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-112b/impl-a/reused && nice -n 10 /opt/homebrew/bin/python3 -I orbit.py
+# date -u: Mon Nov 23 10:43:48 UTC 2026
+elements 247039
+min to order-5 orbit (0.40235947809657596, (1.272011377896358+2.0012941123024063e-05j), 15)
+min to order-2 orbit (0.2406059125283465, (1.2720048740178935+6.081465886917654e-05j), 15)
+half ln phi 0.24060591252980174
+# wall-clock seconds: 0.65

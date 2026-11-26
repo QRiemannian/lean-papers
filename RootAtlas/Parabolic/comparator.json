@@ -1,0 +1,28 @@
+{
+    "challenge_module": "RootAtlas.Parabolic.Challenge",
+    "solution_module": "RootAtlas.Parabolic.Solution",
+    "theorem_names": [
+        "RootAtlas.Parabolic.ra_103_conj_formula",
+        "RootAtlas.Parabolic.ra_103_eq_10_2",
+        "RootAtlas.Parabolic.ra_103_ne_neg",
+        "RootAtlas.Parabolic.ra_103_bijOn",
+        "RootAtlas.Parabolic.ra_103_trace_two_infinite",
+        "RootAtlas.Parabolic.ra_103_isConj_iff",
+        "RootAtlas.Parabolic.ra_103_T_not_isConj_inv",
+        "RootAtlas.Parabolic.ra_103_eq_10_3",
+        "RootAtlas.Parabolic.ra_104_psl2r_two_classes",
+        "RootAtlas.Parabolic.ra_104_rescale",
+        "RootAtlas.Parabolic.ra_104_collapse",
+        "RootAtlas.Parabolic.ra_104_eq_10_4",
+        "RootAtlas.Parabolic.ra_104_merge",
+        "RootAtlas.Parabolic.ra_104_primitive",
+        "RootAtlas.Parabolic.ra_104_power",
+        "RootAtlas.Parabolic.ra_113_eq_11_11",
+        "RootAtlas.Parabolic.ra_113_traces",
+        "RootAtlas.Parabolic.ra_113_letters",
+        "RootAtlas.Parabolic.ra_113_minimal_hyperbolic",
+        "RootAtlas.Parabolic.ra_113_elliptic_order_three"
+    ],
+    "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+    "enable_nanoda": false
+}

@@ -1,0 +1,107 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-085b/impl-a && nice -n 10 /usr/bin/time -l /opt/homebrew/bin/python3 -I -B compute.py > output.txt (time report: seats/c3a/RA-085b.time) · date -u: Mon Nov 23 10:38:26 UTC 2026
+RA-085b implementation A -- method 1 (cyclic classes n <= 7, the pair's first implementation's ring)
+python 3.14.4
+
+[1] reused files, digests
+  pair/zphi.py     ded2f4604e62516af5d100ec125270f13e2eb1c93c5f294e5330d063e0d1d906 == source
+  cw/census.py     278a3df45cd7b2e39b8085a370db7512578c366fe75902f7544c6b3c7f8175f4 == source
+  cw/g5_words.py   13006ae199f245a752dcf405301071b4f64e58340c8102a6b8cd051e0b13b42c == source
+
+[2] enumeration
+  n=1  necklaces 4
+  n=2  necklaces 10
+  n=3  necklaces 24
+  n=4  necklaces 70
+  n=5  necklaces 208
+  n=6  necklaces 700
+  n=7  necklaces 2344
+  classes 3360 · hyperbolic 3346 · non-hyperbolic 14 (all constant words (1^n),(4^n), |t| = 2 exactly)
+  reciprocal among hyperbolic: 42 (reciprocal among all classes: 42)
+  reciprocal by n: {1: 0, 2: 2, 3: 0, 4: 8, 5: 0, 6: 32, 7: 0}
+  the 42 (class, trace (x,y), t^sigma decimal):
+    1,4                      (3,1)            +2.381966011
+    2,3                      (4,3)            +2.145898034
+    1,1,4,4                  (6,4)            +3.527864045
+    1,2,3,4                  (11,13)          +2.965558146
+    1,3,2,4                  (12,15)          +2.729490169
+    1,4,1,4                  (8,7)            +3.673762079
+    1,4,2,3                  (12,15)          +2.729490169
+    1,4,3,2                  (11,13)          +2.965558146
+    2,2,3,3                  (22,32)          +2.222912360
+    2,3,2,3                  (23,33)          +2.604878371
+    1,1,1,4,4,4              (11,9)           +5.437694101
+    1,1,2,3,4,4              (24,31)          +4.840946349
+    1,1,3,2,4,4              (28,39)          +3.896674439
+    1,1,4,1,4,4              (19,21)          +6.021286236
+    1,1,4,4,1,4              (19,21)          +6.021286236
+    1,1,4,4,2,3              (28,39)          +3.896674439
+    1,1,4,4,3,2              (24,31)          +4.840946349
+    1,2,1,4,3,4              (34,48)          +4.334368540
+    1,2,2,3,3,4              (75,117)         +2.690023316
+    1,2,3,2,3,4              (80,123)         +3.981819384
+    1,2,3,4,1,4              (42,60)          +4.917960675
+    1,2,3,4,2,3              (71,109)         +3.634295226
+    1,2,3,4,3,2              (60,91)          +3.758907024
+    1,2,4,1,3,4              (40,59)          +3.535994664
+    1,3,1,4,2,4              (43,65)          +2.827790731
+    1,3,2,3,2,4              (90,140)         +3.475241575
+    1,3,2,4,1,4              (47,69)          +4.355654776
+    1,3,2,4,2,3              (82,128)         +2.891649440
+    1,3,2,4,3,2              (71,109)         +3.634295226
+    1,3,3,2,2,4              (87,137)         +2.329343541
+    1,4,1,4,1,4              (28,35)          +6.368810394
+    1,4,1,4,2,3              (47,69)          +4.355654776
+    1,4,1,4,3,2              (42,60)          +4.917960675
+    1,4,2,1,4,3              (40,59)          +3.535994664
+    1,4,2,2,3,3              (87,137)         +2.329343541
+    1,4,2,3,2,3              (90,140)         +3.475241575
+    1,4,3,2,3,2              (80,123)         +3.981819384
+    1,4,3,3,2,2              (75,117)         +2.690023316
+    2,2,2,3,3,3              (172,275)        +2.040653094
+    2,2,3,2,3,3              (180,287)        +2.624245229
+    2,2,3,3,2,3              (180,287)        +2.624245229
+    2,3,2,3,2,3              (187,297)        +3.443905341
+
+[3] the converse's witness (Prop 7.12(i)'s class (1,1,2))
+  class (1, 1, 2)  literal trace (0,-4) = -6.472135955 ; up to sign t = (0,4) ; t^sigma = (4,-4) = -2.472135955 ; reciprocal: False
+  classes n<=7 with |t| = 4phi: [(1, 1, 2), (3, 4, 4)]
+
+[4] internal cross-check: cw/g5_words.py re-run (numpy engine, float tests)
+  exit 0, 1.2 s; its lines:
+    | 1 min |tr| = 3.236067977  (k+1)phi= 3.236067977  3+phi= 4.618033989  argmin word [np.int64(2)] count attaining 2
+    | 2 min |tr| = 4.618033989  (k+1)phi= 4.854101966  3+phi= 4.618033989  argmin word [np.int64(1), np.int64(4)] count attaining 2
+    | 3 min |tr| = 6.472135955  (k+1)phi= 6.472135955  3+phi= 4.618033989  argmin word [np.int64(1), np.int64(1), np.int64(2)] count attaining 6
+    | 4 min |tr| = 8.090169944  (k+1)phi= 8.090169944  3+phi= 4.618033989  argmin word [np.int64(1), np.int64(1), np.int64(1), np.int64(2)] count attaining 8
+    | 5 min |tr| = 9.708203932  (k+1)phi= 9.708203932  3+phi= 4.618033989  argmin word [np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(2)] count attaining 10
+    | 6 min |tr| = 11.326237921  (k+1)phi= 11.326237921  3+phi= 4.618033989  argmin word [np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(2)] count attaining 12
+    | 7 min |tr| = 12.94427191  (k+1)phi= 12.94427191  3+phi= 4.618033989  argmin word [np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(2)] count attaining 14
+    | 8 min |tr| = 14.562305899  (k+1)phi= 14.562305899  3+phi= 4.618033989  argmin word [np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(2)] count attaining 16
+    | 9 min |tr| = 16.180339887  (k+1)phi= 16.180339887  3+phi= 4.618033989  argmin word [np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(2)] count attaining 18
+    | 10 min |tr| = 17.798373876  (k+1)phi= 17.798373876  3+phi= 4.618033989  argmin word [np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(2)] count attaining 20
+    | 11 min |tr| = 19.416407865  (k+1)phi= 19.416407865  3+phi= 4.618033989  argmin word [np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(2)] count attaining 22
+    | necklaces m<=7: 3360 hyperbolic 3346 reciprocal 42 violations of |t^sigma|>2: 0
+    | reciprocal by m: {1: 0, 2: 2, 3: 0, 4: 8, 5: 0, 6: 32, 7: 0}
+    | hyperbolic classes m<=3: 32  reciprocal among them: [(1, 4), (2, 3)]
+    | (2,) trace (0, -2) = -3.236068 sigma 1.236068 reciprocal False
+    | (3,) trace (0, -2) = -3.236068 sigma 1.236068 reciprocal False
+    | (1, 4) trace (3, 1) = 4.618034 sigma 2.381966 reciprocal True
+    | (2, 3) trace (4, 3) = 8.854102 sigma 2.145898 reciprocal True
+    | (1, 1, 2) trace (0, -4) = -6.472136 sigma 2.472136 reciprocal False
+    | (1, 3, 1, 4, 2, 4) trace (43, 65) = 148.172209 sigma 2.827791 reciprocal True
+  g5_words.py counts (3360, 3346, 42, 0)  vs this file (3360, 3346, 42, 0) : equal
+
+[5] the printed values beside the computed ones
+  cyclic classes of syllable length n <= 7                   printed: 3,360          computed: 3,360          REPRODUCES
+  of which hyperbolic                                        printed: 3,346          computed: 3,346          REPRODUCES
+  of which reciprocal                                        printed: 42             computed: 42             REPRODUCES
+  reciprocal classes satisfying (7.29) |t^sigma| > 2         printed: all 42         computed: 42 of 42       REPRODUCES
+  violations of (7.29)                                       printed: 0              computed: 0              REPRODUCES
+  (7.29) at the five classes registered in advance           printed: holds          computed: --             NOT DETERMINED  -- the five are not named on the page
+  t^sigma at t = 4phi                                        printed: -2.472135955   computed: -2.472135955   REPRODUCES  -- exact: 4 - 4phi = 2 - 2sqrt5
+  |t^sigma| > 2 at t = 4phi                                  printed: yes            computed: yes            REPRODUCES
+  the class at t = 4phi, (1,1,2), reciprocal                 printed: no             computed: no             REPRODUCES
+  (7.31) identity at the five registered classes             printed: holds          computed: --             NOT DETERMINED  -- five not named; over all 3346 hyperbolic classes n<=7: 0 exceptions
+  (extension, no printed value: hyperbolic classes n<=7 with |t^sigma| > 2 that are not reciprocal: 1824)
+
+RA-085b impl-a: 10 values · 8 reproduce · 0 differ · 2 undetermined
+wall-clock seconds: 1.3

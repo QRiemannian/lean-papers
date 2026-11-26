@@ -1,6 +1,6 @@
 # BUILD-LOG — unit U13 (`ModularSurface/Accepted`, namespace `ModularSurface.Accepted`)
 
-Seat L (Lean coder), PHASE STATEMENTS, dispatched by Orchestrator A 2026-10-28 for the NEW modular-surface rows the wall ACCEPTED (`priority/inbox/WORD-wall-2026-10-28-night-words.md`, word 2); method `Orchestrator/Chat-Design/cc-handoff/projects/reputation-play/lean-scoping/seats/TEMPLATE-L-lean-coder.md` (whole, with the sitting-71 addendum; the name-check form from the sitting-71 addendum of `TEMPLATE-M-statement-author.md`). Scratch at `/private/tmp/claude-501/-Users-qriemannian-Claude-projects-Orchestrator/1cbfdf96-4d96-4fe9-8752-12649b31135b/scratchpad/l-u13/`. Clocks from `date -u`. No git, no web, nothing under the lab's non-public research trees.
+Seat L (Lean coder), PHASE STATEMENTS, dispatched by Orchestrator A 2026-10-28 for the NEW modular-surface rows the wall ACCEPTED (`priority/inbox/WORD-wall-2026-10-28-night-words.md`, word 2); method `Orchestrator/Chat-Design/cc-handoff/projects/reputation-play/lean-scoping/seats/TEMPLATE-L-lean-coder.md` (whole, with the sitting-71 addendum; the name-check form from the sitting-71 addendum of `TEMPLATE-M-statement-author.md`). Scratch at `<scratchpad>/l-u13/`. Clocks from `date -u`. No git, no web, nothing under the lab's non-public research trees.
 
 - seat opened 2026-10-28T22:43:16Z; this file (first artefact) 2026-10-28T22:44:25Z
 - inputs read: the brief; the wall's word sheet (`priority/inbox/WORD-wall-2026-10-28-night-words.md`, word 2); TEMPLATE-L (whole, with the sitting-71 addendum) and the filled example `seats/L-statements-U8-2026-10-28.md`; `specs/_NEW-ROWS-2026-10-28.md` and `specs/_V1-NEW-ROWS.md` (whole); `specs/MS-N2a.md`, `specs/MS-N3.md`, `specs/MS-N5a.md` (whole); the form from `ModularSurface/Now/{Challenge.lean,comparator.json,formalization.yaml,BUILD-LOG.md}` (U8) and `RiemannZeta/LValue/{Challenge.lean,comparator.json,formalization.yaml,BUILD-LOG.md}` (U10).
@@ -74,7 +74,7 @@ Every name in the three statements and the shared definitions resolves at the pi
 - V₂ diffs: the restated block against `RiemannZeta/LValue/Challenge.lean:26–28, 30–35`; `heckePeriodClosedForm` and the three theorem texts against the specs' §5 (the bytecheck script above re-runs as is).
 - `Solution.lean` (proofs phase): `import Mathlib` only, namespace `ModularSurface.Accepted`, restate `fact_prime_five`, `chi5`, `heckePeriodClosedForm` byte-identically (with their `--` comments and docstrings), then N2a and N3 under the identical statement text (CO's ruling in TEMPLATE-L). N5a stays out of `Solution.lean` and out of `theorem_names` unless the wall moves it.
 - Proof pointers from the specs (not this phase): **N3** E0 — `Real.exp_log` with `Real.goldenRatio_pos`, `h ▸` and `field_simp`/`ring`. **N2a** E2 — at ρ ≠ 1/2: continuity of the quotient at ρ (`Complex.differentiableAt_Gamma` at ρ/2 and ρ, `Complex.Gamma_ne_zero`, `DirichletCharacter.differentiable_LFunction` with χ₅ ≠ 1 by χ₅(2) = −1 as in U10's `aux_chi5_ne_one`, `differentiableAt_riemannZeta` at ρ and 2ρ, `riemannZeta_ne_zero_of_one_le_re` for ζ(2ρ) ≠ 0), then the value 0 from ζ(ρ) = 0 and `ContinuousAt.tendsto` restricted to 𝓝[≠]; at ρ = 1/2: `riemannZeta_residue_one` gives ‖ζ(2s)‖ → ∞ while the numerator stays bounded. The RH arm reduces to the first (RH gives Re ρ = 1/2 for nontrivial zeros). **N5a** (if ever developed): shares N2a's toolkit; the third conjunct needs nonvanishing of every other factor on the line and `tendsto_nhds_unique`.
-- Scratch files (outside the repo): `/private/tmp/claude-501/-Users-qriemannian-Claude-projects-Orchestrator/1cbfdf96-4d96-4fe9-8752-12649b31135b/scratchpad/l-u13/` — `assemble.py`, `bytecheck.py`, `inspect.lean`, `namecheck.sh`. V₂ may re-run `bytecheck.py` and `inspect.lean`; no other stage needs them.
+- Scratch files (outside the repo): `<scratchpad>/l-u13/` — `assemble.py`, `bytecheck.py`, `inspect.lean`, `namecheck.sh`. V₂ may re-run `bytecheck.py` and `inspect.lean`; no other stage needs them.
 - seat closed 2026-10-28T22:48:54Z
 
 ## Proofs phase — seat L, 2026-10-28T23:01:37Z
@@ -133,7 +133,7 @@ Conjunct 1 applies the core lemma (the trivial-zero hypothesis is unused). Conju
 ```
 - `/usr/bin/grep -nE "native_decide|sorry|admit|axiom|opaque|set_option" Solution.lean`: no hits (exit 1).
 - `tools/check.sh` not run (per brief).
-- Scratch: `/private/tmp/claude-501/-Users-qriemannian-Claude-projects-Orchestrator/1cbfdf96-4d96-4fe9-8752-12649b31135b/scratchpad/l-u13-proofs/` (`header.txt`, `aux.txt`, `Solution.lean`, `axioms.lean`); no later stage needs them.
+- Scratch: `<scratchpad>/l-u13-proofs/` (`header.txt`, `aux.txt`, `Solution.lean`, `axioms.lean`); no later stage needs them.
 
 ### Row table (proofs phase)
 | row | theorem | status |

@@ -1,0 +1,772 @@
+{
+  "clock": "2026-11-23T17:10:40Z",
+  "commit": "df60960",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_rev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "lake_build_seconds": 5.54,
+  "checks": [
+    {
+      "check": "lake_build",
+      "status": "PASS",
+      "detail": "exit 0 on 2 target(s) (the unit's modules by name) in 5.54s"
+    },
+    {
+      "check": "no_sorry_no_axiom",
+      "status": "PASS",
+      "detail": "2 .lean files scanned"
+    },
+    {
+      "check": "axioms",
+      "status": "PASS",
+      "detail": "1 Solution module(s), 86 theorem(s), all within {propext Classical.choice Quot.sound}"
+    },
+    {
+      "check": "comparator",
+      "status": "PASS",
+      "detail": "1 unit(s) okay (landrun: /Users/qriemannian/Claude/projects/comparator/scripts/fake-landrun.sh)"
+    },
+    {
+      "check": "challenge_digest",
+      "status": "PASS",
+      "detail": "1 Challenge.lean digest(s) equal the signed statement_sha256"
+    },
+    {
+      "check": "retired_names",
+      "status": "PASS",
+      "detail": "0 hits for the four retired names"
+    }
+  ],
+  "build_targets": [
+    {
+      "target": "RootAtlas.Parabolic.Challenge",
+      "exit": 0
+    },
+    {
+      "target": "RootAtlas.Parabolic.Solution",
+      "exit": 0
+    }
+  ],
+  "axioms": [
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_104_primitive._simp_1_5",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_mk_neg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_no_root._proof_1_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_104_eq_10_4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_113_letters",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_104_power",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_U._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_cast_T_zpow",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_104_primitive._simp_1_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_rescale_conj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_104_primitive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_conjS",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_trace_pm",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_104_power._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_trace_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_103_eq_10_3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_ne_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_T_zpow_ne_neg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_113_eq_11_11",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_trace3._simp_1_6",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_reduced",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_trace3._simp_1_4",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_trace3._simp_1_2",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_trace3._simp_1_7",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_mk_eq_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_U_isParabolic",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_conj_upper._simp_1_1",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_103_trace_two_infinite",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_mat",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_103_conj_formula",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_not_scalar",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_113_traces",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_eta",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_104_psl2r_two_classes._simp_1_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_T_zpow_inj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_pow_pm",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_coe_inv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_parabolic_int",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_trace3._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_104_primitive._simp_1_10",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_conj_upper._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_104_primitive._simp_1_6",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_104_primitive._simp_1_4",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_104_primitive._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_104_primitive._simp_1_7",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_104_psl2r_two_classes",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_T_isParabolic",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_isConj_map",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_103_bijOn",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_T_zpow_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_conj_upper",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_parabolic_two_int",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_103_isConj_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_104_collapse",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_trace3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_U_class",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_104_primitive._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_103_eq_10_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_parabolic_real",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_trace3._simp_1_1",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_104_rescale",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_Tp",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_conjT",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_isConj_mk",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_parabolic_two_real",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_104_psl2r_two_classes._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_104_merge",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_conj_upper._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_trace3._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_upper_int",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_conj_formula",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_103_ne_neg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_no_root._proof_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_113_elliptic_order_three",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_det",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_U_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_103_T_not_isConj_inv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_conj_upper._simp_1_7",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_conj_upper._simp_1_2",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_conj_upper._simp_1_4",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_no_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_conj_upper._simp_1_6",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_104_primitive._simp_1_9",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "_private.RootAtlas.Parabolic.Solution.0.RootAtlas.Parabolic.ra_aux_shift",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_104_primitive._simp_1_8",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Parabolic.Solution",
+      "theorem": "RootAtlas.Parabolic.ra_113_minimal_hyperbolic",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "challenge_digests": [
+    {
+      "unit": "./RootAtlas/Parabolic",
+      "sha256": "cc802bbd0ab2cfa21cb85b29ec02d4273030d9c2dba22563422dfbaeb661742a",
+      "signed": "cc802bbd0ab2cfa21cb85b29ec02d4273030d9c2dba22563422dfbaeb661742a"
+    }
+  ],
+  "file_hashes": {
+    "./RootAtlas/Parabolic/Challenge.lean": "cc802bbd0ab2cfa21cb85b29ec02d4273030d9c2dba22563422dfbaeb661742a",
+    "./RootAtlas/Parabolic/Solution.lean": "ab2795dda85edc3fcedf10d9bd8319fe3375975a1c8203d9f038d6781c8c2b26",
+    "./RootAtlas/Parabolic/comparator.json": "77bf4e5ca018b92502de68dc863191c9cc54556cf31d076dd23d024f10abc31a",
+    "./RootAtlas/Parabolic/formalization.yaml": "fdcefdcb2df7f173eb3007721706ace510a1fdf72422a5f5c947c6c80338cc02"
+  },
+  "verdict": "PASS",
+  "mode": "unit",
+  "unit": "RootAtlas/Parabolic",
+  "arms": "lake_build no_sorry_no_axiom axioms comparator challenge_digest retired_names (lake build: the unit's Challenge and Solution modules by name)"
+}

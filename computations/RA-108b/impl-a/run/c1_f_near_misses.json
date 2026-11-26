@@ -1,0 +1,1258 @@
+{
+ "definition": "non-integer traces nearest to an integer (distance = dist(y*phi, Z), exact in Q(sqrt5)); ties among values ranked by exact |t| then pair",
+ "results": {
+  "k<=10": {
+   "all_ten_nearest_y_Fibonacci": false,
+   "n_distinct_y": 6817,
+   "n_values": 19685,
+   "nearest": {
+    "decimal": "15124.999933893039",
+    "dist_decimal": "6.610696e-05",
+    "dist_exact_(A+B*sqrt5)/2": [
+     15127,
+     -6765
+    ],
+    "first_k": 10,
+    "nearest_integer": 15125,
+    "trace": [
+     4179,
+     6765
+    ],
+    "witness": [
+     1,
+     2,
+     2,
+     2,
+     2,
+     3,
+     3,
+     4,
+     2,
+     2
+    ],
+    "y": 6765,
+    "|y|_is_Fibonacci": true
+   },
+   "population": "distinct non-integer trace values, cumulative k<=10, sign-distinguished, without rotation traces",
+   "ten_nearest_distinct_y": [
+    {
+     "dist_decimal": "6.610696e-05",
+     "dist_exact_(A+B*sqrt5)/2": [
+      15127,
+      -6765
+     ],
+     "n_trace_values_with_this_y": 2,
+     "y": 6765,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "dist_decimal": "1.069633e-04",
+     "dist_exact_(A+B*sqrt5)/2": [
+      -9349,
+      4181
+     ],
+     "n_trace_values_with_this_y": 1,
+     "y": 4181,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "dist_decimal": "1.730703e-04",
+     "dist_exact_(A+B*sqrt5)/2": [
+      5778,
+      -2584
+     ],
+     "n_trace_values_with_this_y": 1,
+     "y": 2584,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "dist_decimal": "2.391772e-04",
+     "dist_exact_(A+B*sqrt5)/2": [
+      20905,
+      -9349
+     ],
+     "n_trace_values_with_this_y": 1,
+     "y": 9349,
+     "|y|_is_Fibonacci": false
+    },
+    {
+     "dist_decimal": "2.800336e-04",
+     "dist_exact_(A+B*sqrt5)/2": [
+      -3571,
+      1597
+     ],
+     "n_trace_values_with_this_y": 3,
+     "y": 1597,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "dist_decimal": "4.531039e-04",
+     "dist_exact_(A+B*sqrt5)/2": [
+      2207,
+      -987
+     ],
+     "n_trace_values_with_this_y": 8,
+     "y": 987,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "dist_decimal": "4.939602e-04",
+     "dist_exact_(A+B*sqrt5)/2": [
+      -22269,
+      9959
+     ],
+     "n_trace_values_with_this_y": 1,
+     "y": 9959,
+     "|y|_is_Fibonacci": false
+    },
+    {
+     "dist_decimal": "6.261741e-04",
+     "dist_exact_(A+B*sqrt5)/2": [
+      7985,
+      -3571
+     ],
+     "n_trace_values_with_this_y": 1,
+     "y": 3571,
+     "|y|_is_Fibonacci": false
+    },
+    {
+     "dist_decimal": "7.331374e-04",
+     "dist_exact_(A+B*sqrt5)/2": [
+      -1364,
+      610
+     ],
+     "n_trace_values_with_this_y": 4,
+     "y": -610,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "dist_decimal": "7.992444e-04",
+     "dist_exact_(A+B*sqrt5)/2": [
+      13763,
+      -6155
+     ],
+     "n_trace_values_with_this_y": 1,
+     "y": 6155,
+     "|y|_is_Fibonacci": false
+    }
+   ],
+   "ten_nearest_values": [
+    {
+     "decimal": "15124.999933893039",
+     "dist_decimal": "6.610696e-05",
+     "dist_exact_(A+B*sqrt5)/2": [
+      15127,
+      -6765
+     ],
+     "first_k": 10,
+     "nearest_integer": 15125,
+     "trace": [
+      4179,
+      6765
+     ],
+     "witness": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      4,
+      2,
+      2
+     ],
+     "y": 6765,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "decimal": "15128.999933893039",
+     "dist_decimal": "6.610696e-05",
+     "dist_exact_(A+B*sqrt5)/2": [
+      15127,
+      -6765
+     ],
+     "first_k": 10,
+     "nearest_integer": 15129,
+     "trace": [
+      4183,
+      6765
+     ],
+     "witness": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      4,
+      3,
+      3
+     ],
+     "y": 6765,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "decimal": "9349.000106963311",
+     "dist_decimal": "1.069633e-04",
+     "dist_exact_(A+B*sqrt5)/2": [
+      -9349,
+      4181
+     ],
+     "first_k": 10,
+     "nearest_integer": 9349,
+     "trace": [
+      2584,
+      4181
+     ],
+     "witness": [
+      1,
+      2,
+      2,
+      4,
+      3,
+      2,
+      2,
+      3,
+      1,
+      4
+     ],
+     "y": 4181,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "decimal": "5778.999826929728",
+     "dist_decimal": "1.730703e-04",
+     "dist_exact_(A+B*sqrt5)/2": [
+      5778,
+      -2584
+     ],
+     "first_k": 10,
+     "nearest_integer": 5779,
+     "trace": [
+      1598,
+      2584
+     ],
+     "witness": [
+      1,
+      1,
+      2,
+      3,
+      2,
+      4,
+      2,
+      2,
+      1,
+      3
+     ],
+     "y": 2584,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "decimal": "20906.999760822768",
+     "dist_decimal": "2.391772e-04",
+     "dist_exact_(A+B*sqrt5)/2": [
+      20905,
+      -9349
+     ],
+     "first_k": 10,
+     "nearest_integer": 20907,
+     "trace": [
+      5780,
+      9349
+     ],
+     "witness": [
+      1,
+      3,
+      1,
+      3,
+      2,
+      2,
+      2,
+      3,
+      2,
+      3
+     ],
+     "y": 9349,
+     "|y|_is_Fibonacci": false
+    },
+    {
+     "decimal": "3564.000280033582",
+     "dist_decimal": "2.800336e-04",
+     "dist_exact_(A+B*sqrt5)/2": [
+      -3571,
+      1597
+     ],
+     "first_k": 10,
+     "nearest_integer": 3564,
+     "trace": [
+      980,
+      1597
+     ],
+     "witness": [
+      1,
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      4,
+      3,
+      4
+     ],
+     "y": 1597,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "decimal": "3568.000280033582",
+     "dist_decimal": "2.800336e-04",
+     "dist_exact_(A+B*sqrt5)/2": [
+      -3571,
+      1597
+     ],
+     "first_k": 10,
+     "nearest_integer": 3568,
+     "trace": [
+      984,
+      1597
+     ],
+     "witness": [
+      1,
+      1,
+      2,
+      1,
+      4,
+      3,
+      4,
+      2,
+      3,
+      3
+     ],
+     "y": 1597,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "decimal": "3576.000280033582",
+     "dist_decimal": "2.800336e-04",
+     "dist_exact_(A+B*sqrt5)/2": [
+      -3571,
+      1597
+     ],
+     "first_k": 10,
+     "nearest_integer": 3576,
+     "trace": [
+      992,
+      1597
+     ],
+     "witness": [
+      1,
+      1,
+      2,
+      4,
+      1,
+      3,
+      3,
+      2,
+      1,
+      4
+     ],
+     "y": 1597,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "decimal": "2200.999546896146",
+     "dist_decimal": "4.531039e-04",
+     "dist_exact_(A+B*sqrt5)/2": [
+      2207,
+      -987
+     ],
+     "first_k": 10,
+     "nearest_integer": 2201,
+     "trace": [
+      604,
+      987
+     ],
+     "witness": [
+      1,
+      1,
+      1,
+      2,
+      3,
+      4,
+      3,
+      2,
+      4,
+      2
+     ],
+     "y": 987,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "decimal": "2201.999546896146",
+     "dist_decimal": "4.531039e-04",
+     "dist_exact_(A+B*sqrt5)/2": [
+      2207,
+      -987
+     ],
+     "first_k": 10,
+     "nearest_integer": 2202,
+     "trace": [
+      605,
+      987
+     ],
+     "witness": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      1,
+      2,
+      1,
+      4,
+      4
+     ],
+     "y": 987,
+     "|y|_is_Fibonacci": true
+    }
+   ]
+  },
+  "k<=12": {
+   "all_ten_nearest_y_Fibonacci": false,
+   "n_distinct_y": 49993,
+   "n_values": 182467,
+   "nearest": {
+    "decimal": "271440.999996315979",
+    "dist_decimal": "3.684021e-06",
+    "dist_exact_(A+B*sqrt5)/2": [
+     271443,
+     -121393
+    ],
+    "first_k": 12,
+    "nearest_integer": 271441,
+    "trace": [
+     75023,
+     121393
+    ],
+    "witness": [
+     1,
+     3,
+     2,
+     2,
+     3,
+     2,
+     2,
+     2,
+     3,
+     3,
+     2,
+     3
+    ],
+    "y": 121393,
+    "|y|_is_Fibonacci": true
+   },
+   "population": "distinct non-integer trace values, cumulative k<=12, sign-distinguished, without rotation traces",
+   "ten_nearest_distinct_y": [
+    {
+     "dist_decimal": "3.684021e-06",
+     "dist_exact_(A+B*sqrt5)/2": [
+      271443,
+      -121393
+     ],
+     "n_trace_values_with_this_y": 2,
+     "y": 121393,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "dist_decimal": "5.960872e-06",
+     "dist_exact_(A+B*sqrt5)/2": [
+      -167761,
+      75025
+     ],
+     "n_trace_values_with_this_y": 1,
+     "y": 75025,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "dist_decimal": "9.644871e-06",
+     "dist_exact_(A+B*sqrt5)/2": [
+      103682,
+      -46368
+     ],
+     "n_trace_values_with_this_y": 1,
+     "y": 46368,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "dist_decimal": "1.560574e-05",
+     "dist_exact_(A+B*sqrt5)/2": [
+      -64079,
+      28657
+     ],
+     "n_trace_values_with_this_y": 3,
+     "y": 28657,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "dist_decimal": "2.525061e-05",
+     "dist_exact_(A+B*sqrt5)/2": [
+      39603,
+      -17711
+     ],
+     "n_trace_values_with_this_y": 3,
+     "y": 17711,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "dist_decimal": "3.857948e-05",
+     "dist_exact_(A+B*sqrt5)/2": [
+      414728,
+      -185472
+     ],
+     "n_trace_values_with_this_y": 1,
+     "y": 185472,
+     "|y|_is_Fibonacci": false
+    },
+    {
+     "dist_decimal": "4.085635e-05",
+     "dist_exact_(A+B*sqrt5)/2": [
+      -24476,
+      10946
+     ],
+     "n_trace_values_with_this_y": 1,
+     "y": -10946,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "dist_decimal": "5.646209e-05",
+     "dist_exact_(A+B*sqrt5)/2": [
+      -88555,
+      39603
+     ],
+     "n_trace_values_with_this_y": 1,
+     "y": 39603,
+     "|y|_is_Fibonacci": false
+    },
+    {
+     "dist_decimal": "6.610696e-05",
+     "dist_exact_(A+B*sqrt5)/2": [
+      15127,
+      -6765
+     ],
+     "n_trace_values_with_this_y": 12,
+     "y": 6765,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "dist_decimal": "7.575184e-05",
+     "dist_exact_(A+B*sqrt5)/2": [
+      118809,
+      -53133
+     ],
+     "n_trace_values_with_this_y": 1,
+     "y": 53133,
+     "|y|_is_Fibonacci": false
+    }
+   ],
+   "ten_nearest_values": [
+    {
+     "decimal": "271440.999996315979",
+     "dist_decimal": "3.684021e-06",
+     "dist_exact_(A+B*sqrt5)/2": [
+      271443,
+      -121393
+     ],
+     "first_k": 12,
+     "nearest_integer": 271441,
+     "trace": [
+      75023,
+      121393
+     ],
+     "witness": [
+      1,
+      3,
+      2,
+      2,
+      3,
+      2,
+      2,
+      2,
+      3,
+      3,
+      2,
+      3
+     ],
+     "y": 121393,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "decimal": "271444.999996315979",
+     "dist_decimal": "3.684021e-06",
+     "dist_exact_(A+B*sqrt5)/2": [
+      271443,
+      -121393
+     ],
+     "first_k": 12,
+     "nearest_integer": 271445,
+     "trace": [
+      75027,
+      121393
+     ],
+     "witness": [
+      1,
+      3,
+      2,
+      2,
+      3,
+      3,
+      3,
+      2,
+      3,
+      3,
+      2,
+      3
+     ],
+     "y": 121393,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "decimal": "167764.000005960872",
+     "dist_decimal": "5.960872e-06",
+     "dist_exact_(A+B*sqrt5)/2": [
+      -167761,
+      75025
+     ],
+     "first_k": 12,
+     "nearest_integer": 167764,
+     "trace": [
+      46371,
+      75025
+     ],
+     "witness": [
+      1,
+      2,
+      3,
+      3,
+      3,
+      2,
+      4,
+      2,
+      3,
+      2,
+      2,
+      3
+     ],
+     "y": 75025,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "decimal": "103682.999990355122",
+     "dist_decimal": "9.644871e-06",
+     "dist_exact_(A+B*sqrt5)/2": [
+      103682,
+      -46368
+     ],
+     "first_k": 12,
+     "nearest_integer": 103683,
+     "trace": [
+      28658,
+      46368
+     ],
+     "witness": [
+      1,
+      2,
+      3,
+      2,
+      4,
+      2,
+      3,
+      1,
+      3,
+      3,
+      3,
+      2
+     ],
+     "y": 46368,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "decimal": "64076.000015605736",
+     "dist_decimal": "1.560574e-05",
+     "dist_exact_(A+B*sqrt5)/2": [
+      -64079,
+      28657
+     ],
+     "first_k": 12,
+     "nearest_integer": 64076,
+     "trace": [
+      17708,
+      28657
+     ],
+     "witness": [
+      1,
+      2,
+      2,
+      2,
+      3,
+      2,
+      1,
+      2,
+      4,
+      1,
+      2,
+      3
+     ],
+     "y": 28657,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "decimal": "64079.000015605736",
+     "dist_decimal": "1.560574e-05",
+     "dist_exact_(A+B*sqrt5)/2": [
+      -64079,
+      28657
+     ],
+     "first_k": 12,
+     "nearest_integer": 64079,
+     "trace": [
+      17711,
+      28657
+     ],
+     "witness": [
+      1,
+      1,
+      3,
+      1,
+      2,
+      3,
+      2,
+      2,
+      2,
+      3,
+      2,
+      4
+     ],
+     "y": 28657,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "decimal": "64080.000015605736",
+     "dist_decimal": "1.560574e-05",
+     "dist_exact_(A+B*sqrt5)/2": [
+      -64079,
+      28657
+     ],
+     "first_k": 12,
+     "nearest_integer": 64080,
+     "trace": [
+      17712,
+      28657
+     ],
+     "witness": [
+      1,
+      2,
+      2,
+      4,
+      3,
+      2,
+      4,
+      2,
+      3,
+      1,
+      2,
+      3
+     ],
+     "y": 28657,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "decimal": "39600.999974749386",
+     "dist_decimal": "2.525061e-05",
+     "dist_exact_(A+B*sqrt5)/2": [
+      39603,
+      -17711
+     ],
+     "first_k": 12,
+     "nearest_integer": 39601,
+     "trace": [
+      10944,
+      17711
+     ],
+     "witness": [
+      1,
+      1,
+      3,
+      3,
+      2,
+      2,
+      4,
+      1,
+      2,
+      2,
+      4,
+      3
+     ],
+     "y": 17711,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "decimal": "39601.999974749386",
+     "dist_decimal": "2.525061e-05",
+     "dist_exact_(A+B*sqrt5)/2": [
+      39603,
+      -17711
+     ],
+     "first_k": 12,
+     "nearest_integer": 39602,
+     "trace": [
+      10945,
+      17711
+     ],
+     "witness": [
+      1,
+      1,
+      3,
+      2,
+      4,
+      2,
+      4,
+      2,
+      3,
+      2,
+      4,
+      3
+     ],
+     "y": 17711,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "decimal": "39604.999974749386",
+     "dist_decimal": "2.525061e-05",
+     "dist_exact_(A+B*sqrt5)/2": [
+      39603,
+      -17711
+     ],
+     "first_k": 12,
+     "nearest_integer": 39605,
+     "trace": [
+      10948,
+      17711
+     ],
+     "witness": [
+      1,
+      2,
+      1,
+      2,
+      2,
+      2,
+      3,
+      4,
+      3,
+      4,
+      3,
+      3
+     ],
+     "y": 17711,
+     "|y|_is_Fibonacci": true
+    }
+   ]
+  },
+  "k<=8": {
+   "all_ten_nearest_y_Fibonacci": false,
+   "n_distinct_y": 937,
+   "n_values": 2258,
+   "nearest": {
+    "decimal": "2204.999546896146",
+    "dist_decimal": "4.531039e-04",
+    "dist_exact_(A+B*sqrt5)/2": [
+     2207,
+     -987
+    ],
+    "first_k": 8,
+    "nearest_integer": 2205,
+    "trace": [
+     608,
+     987
+    ],
+    "witness": [
+     1,
+     2,
+     2,
+     3,
+     1,
+     3,
+     3,
+     3
+    ],
+    "y": 987,
+    "|y|_is_Fibonacci": true
+   },
+   "population": "distinct non-integer trace values, cumulative k<=8, sign-distinguished, without rotation traces",
+   "ten_nearest_distinct_y": [
+    {
+     "dist_decimal": "4.531039e-04",
+     "dist_exact_(A+B*sqrt5)/2": [
+      2207,
+      -987
+     ],
+     "n_trace_values_with_this_y": 3,
+     "y": 987,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "dist_decimal": "1.186241e-03",
+     "dist_exact_(A+B*sqrt5)/2": [
+      843,
+      -377
+     ],
+     "n_trace_values_with_this_y": 3,
+     "y": 377,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "dist_decimal": "1.919379e-03",
+     "dist_exact_(A+B*sqrt5)/2": [
+      -521,
+      233
+     ],
+     "n_trace_values_with_this_y": 2,
+     "y": 233,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "dist_decimal": "2.372483e-03",
+     "dist_exact_(A+B*sqrt5)/2": [
+      1686,
+      -754
+     ],
+     "n_trace_values_with_this_y": 1,
+     "y": -754,
+     "|y|_is_Fibonacci": false
+    },
+    {
+     "dist_decimal": "2.652516e-03",
+     "dist_exact_(A+B*sqrt5)/2": [
+      -1885,
+      843
+     ],
+     "n_trace_values_with_this_y": 1,
+     "y": 843,
+     "|y|_is_Fibonacci": false
+    },
+    {
+     "dist_decimal": "3.105620e-03",
+     "dist_exact_(A+B*sqrt5)/2": [
+      322,
+      -144
+     ],
+     "n_trace_values_with_this_y": 4,
+     "y": -144,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "dist_decimal": "3.105620e-03",
+     "dist_exact_(A+B*sqrt5)/2": [
+      322,
+      -144
+     ],
+     "n_trace_values_with_this_y": 2,
+     "y": 144,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "dist_decimal": "4.291861e-03",
+     "dist_exact_(A+B*sqrt5)/2": [
+      1165,
+      -521
+     ],
+     "n_trace_values_with_this_y": 2,
+     "y": 521,
+     "|y|_is_Fibonacci": false
+    },
+    {
+     "dist_decimal": "4.744965e-03",
+     "dist_exact_(A+B*sqrt5)/2": [
+      3372,
+      -1508
+     ],
+     "n_trace_values_with_this_y": 2,
+     "y": 1508,
+     "|y|_is_Fibonacci": false
+    },
+    {
+     "dist_decimal": "5.024999e-03",
+     "dist_exact_(A+B*sqrt5)/2": [
+      -199,
+      89
+     ],
+     "n_trace_values_with_this_y": 3,
+     "y": 89,
+     "|y|_is_Fibonacci": true
+    }
+   ],
+   "ten_nearest_values": [
+    {
+     "decimal": "2204.999546896146",
+     "dist_decimal": "4.531039e-04",
+     "dist_exact_(A+B*sqrt5)/2": [
+      2207,
+      -987
+     ],
+     "first_k": 8,
+     "nearest_integer": 2205,
+     "trace": [
+      608,
+      987
+     ],
+     "witness": [
+      1,
+      2,
+      2,
+      3,
+      1,
+      3,
+      3,
+      3
+     ],
+     "y": 987,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "decimal": "2205.999546896146",
+     "dist_decimal": "4.531039e-04",
+     "dist_exact_(A+B*sqrt5)/2": [
+      2207,
+      -987
+     ],
+     "first_k": 8,
+     "nearest_integer": 2206,
+     "trace": [
+      609,
+      987
+     ],
+     "witness": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      4
+     ],
+     "y": 987,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "decimal": "2208.999546896146",
+     "dist_decimal": "4.531039e-04",
+     "dist_exact_(A+B*sqrt5)/2": [
+      2207,
+      -987
+     ],
+     "first_k": 8,
+     "nearest_integer": 2209,
+     "trace": [
+      612,
+      987
+     ],
+     "witness": [
+      1,
+      2,
+      2,
+      4,
+      2,
+      3,
+      3,
+      3
+     ],
+     "y": 987,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "decimal": "840.998813758710",
+     "dist_decimal": "1.186241e-03",
+     "dist_exact_(A+B*sqrt5)/2": [
+      843,
+      -377
+     ],
+     "first_k": 8,
+     "nearest_integer": 841,
+     "trace": [
+      231,
+      377
+     ],
+     "witness": [
+      1,
+      1,
+      3,
+      3,
+      1,
+      2,
+      3,
+      4
+     ],
+     "y": 377,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "decimal": "841.998813758710",
+     "dist_decimal": "1.186241e-03",
+     "dist_exact_(A+B*sqrt5)/2": [
+      843,
+      -377
+     ],
+     "first_k": 8,
+     "nearest_integer": 842,
+     "trace": [
+      232,
+      377
+     ],
+     "witness": [
+      1,
+      3,
+      1,
+      3,
+      1,
+      4,
+      2,
+      4
+     ],
+     "y": 377,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "decimal": "844.998813758710",
+     "dist_decimal": "1.186241e-03",
+     "dist_exact_(A+B*sqrt5)/2": [
+      843,
+      -377
+     ],
+     "first_k": 8,
+     "nearest_integer": 845,
+     "trace": [
+      235,
+      377
+     ],
+     "witness": [
+      1,
+      2,
+      2,
+      4,
+      1,
+      4,
+      2,
+      4
+     ],
+     "y": 377,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "decimal": "516.001919378725",
+     "dist_decimal": "1.919379e-03",
+     "dist_exact_(A+B*sqrt5)/2": [
+      -521,
+      233
+     ],
+     "first_k": 8,
+     "nearest_integer": 516,
+     "trace": [
+      139,
+      233
+     ],
+     "witness": [
+      1,
+      1,
+      2,
+      2,
+      3,
+      1,
+      4,
+      4
+     ],
+     "y": 233,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "decimal": "525.001919378725",
+     "dist_decimal": "1.919379e-03",
+     "dist_exact_(A+B*sqrt5)/2": [
+      -521,
+      233
+     ],
+     "first_k": 8,
+     "nearest_integer": 525,
+     "trace": [
+      148,
+      233
+     ],
+     "witness": [
+      1,
+      1,
+      2,
+      1,
+      2,
+      3,
+      4,
+      3
+     ],
+     "y": 233,
+     "|y|_is_Fibonacci": true
+    },
+    {
+     "decimal": "-1683.997627517421",
+     "dist_decimal": "2.372483e-03",
+     "dist_exact_(A+B*sqrt5)/2": [
+      1686,
+      -754
+     ],
+     "first_k": 7,
+     "nearest_integer": -1684,
+     "trace": [
+      -464,
+      -754
+     ],
+     "witness": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "y": -754,
+     "|y|_is_Fibonacci": false
+    },
+    {
+     "decimal": "1888.002652516161",
+     "dist_decimal": "2.652516e-03",
+     "dist_exact_(A+B*sqrt5)/2": [
+      -1885,
+      843
+     ],
+     "first_k": 8,
+     "nearest_integer": 1888,
+     "trace": [
+      524,
+      843
+     ],
+     "witness": [
+      1,
+      3,
+      2,
+      3,
+      3,
+      3,
+      1,
+      4
+     ],
+     "y": 843,
+     "|y|_is_Fibonacci": false
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,55 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-013/impl-a && nice -n 10 /opt/homebrew/bin/python3 -I -B compute.py   # date -u: Mon Nov 23 10:38:09 UTC 2026
+RA-013 implementation A -- oriented classes by conductor, reduced-form cycles (exact integers)
+python 3.14.4
+
+The general identity  oriented(t) = sum_{d | f} h+(d^2 D0)  over 3 <= t <= 12 (and, as a wider
+control not printed in the paper, over 3 <= t <= 60):
+  t= 3 D=   5 = 1^2*5    oriented 1  by conductor d: d=1: 1 = h+(5)
+  t= 4 D=  12 = 1^2*12   oriented 2  by conductor d: d=1: 2 = h+(12)
+  t= 5 D=  21 = 1^2*21   oriented 2  by conductor d: d=1: 2 = h+(21)
+  t= 6 D=  32 = 2^2*8    oriented 3  by conductor d: d=1: 1 = h+(8), d=2: 2 = h+(32)
+  t= 7 D=  45 = 3^2*5    oriented 3  by conductor d: d=1: 1 = h+(5), d=3: 2 = h+(45)
+  t= 8 D=  60 = 1^2*60   oriented 4  by conductor d: d=1: 4 = h+(60)
+  t= 9 D=  77 = 1^2*77   oriented 2  by conductor d: d=1: 2 = h+(77)
+  t=10 D=  96 = 2^2*24   oriented 6  by conductor d: d=1: 2 = h+(24), d=2: 4 = h+(96)
+  t=11 D= 117 = 3^2*13   oriented 3  by conductor d: d=1: 1 = h+(13), d=3: 2 = h+(117)
+  t=12 D= 140 = 1^2*140  oriented 4  by conductor d: d=1: 4 = h+(140)
+  identity holds at every t in 3..60 (asserted)
+  traces t <= 12 with f > 1 prime: [6, 7, 10, 11]; at each, oriented - h+(D) = h+(D0) (asserted)
+
+  t=6: oriented count                            printed 3              computed 3              REPRODUCES
+  t=6: h+(32)                                    printed 2              computed 2              REPRODUCES
+  t=6: h+(8)                                     printed 1              computed 1              REPRODUCES
+  t=6: second discriminant is D0                 printed 8              computed 8              REPRODUCES
+  t=6: count = h+(D) + h+(D0)                    printed 3              computed 3              REPRODUCES
+  t=7: oriented count                            printed 3              computed 3              REPRODUCES
+  t=7: h+(45)                                    printed 2              computed 2              REPRODUCES
+  t=7: h+(5)                                     printed 1              computed 1              REPRODUCES
+  t=7: second discriminant is D0                 printed 5              computed 5              REPRODUCES
+  t=7: count = h+(D) + h+(D0)                    printed 3              computed 3              REPRODUCES
+  t=10: oriented count                           printed 6              computed 6              REPRODUCES
+  t=10: h+(96)                                   printed 4              computed 4              REPRODUCES
+  t=10: h+(24)                                   printed 2              computed 2              REPRODUCES
+  t=10: second discriminant is D0                printed 24             computed 24             REPRODUCES
+  t=10: count = h+(D) + h+(D0)                   printed 6              computed 6              REPRODUCES
+  t=11: oriented count                           printed 3              computed 3              REPRODUCES
+  t=11: h+(117)                                  printed 2              computed 2              REPRODUCES
+  t=11: h+(13)                                   printed 1              computed 1              REPRODUCES
+  t=11: second discriminant is D0                printed 13             computed 13             REPRODUCES
+  t=11: count = h+(D) + h+(D0)                   printed 3              computed 3              REPRODUCES
+
+Remark 2.5
+  oriented count at t=3                          printed 1              computed 1              REPRODUCES
+  oriented count at t=4                          printed 2              computed 2              REPRODUCES
+  oriented count at t=5                          printed 2              computed 2              REPRODUCES
+  oriented count at t=6                          printed 3              computed 3              REPRODUCES
+  (2.14) 3 = h+(32) + h+(8) = 2 + 1              printed (3, 2, 1)      computed (3, 2, 1)      REPRODUCES
+  t=6: number of imprimitive classes             printed 1              computed 1              REPRODUCES
+      the imprimitive class: cycle [(-2, 4, 2), (2, 4, -2)], content 2, primitive part of discriminant 8
+  t=6: the imprimitive class sits over disc      printed 8              computed 8              REPRODUCES
+  t=6: 8 is fundamental, 32 is not               printed (True, False)  computed (True, False)  REPRODUCES
+
+(lines 478-482, the recomputation record '32 checks', are carried by RA-012's program)
+RA-013 impl-a: 28 values · 28 reproduce · 0 differ · 0 undetermined
+runtime: 0.010 s
+wall-clock seconds: 0.045

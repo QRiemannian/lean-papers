@@ -106,7 +106,7 @@
 - **V8** — `pdftotext -layout` renders the hats with a stray space (e.g. "𝑆 ̂"). The relations read cleanly, but a grep for "Ŝ" misses them, so search the layout dump by display number. Noncommutative `sympy.symbols(..., commutative=False)` is enough to match relators by `expand(a − b) == 0` with no ordering artefacts.
 
 ## Scratch (named for a later stage)
-`/private/tmp/claude-501/-Users-qriemannian-Claude-projects-Orchestrator/1cbfdf96-4d96-4fe9-8752-12649b31135b/scratchpad/v1-n2b/`:
+`<scratchpad>/v1-n2b/`:
 - `rz.txt` — ship build p08–p11
 - `check.py` — the reflection and S4 tables
 - `parse.py` — the spec's Lean text, parsed and matched

@@ -1,0 +1,99 @@
+# Unit RootAtlas.LevelLaw (RootAtlas/LevelLaw) — per-unit record
+unit: "RootAtlas.LevelLaw"
+module_path: "RootAtlas/LevelLaw"
+namespace: "RootAtlas.LevelLaw"
+paper: "The Root Atlas of the Modular Neighborhood"
+pdf_sha256: "e08954fc5b5970ffdab42bd9ebd48fde40cab7ec418052230e9ffc07a3e2e00f"
+source_sha256: "4467dd959a8a030d1a840fa751ebdba450048ac1cbf45767f4cb07e09daa1dc5"
+mathlib_rev: "db584cd6d46c92f209a44c0f1c829460d327499d"
+toolchain: "leanprover/lean4:v4.33.0"
+definitions:
+  - name: "RootAtlas.LevelLaw.IsFundDisc"
+    locus: "'a fundamental discriminant', Theorem 3.3, B1-PUB.md l. 787 (and l. 1874); body restated from ms13IsFundDisc (ModularSurface/Now/Solution.lean:387)"
+  - name: "RootAtlas.LevelLaw.IsUnitPair"
+    locus: "(3.9) and (3.15), B1-PUB.md l. 789, l. 803-805"
+  - name: "RootAtlas.LevelLaw.IsFundUnit"
+    locus: "'whose fundamental unit', Theorem 3.3, B1-PUB.md l. 787-788"
+  - name: "RootAtlas.LevelLaw.floorN"
+    locus: "Proposition 3.1, (3.5), B1-PUB.md l. 755-756"
+  - name: "RootAtlas.LevelLaw.IsLargerEigenvalue"
+    locus: "'λ_N its larger eigenvalue', Proposition 3.13, B1-PUB.md l. 1094-1095"
+rows:
+  - row: "RA-022"
+    theorems:
+      - "RootAtlas.LevelLaw.ra_022_level_law_general"
+      - "RootAtlas.LevelLaw.ra_022_level_law"
+    status: "PROVED"
+    route: printed
+    beyond: true
+    beyond_theorem: "RootAtlas.LevelLaw.ra_022_level_law_general"
+    printed_statement_delivered: "RootAtlas.LevelLaw.ra_022_level_law"
+    spec: "specs/RA-022.md §5"
+    note: "Theorem 3.3 (3.8)-(3.14), §3.2, B1-PUB.md l. 780-833; the general form (F17) quantifies over every (u, v) in ℕ² with u² − Dv² = −4; the printed form over the fundamental unit of norm −1"
+  - row: "RA-030"
+    theorems:
+      - "RootAtlas.LevelLaw.ra_030_kernel_minimal"
+      - "RootAtlas.LevelLaw.ra_030_not_only"
+    status: "PROVED"
+    route: other
+    beyond: true
+    v3_mark: "V3: no printed minimality argument; minimality proved for every t where the page says 'over the stated range' (l. 1035); re-read beyond against the corrected edition (RC-12); specs/_V3-RA-LevelLaw.md, 2026-11-23"
+    spec: "specs/RA-030.md — 'M-2 revision' section for ra_030_kernel_minimal (SPEC-REVISED 2026-11-23T11:26:57Z, V1-GREEN 11:30:35Z); §5 for ra_030_not_only"
+    note: "Remark 3.10, §3.4, B1-PUB.md l. 1027-1036; admissible level = (3.37), l. 990-994"
+  - row: "RA-033"
+    theorems:
+      - "RootAtlas.LevelLaw.ra_033_degree_dichotomy"
+      - "RootAtlas.LevelLaw.ra_033_families"
+      - "RootAtlas.LevelLaw.ra_033_eight"
+    status: "PROVED"
+    route: printed
+    beyond: false
+    spec: "specs/RA-033.md §5"
+    route_note: "degree clauses via the minimal polynomial of (√(t+2)+√(t−2))/2 (upper bound X⁴−tX²+1; lower bound from ℚ-linear independence of 1, √(t+2), √(t−2), √(t²−4)); the eight IsFundUnit certificates by descent (least unit > 1 generates) plus a bounded search (decide +kernel) — the print reads the dichotomy off (3.47) and leaves degree 4 to its computed Verification"
+    note: "Proposition 3.13 (3.46)-(3.47), §3.5, B1-PUB.md l. 1089-1111; the eight discriminants as listed at l. 1109"
+  - row: "RA-059"
+    theorems:
+      - "RootAtlas.LevelLaw.ra_059_conductor"
+      - "RootAtlas.LevelLaw.ra_059_fundamental_unit"
+    status: "PROVED"
+    route: printed
+    beyond: false
+    spec: "specs/RA-059.md — 'M-2 revision' section for ra_059_conductor (SPEC-REVISED 2026-11-23T11:26:57Z, V1-GREEN 11:30:35Z); §5 for ra_059_fundamental_unit"
+    route_note: "no norm −1 in O₃₂ shown mod 4 (the print argues mod 8, (6.12)); the generator clause through Mathlib's Pell generator for x²−2y²=1 (Pell.IsFundamental.eq_zpow_or_neg_zpow, fundamental solution (3, 2))"
+    note: "Proposition 6.2 (6.8)-(6.12), §6.1, B1-PUB.md l. 1870-1897; (6.3), l. 1839"
+  - row: "RA-060"
+    theorems:
+      - "RootAtlas.LevelLaw.ra_060_length_reading"
+      - "RootAtlas.LevelLaw.ra_060_companion"
+    status: "PROVED"
+    route: printed
+    beyond: false
+    spec: "specs/RA-060.md §5"
+    note: "Remark 6.3, §6.1, B1-PUB.md l. 1899-1907; ℓ = 2 log λ (l. 1902) written inline"
+  - row: "RA-068"
+    theorems:
+      - "RootAtlas.LevelLaw.ra_068_vacuous"
+      - "RootAtlas.LevelLaw.ra_068_seventeen"
+    status: "PROVED"
+    route: printed
+    beyond: false
+    spec: "specs/RA-068.md §5"
+    note: "Remark 6.11 (6.27), §6.4, B1-PUB.md l. 2179-2184; the population of Thm 3.3, l. 828-829"
+authors:
+  - "Andri Sigurgeirsson Vidalin"
+automation:
+  methods:
+    - "Claude models (Anthropic), as agents"
+statements_not_checked: []
+statement_sha256_draft: "8fc81d7149f8f5c035b88d63d9c39604e44bb335dee62983d5475a6e409d4617"
+statement_sha256: "8fc81d7149f8f5c035b88d63d9c39604e44bb335dee62983d5475a6e409d4617"
+v2_signed: "2026-11-23T11:43:01Z"
+proofs_phase:
+  closed: "2026-11-23T12:16:23Z"
+  prelude_rule: "Solution imports Mathlib only"
+  comparator: "bash tools/comparator.sh RootAtlas/LevelLaw, 2026-11-23T12:15:01Z–12:15:48Z: exit 0, 'Your solution is okay!' (macOS landrun shim, not sandboxed)"
+  final_build: "lake build RootAtlas.LevelLaw.Solution, 2026-11-23T12:14:42Z–12:15:01Z: exit 0, 0 errors, 0 sorry"
+  axioms: "all 13 theorems: [propext, Classical.choice, Quot.sound]"
+  open_theorems: []
+  solution_sha256: "9b31d23ed21613d1bfcec6b57e1eb677728d3de0186b55eff0f87b4b174ad3d3"
+  challenge_sha256_at_close: "8fc81d7149f8f5c035b88d63d9c39604e44bb335dee62983d5475a6e409d4617"

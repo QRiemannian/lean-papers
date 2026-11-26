@@ -1,6 +1,6 @@
 # BUILD-LOG — unit U14 (`RiemannZeta/CorrectedReflections`, namespace `RiemannZeta.CorrectedReflections`)
 
-Seat L (Lean coder), PHASE STATEMENTS, dispatched by Orchestrator A 2026-10-29 for the corrected leg L:RZ-N2b (CC-13); method `Orchestrator/Chat-Design/cc-handoff/projects/reputation-play/lean-scoping/seats/TEMPLATE-L-lean-coder.md` (whole, with the sitting-71 addendum; the brief's `TEMPLATE-L-statements.md` does not exist, this is the L template beside the M template). Clocks from `date -u`. No git, no web, nothing under the lab's non-public research trees. Scratch at `/private/tmp/claude-501/-Users-qriemannian-Claude-projects-Orchestrator/1cbfdf96-4d96-4fe9-8752-12649b31135b/scratchpad/l-u14/`.
+Seat L (Lean coder), PHASE STATEMENTS, dispatched by Orchestrator A 2026-10-29 for the corrected leg L:RZ-N2b (CC-13); method `Orchestrator/Chat-Design/cc-handoff/projects/reputation-play/lean-scoping/seats/TEMPLATE-L-lean-coder.md` (whole, with the sitting-71 addendum; the brief's `TEMPLATE-L-statements.md` does not exist, this is the L template beside the M template). Clocks from `date -u`. No git, no web, nothing under the lab's non-public research trees. Scratch at `<scratchpad>/l-u14/`.
 
 **Edition:** the corrected edition is served, sha256 `6b89ce0e7ae0a71301a8d792b6e80f4cb850244df83f4731810377d70e3d2d12` (the site tree's `qriemannian-site/public/pdfs/riemann-zeta-tetrahedral.pdf`, re-hashed 18:04:50Z, matches the brief's served digest). The docstrings and `formalization.yaml` carry it; nothing here is read from the old served edition `2d5287e7`.
 
@@ -65,7 +65,7 @@ Every library name in the statements is one of: `Ring`, `Algebra`, `Complex.I`, 
 
 ## Proofs phase
 
-Seat L (Lean prover), PHASE PROOFS, dispatched by Orchestrator A 2026-10-29 after V₂'s signature (statement_sha256 `b6fb5ea6f8999345bc5115b48366496338b34661b774bed2d9514fc46e9615f5`, v2_signed 2026-10-29T18:15:37Z). Clocks from `date -u`. No git, no web, nothing under the lab's non-public research trees; `tools/check.sh` not run (the gate is Orchestrator A's). Challenge.lean untouched: sha256 `b6fb5ea6…15f5` re-read after the last build and after the Comparator run. Scratch: `/private/tmp/claude-501/-Users-qriemannian-Claude-projects-Orchestrator/1cbfdf96-4d96-4fe9-8752-12649b31135b/scratchpad/l-u14-proofs/`.
+Seat L (Lean prover), PHASE PROOFS, dispatched by Orchestrator A 2026-10-29 after V₂'s signature (statement_sha256 `b6fb5ea6f8999345bc5115b48366496338b34661b774bed2d9514fc46e9615f5`, v2_signed 2026-10-29T18:15:37Z). Clocks from `date -u`. No git, no web, nothing under the lab's non-public research trees; `tools/check.sh` not run (the gate is Orchestrator A's). Challenge.lean untouched: sha256 `b6fb5ea6…15f5` re-read after the last build and after the Comparator run. Scratch: `<scratchpad>/l-u14-proofs/`.
 
 - seat opened 2026-10-29T18:18:34Z; inputs read: this unit's `Challenge.lean` (whole), `formalization.yaml`, `comparator.json`, this file; `specs/RZ-N2b.md` (§3 content and table, §6 route, §7 traps, §10 status lines through V2); `specs/_V1-RZ-N2b.md` (whole); `specs/_V2-U14.md` (head through "Lean run"); house form `RiemannZeta/Corrected/Solution.lean` (header and `section Aux`), `RiemannZeta/Accepted/Solution.lean` (header), `RiemannZeta/Corrected/BUILD-LOG.md` (proofs phase), `tools/env.sh`, `tools/check.sh` (the Comparator arm, for the binary paths only).
 - **Import decision:** `Solution.lean` imports `Mathlib` only (U14 needs no other unit; the CO's ruling); it does NOT import the Challenge (`/usr/bin/grep -n "import RiemannZeta"` → no hit).
@@ -105,7 +105,7 @@ no warning, no `sorry`, no error. Solution.lean sha256 `efc6df016c3abbfd18316e9c
 (the tool printed the first two lists wrapped across lines; joined here.)
 - **grep** `/usr/bin/grep -nE "native_decide|sorry|admit|axiom|opaque|set_option|import RiemannZeta" RiemannZeta/CorrectedReflections/Solution.lean` → no hits (exit 1).
 - **comparator.json** 2026-10-29T18:23Z — `theorem_names` set to the two proved names, fully qualified, in U11's layout (`RiemannZeta.CorrectedReflections.rz_N2b_reflections_anti_automorphism`, `RiemannZeta.CorrectedReflections.rz_N2b_reflections_sign_up_to_order`); parsed as JSON (python3 -I). Nothing else in the file changed.
-- **Comparator** 2026-10-29T18:23:09Z → 18:23:35Z — `source tools/env.sh` (the macOS `fake-landrun.sh` shim, NOT a sandbox), `COMPARATOR_LEAN4EXPORT` set to check.sh's default, then `lake env ~/Claude/projects/comparator/.lake/build/bin/comparator RiemannZeta/CorrectedReflections/comparator.json` · exit **0**. Output, tail:
+- **Comparator** 2026-10-29T18:23:09Z → 18:23:35Z — `source tools/env.sh` (the macOS `fake-landrun.sh` shim, NOT a sandbox), `COMPARATOR_LEAN4EXPORT` set to check.sh's default, then `lake env <comparator>/.lake/build/bin/comparator RiemannZeta/CorrectedReflections/comparator.json` · exit **0**. Output, tail:
 ```
 Building RiemannZeta.CorrectedReflections.Solution
 WARNING: THIS IS NOT REAL LANDRUN! UNSAFELY RUNNING exec lake build RiemannZeta.CorrectedReflections.Solution

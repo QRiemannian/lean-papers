@@ -1,0 +1,1405 @@
+{
+  "clock": "2026-11-23T17:12:22Z",
+  "commit": "df60960",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_rev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "lake_build_seconds": 5.45,
+  "checks": [
+    {
+      "check": "lake_build",
+      "status": "PASS",
+      "detail": "exit 0 on 2 target(s) (the unit's modules by name) in 5.45s"
+    },
+    {
+      "check": "no_sorry_no_axiom",
+      "status": "PASS",
+      "detail": "2 .lean files scanned"
+    },
+    {
+      "check": "axioms",
+      "status": "PASS",
+      "detail": "1 Solution module(s), 156 theorem(s), all within {propext Classical.choice Quot.sound}"
+    },
+    {
+      "check": "comparator",
+      "status": "PASS",
+      "detail": "1 unit(s) okay (landrun: /Users/qriemannian/Claude/projects/comparator/scripts/fake-landrun.sh)"
+    },
+    {
+      "check": "challenge_digest",
+      "status": "PASS",
+      "detail": "1 Challenge.lean digest(s) equal the signed statement_sha256"
+    },
+    {
+      "check": "retired_names",
+      "status": "PASS",
+      "detail": "0 hits for the four retired names"
+    }
+  ],
+  "build_targets": [
+    {
+      "target": "RootAtlas.Surds.Challenge",
+      "exit": 0
+    },
+    {
+      "target": "RootAtlas.Surds.Solution",
+      "exit": 0
+    }
+  ],
+  "axioms": [
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_exists._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_fd_core",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_log_silver_hi",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_014a_involution",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_sin_reflect",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_H_nonneg._simp_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_unique._proof_1_6",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_cos4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_097_sum_reading",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_014a_forced._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_reflect._proof_1_6",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_041_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_006_gap",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_fd8",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_008_prod_sin._proof_1_10",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_008_prod_sin._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_sin_reflect._simp_1_4",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_sin_reflect._simp_1_7",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_sin_reflect._simp_1_6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_fd24",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_sin_reflect._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_unique._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_H5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_unique._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_014a_sqrt3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_010_triple_unique",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_H_sq._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_Icc_one._proof_1_3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_cos_eq_sin",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_reflect._proof_1_5",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_010_cos_eq_sin",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_008_prod_sin._simp_1_6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_011_returns",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_exists._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_pi_div_le",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_exists._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_Icc_one._simp_1_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_042a_one_enumeration._simp_1_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_pi_div_pos._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_041_rational_iff._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_042a_term_by_term._simp_1_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_041_rational_iff._simp_1_4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_reflect._proof_1_7",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.gap._proof_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_pi_div_pos",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_011_table",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_gap4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_unique._proof_1_7",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_H5_factors",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_011_rows",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_fundDisc_pos._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_exists",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_008_prod_sin._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_008_prod_sin._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_ceil_odd._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_fd5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_006_conductor._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_unique._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_fd13",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_sqrt_3sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_val4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_097_seam_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_008_prod_sin._proof_1_9",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_011_separation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_097_two_routes",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_fundDisc_pos",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_041_rational_iff._simp_1_5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_H_sq._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_sin_reflect._simp_1_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_014a_only_there",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_006_conductor._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_reflect._proof_1_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_097_factor",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_006_conductor._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_reflect._proof_1_3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_ceil_odd",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_006_conductor",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_054_values",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_reflect",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_097_vieta",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_H_nonneg._proof_1_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_H_nonneg._proof_1_3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_phi_sq_diff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_008_prod_sin._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_H_sq._proof_1_7",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_fundDisc_pos._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_val3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_041_rational_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_042a_term_by_term",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_042a_one_enumeration",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_phi_sum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_q_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_Icc_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_fd21",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_s2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_H_nonneg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_exists._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_fd77",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_sin_reflect._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_tr_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_054_no_integer_representative",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_sin_reflect._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_sqrt_sq_mul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_sqfree_unique",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_014a_sqrt2_torsion",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_042a_one_enumeration._simp_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_exists._proof_1_6",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_042a_term_by_term._simp_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_Icc_one._simp_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_008_fold",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_TST",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_H1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_fd12",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_041_rational_iff._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_014a_forced",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_val6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_unique._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_unique",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_H_sq._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_H_sq._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_fd140",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_reflect._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_019_h10",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_054_square_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_sqfree_unique._proof_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_fd60",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.gap._proof_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_H_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_008_prod_sin._simp_1_5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_014a_sqrt2_traveling",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_exists._proof_1_5",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_014a_forced._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_008_deg._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_008_prod_sin._proof_1_8",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_008_deg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_H4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_041_rational_iff._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_H_sq._proof_1_6",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_014a_forced_instances",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_014a_sqrt5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_ceil_even",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_008_prod_sin",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_041_values",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_irr",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_lam5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_cos_eq_sin._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_log_silver_lo",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_unique._proof_1_5",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_008_prod_sin._proof_1_7",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_006_eigen_gap",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_sin4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_011_table._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_H_sq._proof_1_5",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.aux_reflect._simp_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_010_coincidence",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Surds.Solution",
+      "theorem": "RootAtlas.Surds.ra_097_silver_open",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "challenge_digests": [
+    {
+      "unit": "./RootAtlas/Surds",
+      "sha256": "545f08584f475d0e4c24fd1cb551c50fc0483b9b79cfa4cca82bd9951459d2a6",
+      "signed": "545f08584f475d0e4c24fd1cb551c50fc0483b9b79cfa4cca82bd9951459d2a6"
+    }
+  ],
+  "file_hashes": {
+    "./RootAtlas/Surds/Challenge.lean": "545f08584f475d0e4c24fd1cb551c50fc0483b9b79cfa4cca82bd9951459d2a6",
+    "./RootAtlas/Surds/Solution.lean": "59f5ed9736bc67c9f920d8fb19098021ba263969929dabe0bafca3c389bc056f",
+    "./RootAtlas/Surds/comparator.json": "0250f9d2c381bd1dc0cd71ba9c6cd2d429326496a1875fdf1010540a90f845ef",
+    "./RootAtlas/Surds/formalization.yaml": "b55b9ae7eaa60856cc6bca3eb71f1b43da83aacf49ecd7e00328201dc69a0b75"
+  },
+  "verdict": "PASS",
+  "mode": "unit",
+  "unit": "RootAtlas/Surds",
+  "arms": "lake_build no_sorry_no_axiom axioms comparator challenge_digest retired_names (lake build: the unit's Challenge and Solution modules by name)"
+}

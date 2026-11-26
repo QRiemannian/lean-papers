@@ -1,0 +1,512 @@
+{
+  "clock": "2026-11-23T17:19:03Z",
+  "commit": "df60960",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_rev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "lake_build_seconds": 6.1,
+  "checks": [
+    {
+      "check": "lake_build",
+      "status": "PASS",
+      "detail": "exit 0 on 2 target(s) (the unit's modules by name) in 6.1s"
+    },
+    {
+      "check": "no_sorry_no_axiom",
+      "status": "PASS",
+      "detail": "2 .lean files scanned"
+    },
+    {
+      "check": "axioms",
+      "status": "PASS",
+      "detail": "1 Solution module(s), 53 theorem(s), all within {propext Classical.choice Quot.sound}"
+    },
+    {
+      "check": "comparator",
+      "status": "PASS",
+      "detail": "1 unit(s) okay (landrun: /Users/qriemannian/Claude/projects/comparator/scripts/fake-landrun.sh)"
+    },
+    {
+      "check": "challenge_digest",
+      "status": "PASS",
+      "detail": "1 Challenge.lean digest(s) equal the signed statement_sha256"
+    },
+    {
+      "check": "retired_names",
+      "status": "PASS",
+      "detail": "0 hits for the four retired names"
+    }
+  ],
+  "build_targets": [
+    {
+      "target": "RootAtlas.QuadInt.Challenge",
+      "exit": 0
+    },
+    {
+      "target": "RootAtlas.QuadInt.Solution",
+      "exit": 0
+    }
+  ],
+  "axioms": [
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_recip_of_sum._proof_1_7",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_recip15",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_no_neg4._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_no_neg4._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_recip43",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_sqf205",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "RootAtlas.QuadInt.ra_078_a._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "RootAtlas.QuadInt.ra_078_a._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "RootAtlas.QuadInt.IsFundUnit._proof_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_no1517._proof_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_recip",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_gen._simp_1_4",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_gen._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_gen._simp_1_7",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_recip_of_sum._proof_1_5",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_gen._simp_1_6",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_fund221._proof_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_fund221",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_recip_of_sum._proof_1_6",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_no205",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_recip_of_sum._proof_1_8",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "RootAtlas.QuadInt.ra_078_b_fifteen",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_recip_of_sum._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_gen._proof_1_9",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "RootAtlas.QuadInt.ra_078_b_fails",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_recip_of_sum._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_recip_of_sum._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_no221._proof_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_par._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_gen._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "RootAtlas.QuadInt.ra_078_b_converse_fails",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "RootAtlas.QuadInt.IsReciprocalTrace._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_no205._proof_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "RootAtlas.QuadInt.ra_078_a._proof_1_5",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_recip_of_sum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_recip_of_sum._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_gen._simp_1_8",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_gen._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_gen._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_no1517",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "RootAtlas.QuadInt.ra_078_a._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "RootAtlas.QuadInt.ra_078_a",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_no221",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_recip39",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "RootAtlas.QuadInt.ra_078_a._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_no_neg4._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_sym",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_sqf1517",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_par",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_gen",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_sqf",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_no_neg4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.QuadInt.Solution",
+      "theorem": "_private.RootAtlas.QuadInt.Solution.0.RootAtlas.QuadInt.ra_aux_sqf221",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "challenge_digests": [
+    {
+      "unit": "./RootAtlas/QuadInt",
+      "sha256": "fbd02bc0a4f43c4e5c5019926934c633903ec1d929260d2dd90ba0cc4e66546f",
+      "signed": "fbd02bc0a4f43c4e5c5019926934c633903ec1d929260d2dd90ba0cc4e66546f"
+    }
+  ],
+  "file_hashes": {
+    "./RootAtlas/QuadInt/Challenge.lean": "fbd02bc0a4f43c4e5c5019926934c633903ec1d929260d2dd90ba0cc4e66546f",
+    "./RootAtlas/QuadInt/Solution.lean": "4aa049ed2ce775c726bc400d33dd670d98f9c6717d5e80b69603885f0505b4b5",
+    "./RootAtlas/QuadInt/comparator.json": "0abd56f644ca1a9ae8417bdd26570705da29abb9196bacf19e190cacb9ddc4b9",
+    "./RootAtlas/QuadInt/formalization.yaml": "3a42d268bbb2950f285b0505b8a4615274268f46994565cbd67795d35c98dd5e"
+  },
+  "verdict": "PASS",
+  "mode": "unit",
+  "unit": "RootAtlas/QuadInt",
+  "arms": "lake_build no_sorry_no_axiom axioms comparator challenge_digest retired_names (lake build: the unit's Challenge and Solution modules by name)"
+}

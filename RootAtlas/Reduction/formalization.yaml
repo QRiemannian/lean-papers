@@ -1,0 +1,54 @@
+# Unit RA-Reduction (RootAtlas/Reduction) — per-unit record
+unit: "RA-Reduction"
+module_path: "RootAtlas/Reduction"
+paper: "The Root Atlas of the Modular Neighborhood"
+scope: beyond-agreed
+pdf_sha256: "e08954fc5b5970ffdab42bd9ebd48fde40cab7ec418052230e9ffc07a3e2e00f"
+source_sha256: "4467dd959a8a030d1a840fa751ebdba450048ac1cbf45767f4cb07e09daa1dc5"
+mathlib_rev: "db584cd6d46c92f209a44c0f1c829460d327499d"
+toolchain: "leanprover/lean4:v4.33.0"
+rows:
+  - row: "L:RA-105a"
+    theorems:
+      - "RootAtlas.Reduction.ra_105a_trace_pow"
+    definitions:
+      - "RootAtlas.Reduction.powTrace"
+    status: "PROVED"
+    route: "printed"
+    beyond: false
+    note: "Thm 10.5's paragraph, the power-trace recursion (10.5), B1-PUB.md l. 3363-3368, pdf p. 80; powTrace is (10.5) term for term (x0 = 2, x1 = s, k + 2 step), p_k(s) = x_k; the identity stated on SL(2, ℤ) with signs as printed, k : ℕ, the PSL reading (trace up to sign) following and not stated; the unit convention: PSL(2, ℤ) = mathlib's ProjectiveSpecialLinearGroup by QuotientGroup.mk and ConjClasses, a class's trace value the trace of a determinant-one lift up to sign; the criterion (10.6) is carried by no leg; statement text byte-equal to the spec's §5, no surface change"
+  - row: "L:RA-105b"
+    theorems:
+      - "RootAtlas.Reduction.ra_105b_finite"
+      - "RootAtlas.Reduction.ra_105b_count_two"
+      - "RootAtlas.Reduction.ra_105b_form_classes_finite"
+      - "RootAtlas.Reduction.ra_105b_total_finite"
+      - "RootAtlas.Reduction.ra_105b_le_total"
+    definitions:
+      - "RootAtlas.Reduction.classesOfTrace"
+      - "RootAtlas.Reduction.primitiveClassesOfTrace"
+      - "RootAtlas.Reduction.formEval"
+      - "RootAtlas.Reduction.formDisc"
+      - "RootAtlas.Reduction.FormEquiv"
+    status: "PROVED"
+    route: "printed"
+    beyond: false
+    note: "Thm 10.5 (finiteness under the primitivity filter), its italic statement, B1-PUB.md l. 3353-3358, pdf p. 79; classes of X(1) = mathlib's ConjClasses of PSL(2, ℤ) (ProjectiveSpecialLinearGroup, QuotientGroup.mk), a class at trace value t when a determinant-one lift has trace t or -t, every t : ℕ (0, 1, 2 inside), hyperbolic = 3 ≤ t; primitive written inline as the page's l. 3338 (no y ≠ x, k : ℕ, 2 ≤ k, y ^ k = x); the cited form-class finiteness is stated as ra_105b_form_classes_finite at discriminant t² - 4, t ≥ 3, forms of every content, proper SL(2, ℤ) equivalence, finiteness a conclusion through a finite set of representatives, never a hypothesis; statement text byte-equal to the spec's §5, no surface change"
+authors:
+  - "Andri Sigurgeirsson Vidalin"
+automation:
+  methods:
+    - "Claude models (Anthropic), as agents"
+statement_sha256_draft: "60d9f49500bc9e1f44e06c8993775cc13fe06455e0f7f353e58cd78ebb2e6522"
+statement_sha256: "60d9f49500bc9e1f44e06c8993775cc13fe06455e0f7f353e58cd78ebb2e6522"
+v2_signed: "2026-11-23T15:16:51Z"
+proofs_phase:
+  part: 1
+  closed: "2026-11-23T15:30:49Z"
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  solution_module: "RootAtlas.Reduction.Solution"
+  solution_sha256: "580cf26cdf5acfd5d99d294008dd69ca3db628393b9a1e9dbe3265fb89b72c91"
+  prelude_rule: "Solution imports Mathlib only"
+  comparator: "bash tools/comparator.sh RootAtlas/Reduction, 2026-11-23T15:30:04Z → 15:30:30Z, exit 0, Your solution is okay! (landrun: the macOS shim, not sandboxed)"
+  theorems_proved: 6
+  note: "All six theorems proved in part 1 of the plan (scratch/L-proofs/PLAN.md); parts 2-3 of the plan were not needed. Solution.lean imports Mathlib only; the six definitions restated byte-identically; t = 2 lemmas copied from RootAtlas/Parabolic/Solution.lean, each naming its source line. RA-105b's class finiteness goes through the fixed-point forms and their reduction, as the page does, with the cited form-class finiteness built in-unit (route printed)."

@@ -4,7 +4,7 @@
 - row: L:MS-09a (split from L:MS-09; sibling L:MS-09b, "is the fundamental automorph", OUT-OF-Q5 pending the wall). This sub-row keeps the ledger figure (E0, 0.1 pd).
 - unit: U8 (`ModularSurface/Now`)
 - paper: MS — *The Invariant Structure of the Modular Surface* (2026, revised October 2026)
-- pdf_sha256: `b4841489ec6bea619f8d5525ce4c788b86e0109e51d6e9d2cb252690f5b13af5` (served file `~/Claude/projects/qriemannian-site/public/pdfs/modular-surface-characterization.pdf`, re-hashed at the start of this seat)
+- pdf_sha256: `b4841489ec6bea619f8d5525ce4c788b86e0109e51d6e9d2cb252690f5b13af5` (served file `https://qriemannian.ai/pdfs/modular-surface-characterization.pdf`, re-hashed at the start of this seat)
 - locus: §2.2, display (2.8), served PDF p06 (printed folio 5). Re-key change class: UNCHANGED.
 - spec_clock: 2026-10-28T17:31:42Z
 

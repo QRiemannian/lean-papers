@@ -1,0 +1,51 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-076/impl-a && nice -n 10 /opt/homebrew/bin/python3 -I -B compute.py   # date -u: Mon Nov 23 10:38:10 UTC 2026
+RA-076 implementation A -- the threading traces 3 <= t <= 200 by search
+python 3.14.4
+
+  threading traces 3..200 (33): [3, 6, 7, 11, 15, 18, 27, 34, 38, 39, 43, 47, 51, 63, 66, 70, 83, 87, 99, 102, 111, 115, 119, 123, 146, 147, 151, 155, 162, 171, 183, 195, 198]
+  t - 2 a square (14): [3, 6, 11, 18, 27, 38, 51, 66, 83, 102, 123, 146, 171, 198]
+  t + 2 a square (4): [7, 34, 47, 119]
+  neither (15): [15, 39, 43, 63, 70, 87, 99, 111, 115, 147, 151, 155, 162, 183, 195]
+  cross-check: the search and the reduced-form cycles agree at all 198 traces (asserted)
+
+  number of threading traces, 3..200           printed 33                                 computed 33                                 REPRODUCES
+  t - 2 a square: count                        printed 14                                 computed 14                                 REPRODUCES
+  t - 2 a square: members (printed prefix)     printed [3, 6, 11, 18, 27, 38, 51]         computed [3, 6, 11, 18, 27, 38, 51]         REPRODUCES
+  t + 2 a square: count                        printed 4                                  computed 4                                  REPRODUCES
+  t + 2 a square: members                      printed [7, 34, 47, 119]                   computed [7, 34, 47, 119]                   REPRODUCES
+  neither: count                               printed 15                                 computed 15                                 REPRODUCES
+  neither: members (printed prefix)            printed [15, 39, 43, 63, 70, 87]           computed [15, 39, 43, 63, 70, 87]           REPRODUCES
+  'neither' is the largest of the three        printed True                               computed True                               REPRODUCES
+  the two families combined                    printed 18                                 computed 18                                 REPRODUCES
+  control 3..40: the threading set             printed [3, 6, 7, 11, 15, 18, 27, 34, 38, 39] computed [3, 6, 7, 11, 15, 18, 27, 34, 38, 39] REPRODUCES
+  3..40: the two families account for          printed (8, 10)                            computed (8, 10)                            REPRODUCES
+
+  re-run of the reused program thread.py (copied beside this file), its own output:
+    | 33 14 4 15
+    | A [3, 6, 11, 18, 27, 38, 51, 66, 83, 102, 123, 146, 171, 198]
+    | B [7, 34, 47, 119]
+    | C [15, 39, 43, 63, 70, 87, 99, 111, 115, 147, 151, 155, 162, 183, 195]
+    | 3..40: [3, 6, 7, 11, 15, 18, 27, 34, 38, 39]
+    | reciprocal but field unit norm +1 (or converse), t<=60: [15, 39, 43]
+    | 15 threads True N(eps_field) 1 kernel 221
+    | 39 threads True N(eps_field) 1 kernel 1517
+    | 43 threads True N(eps_field) 1 kernel 205
+    | u with t=u^2+2<=200 where (u+v sqrtD)/2 is not the fundamental unit:
+    |  u=1 t=3 D=5 (u,v)=(1,1) fundamental (u,v)=(1,1)
+    |  u=2 t=6 D=8 (u,v)=(2,1) fundamental (u,v)=(2,1)
+    |  u=3 t=11 D=13 (u,v)=(3,1) fundamental (u,v)=(3,1)
+    |  u=4 t=18 D=5 (u,v)=(4,2) fundamental (u,v)=(1,1)
+    |  u=5 t=27 D=29 (u,v)=(5,1) fundamental (u,v)=(5,1)
+    |  u=6 t=38 D=40 (u,v)=(6,1) fundamental (u,v)=(6,1)
+    |  u=7 t=51 D=53 (u,v)=(7,1) fundamental (u,v)=(7,1)
+    |  u=8 t=66 D=17 (u,v)=(8,2) fundamental (u,v)=(8,2)
+    |  u=9 t=83 D=85 (u,v)=(9,1) fundamental (u,v)=(9,1)
+    |  u=10 t=102 D=104 (u,v)=(10,1) fundamental (u,v)=(10,1)
+    |  u=11 t=123 D=5 (u,v)=(11,5) fundamental (u,v)=(1,1)
+    |  u=12 t=146 D=37 (u,v)=(12,2) fundamental (u,v)=(12,2)
+    |  u=13 t=171 D=173 (u,v)=(13,1) fundamental (u,v)=(13,1)
+    |  u=14 t=198 D=8 (u,v)=(14,5) fundamental (u,v)=(2,1)
+  thread.py's counts and lists equal this program's (asserted); its later lines are outside RA-076
+RA-076 impl-a: 11 values · 11 reproduce · 0 differ · 0 undetermined
+runtime: 0.047 s
+wall-clock seconds: 0.084

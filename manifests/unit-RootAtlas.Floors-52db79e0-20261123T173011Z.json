@@ -1,0 +1,1868 @@
+{
+  "clock": "2026-11-23T17:30:11Z",
+  "commit": "df60960",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_rev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "lake_build_seconds": 5.65,
+  "checks": [
+    {
+      "check": "lake_build",
+      "status": "PASS",
+      "detail": "exit 0 on 2 target(s) (the unit's modules by name) in 5.65s"
+    },
+    {
+      "check": "no_sorry_no_axiom",
+      "status": "PASS",
+      "detail": "2 .lean files scanned"
+    },
+    {
+      "check": "axioms",
+      "status": "PASS",
+      "detail": "1 Solution module(s), 212 theorem(s), all within {propext Classical.choice Quot.sound}"
+    },
+    {
+      "check": "comparator",
+      "status": "PASS",
+      "detail": "1 unit(s) okay (landrun: /Users/qriemannian/Claude/projects/comparator/scripts/fake-landrun.sh)"
+    },
+    {
+      "check": "challenge_digest",
+      "status": "PASS",
+      "detail": "1 Challenge.lean digest(s) equal the signed statement_sha256"
+    },
+    {
+      "check": "retired_names",
+      "status": "PASS",
+      "detail": "0 hits for the four retired names"
+    }
+  ],
+  "build_targets": [
+    {
+      "target": "RootAtlas.Floors.Challenge",
+      "exit": 0
+    },
+    {
+      "target": "RootAtlas.Floors.Solution",
+      "exit": 0
+    }
+  ],
+  "axioms": [
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_gamma0_dvd",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_wMat_det",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_floorN_sq_SL",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.IsLargerEigenvalue._proof_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_037_level_three",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_sqrt8",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_floorN_sq._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.IsLargerEigenvalue._proof_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_sqf._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_015a_first_rung",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_trace_of_order_two",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_015a_trace_set",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_n0_eq_one._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_flW_coe",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_T_pow",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_ne_one_of_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_S_mul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_037_level_two",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_sqrt2_bounds",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_sqrt2_lt_two",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_037_level_three._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_002a_two_cosets._simp_1_5",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_floorN22_larger",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_floorN_trace._simp_1_8",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_045_odd_prime",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_002a_two_cosets._simp_1_3",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.floorN.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_order_six",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_coset_rung._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_gamma0R_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_trace_smul_sub",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_hasEig_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_sqf_unique",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_036_two_progressions._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_002a_two_cosets._simp_1_8",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_035_hyperbolic_case",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_037_level_five._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_gamma0_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_mk_eq_one_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_two_ne_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_floorN_trace._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_sqrt_lt_two_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_order_four",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_isLarger_of",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_floorN_trace'",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_fund_8",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_S_mul._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_fund_of_check._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_fund_of_check._proof_1_3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_floorN22_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_fund_of_check._proof_1_12",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_pow_eq_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_sqrt5_bounds",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_fund_of_check._proof_1_10",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_fund_of_check._proof_1_9",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_S_inv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_parity._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_trace_w_mul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_conj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_002a_trace_grading",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_trace_w_gamma._simp_1_6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_tMin_le",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_trace_w_gamma._simp_1_4",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_floorN_det",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_trace_w_gamma._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_trace_w_gamma._simp_1_7",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_S_mul._simp_1_3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_coset_rung._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_coset_rung._simp_1_4",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_coset_rung._simp_1_7",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_coset_rung._simp_1_6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_hyp_iff._proof_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_arcosh_golden",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_arcosh_three",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_S_neg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_n0_eq_two._proof_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_log_golden",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_fund_5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_pow3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_flW_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_isLarger_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_flW_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_parity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_sqf5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_trace_mul_w",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_035_threshold",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_gamma0_zmod",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_log_silver",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_k_elliptic",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_fund_of_check",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_045_level_two",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_sq_sqrt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_020_factorisation._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_mem_gamma0R",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_058_doubling_law",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_trace_w_gamma._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_hyp_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_isLarger_unique",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_n0_eq_two",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_order_two",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_order_three",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_fund_of_check._proof_1_5",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_tMin_spec._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_gamma0_of_dvd",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_037_level_three._simp_1_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_trace_of_order_three",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_trace_map",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.IsUnitPair.eq_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_floorN_sq._simp_1_4",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_floorN_sq._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_fund_of_check._proof_1_11",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_052b_floor_systole",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_floorN_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_024_two_floor",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_floorN_sq._simp_1_6",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_hyp_iff._proof_1_2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_floorN_sq._simp_1_7",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_mk_map_order",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.realFixedPts._proof_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_trace_w_gamma",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_int_elliptic",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_036_two_progressions",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_066a_floor_systole",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_002a_two_cosets",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_fund_of_check._proof_1_6",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_parity._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_fund_of_check._proof_1_8",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_035_rungs",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_002a_two_cosets._simp_1_6",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_coset_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_002a_two_cosets._simp_1_7",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_S_zpow",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_002a_two_cosets._simp_1_4",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_002a_two_cosets._simp_1_2",
+      "axioms": []
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_coset_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_core",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_pos_of_fund",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_wcoset_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_floorN_trace._simp_1_6",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_floorN_trace._simp_1_7",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_035_order_level_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_floorN_trace._simp_1_4",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_floorN_trace._simp_1_2",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_trace_w_gamma._simp_1_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_020_factorisation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_k_elliptic._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_fund_of_check._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_coset_rung",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_eps_larger",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_floorN_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_floorN_sq._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_036_two_progressions._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_W_sq_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_int_elliptic._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.len._proof_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_n0_eq_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_S_ne_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_mk_pow",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_floorN_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_floorN_sq._simp_1_8",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_fund_of_check._proof_1_7",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_058_setup",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_coe_map",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_gamma0_five_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_pos_of_fund._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_wMat_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_020_fricke_square_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_coset_SL",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_sqf2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_S_mul._simp_1_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_n0_le",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_trace_w_gamma._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_coset_det",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_trace_set",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_floorN_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_sqf._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_floorN_trace._simp_1_5",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_gamma0_three_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.flW.congr_simp",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_fund_of_min",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_gamma0R_le",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_coset_rung._simp_1_3",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_pow_ne_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_arcosh_sqrt2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_sqf3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_trace_mul_self",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.realFixedPts.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_len_floorN22",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_systole",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_n0_spec",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_024_kernel_forty",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.wMat.eq_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_015a_second_rung",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_isLarger_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_fund_40",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_two_ne_zero._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_sqrt_lt_two_iff._proof_1_1",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_S_mul._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_scalar_of",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_map_mul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_037_level_five",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_cosets_SL",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_S_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_sqrt_pos",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_fund_of_check._proof_1_4",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_coset_rung._simp_1_1",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_035_order",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_sqf",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.ra_037_level_three._proof_1_3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_len_of",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "RootAtlas.Floors.Solution",
+      "theorem": "RootAtlas.Floors.fl_tMin_spec",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "challenge_digests": [
+    {
+      "unit": "./RootAtlas/Floors",
+      "sha256": "4e7c5e5ba8ca54736b529d6283d4132cac12c4126aa6cb70c0de6a2c503662d9",
+      "signed": "4e7c5e5ba8ca54736b529d6283d4132cac12c4126aa6cb70c0de6a2c503662d9"
+    }
+  ],
+  "file_hashes": {
+    "./RootAtlas/Floors/Challenge.lean": "4e7c5e5ba8ca54736b529d6283d4132cac12c4126aa6cb70c0de6a2c503662d9",
+    "./RootAtlas/Floors/Solution.lean": "52db79e06634fd601713a4a6ae39a5b100d317efe1591845e52bf9a18936a072",
+    "./RootAtlas/Floors/comparator.json": "f3e701446b79516228bf2ed6d3df8cd316f4b622f315123abf77300c59cfec38",
+    "./RootAtlas/Floors/formalization.yaml": "9ad80a3b007d9e1017d1caebf35547b1d50bb7ff40cb1c90af4fcb1f5a148d8d"
+  },
+  "verdict": "PASS",
+  "mode": "unit",
+  "unit": "RootAtlas/Floors",
+  "arms": "lake_build no_sorry_no_axiom axioms comparator challenge_digest retired_names (lake build: the unit's Challenge and Solution modules by name)"
+}

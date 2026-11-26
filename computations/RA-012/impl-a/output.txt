@@ -1,0 +1,145 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-012/impl-a && nice -n 10 /opt/homebrew/bin/python3 -I -B compute.py   # date -u: Mon Nov 23 10:38:09 UTC 2026
+RA-012 implementation A -- Table 2.2 and (2.13) by reduced-form cycles (exact integers)
+python 3.14.4
+
+t = 0
+  t=0 D                              printed -4                     computed -4                     REPRODUCES
+  t=0 D0                             printed -4                     computed -4                     REPRODUCES
+  t=0 f                              printed 1                      computed 1                      REPRODUCES
+  t=0 field Q(sqrt d), d             printed -1                     computed -1                     REPRODUCES
+  t=0 h+(D) [pos. definite]          printed 1                      computed 1                      REPRODUCES
+  t=0 oriented [pos. definite]       printed 1                      computed 1                      REPRODUCES
+  t=0 eps (unit group)               printed finite                 computed finite                 REPRODUCES
+      automorphs x^2 - (-4) y^2 = 4: 4 solutions -> unit group of order 4
+  t=0 S-rec                          printed no                     computed no                     REPRODUCES
+t = 1
+  t=1 D                              printed -3                     computed -3                     REPRODUCES
+  t=1 D0                             printed -3                     computed -3                     REPRODUCES
+  t=1 f                              printed 1                      computed 1                      REPRODUCES
+  t=1 field Q(sqrt d), d             printed -3                     computed -3                     REPRODUCES
+  t=1 h+(D) [pos. definite]          printed 1                      computed 1                      REPRODUCES
+  t=1 oriented [pos. definite]       printed 1                      computed 1                      REPRODUCES
+  t=1 eps (unit group)               printed finite                 computed finite                 REPRODUCES
+      automorphs x^2 - (-3) y^2 = 4: 6 solutions -> unit group of order 6
+  t=1 S-rec                          printed no                     computed no                     REPRODUCES
+t = 2
+  t=2 D                              printed 0                      computed 0                      REPRODUCES
+  t=2 oriented                       printed inf                    computed >=50 exhibited         NOT DETERMINED (an infinite count is argued, not enumerated: T^n <-> (0,0,-n), content n, n = 1..50 pairwise distinct classes)
+t = 3
+  t=3 D                              printed 5                      computed 5                      REPRODUCES
+  t=3 D0                             printed 5                      computed 5                      REPRODUCES
+  t=3 f                              printed 1                      computed 1                      REPRODUCES
+  t=3 field Q(sqrt d), d             printed 5                      computed 5                      REPRODUCES
+  t=3 h+(D)                          printed 1                      computed 1                      REPRODUCES
+  t=3 oriented                       printed 1                      computed 1                      REPRODUCES
+  t=3 eps (u,v)                      printed (1, 1)                 computed (1, 1)                 REPRODUCES
+  t=3 N(eps)                         printed -1                     computed -1                     REPRODUCES
+  t=3 S-rec                          printed yes                    computed yes                    REPRODUCES
+t = 4
+  t=4 D                              printed 12                     computed 12                     REPRODUCES
+  t=4 D0                             printed 12                     computed 12                     REPRODUCES
+  t=4 f                              printed 1                      computed 1                      REPRODUCES
+  t=4 field Q(sqrt d), d             printed 3                      computed 3                      REPRODUCES
+  t=4 h+(D)                          printed 2                      computed 2                      REPRODUCES
+  t=4 oriented                       printed 2                      computed 2                      REPRODUCES
+  t=4 eps (u,v)                      printed (4, 1)                 computed (4, 1)                 REPRODUCES
+  t=4 N(eps)                         printed 1                      computed 1                      REPRODUCES
+  t=4 S-rec                          printed no                     computed no                     REPRODUCES
+t = 5
+  t=5 D                              printed 21                     computed 21                     REPRODUCES
+  t=5 D0                             printed 21                     computed 21                     REPRODUCES
+  t=5 f                              printed 1                      computed 1                      REPRODUCES
+  t=5 field Q(sqrt d), d             printed 21                     computed 21                     REPRODUCES
+  t=5 h+(D)                          printed 2                      computed 2                      REPRODUCES
+  t=5 oriented                       printed 2                      computed 2                      REPRODUCES
+  t=5 eps (u,v)                      printed (5, 1)                 computed (5, 1)                 REPRODUCES
+  t=5 N(eps)                         printed 1                      computed 1                      REPRODUCES
+  t=5 S-rec                          printed no                     computed no                     REPRODUCES
+t = 6
+  t=6 D                              printed 32                     computed 32                     REPRODUCES
+  t=6 D0                             printed 8                      computed 8                      REPRODUCES
+  t=6 f                              printed 2                      computed 2                      REPRODUCES
+  t=6 field Q(sqrt d), d             printed 2                      computed 2                      REPRODUCES
+  t=6 h+(D)                          printed 2                      computed 2                      REPRODUCES
+  t=6 oriented                       printed 3                      computed 3                      REPRODUCES
+  t=6 eps (u,v)                      printed (2, 1)                 computed (2, 1)                 REPRODUCES
+  t=6 N(eps)                         printed -1                     computed -1                     REPRODUCES
+  t=6 S-rec                          printed yes                    computed yes                    REPRODUCES
+t = 7
+  t=7 D                              printed 45                     computed 45                     REPRODUCES
+  t=7 D0                             printed 5                      computed 5                      REPRODUCES
+  t=7 f                              printed 3                      computed 3                      REPRODUCES
+  t=7 field Q(sqrt d), d             printed 5                      computed 5                      REPRODUCES
+  t=7 h+(D)                          printed 2                      computed 2                      REPRODUCES
+  t=7 oriented                       printed 3                      computed 3                      REPRODUCES
+  t=7 eps (u,v)                      printed (1, 1)                 computed (1, 1)                 REPRODUCES
+  t=7 N(eps)                         printed -1                     computed -1                     REPRODUCES
+  t=7 S-rec                          printed yes                    computed yes                    REPRODUCES
+t = 8
+  t=8 D                              printed 60                     computed 60                     REPRODUCES
+  t=8 D0                             printed 60                     computed 60                     REPRODUCES
+  t=8 f                              printed 1                      computed 1                      REPRODUCES
+  t=8 field Q(sqrt d), d             printed 15                     computed 15                     REPRODUCES
+  t=8 h+(D)                          printed 4                      computed 4                      REPRODUCES
+  t=8 oriented                       printed 4                      computed 4                      REPRODUCES
+  t=8 eps (u,v)                      printed (8, 1)                 computed (8, 1)                 REPRODUCES
+  t=8 N(eps)                         printed 1                      computed 1                      REPRODUCES
+  t=8 S-rec                          printed no                     computed no                     REPRODUCES
+t = 9
+  t=9 D                              printed 77                     computed 77                     REPRODUCES
+  t=9 D0                             printed 77                     computed 77                     REPRODUCES
+  t=9 f                              printed 1                      computed 1                      REPRODUCES
+  t=9 field Q(sqrt d), d             printed 77                     computed 77                     REPRODUCES
+  t=9 h+(D)                          printed 2                      computed 2                      REPRODUCES
+  t=9 oriented                       printed 2                      computed 2                      REPRODUCES
+  t=9 eps (u,v)                      printed (9, 1)                 computed (9, 1)                 REPRODUCES
+  t=9 N(eps)                         printed 1                      computed 1                      REPRODUCES
+  t=9 S-rec                          printed no                     computed no                     REPRODUCES
+t = 10
+  t=10 D                             printed 96                     computed 96                     REPRODUCES
+  t=10 D0                            printed 24                     computed 24                     REPRODUCES
+  t=10 f                             printed 2                      computed 2                      REPRODUCES
+  t=10 field Q(sqrt d), d            printed 6                      computed 6                      REPRODUCES
+  t=10 h+(D)                         printed 4                      computed 4                      REPRODUCES
+  t=10 oriented                      printed 6                      computed 6                      REPRODUCES
+  t=10 eps (u,v)                     printed (10, 2)                computed (10, 2)                REPRODUCES
+  t=10 N(eps)                        printed 1                      computed 1                      REPRODUCES
+  t=10 S-rec                         printed no                     computed no                     REPRODUCES
+t = 11
+  t=11 D                             printed 117                    computed 117                    REPRODUCES
+  t=11 D0                            printed 13                     computed 13                     REPRODUCES
+  t=11 f                             printed 3                      computed 3                      REPRODUCES
+  t=11 field Q(sqrt d), d            printed 13                     computed 13                     REPRODUCES
+  t=11 h+(D)                         printed 2                      computed 2                      REPRODUCES
+  t=11 oriented                      printed 3                      computed 3                      REPRODUCES
+  t=11 eps (u,v)                     printed (3, 1)                 computed (3, 1)                 REPRODUCES
+  t=11 N(eps)                        printed -1                     computed -1                     REPRODUCES
+  t=11 S-rec                         printed yes                    computed yes                    REPRODUCES
+t = 12
+  t=12 D                             printed 140                    computed 140                    REPRODUCES
+  t=12 D0                            printed 140                    computed 140                    REPRODUCES
+  t=12 f                             printed 1                      computed 1                      REPRODUCES
+  t=12 field Q(sqrt d), d            printed 35                     computed 35                     REPRODUCES
+  t=12 h+(D)                         printed 4                      computed 4                      REPRODUCES
+  t=12 oriented                      printed 4                      computed 4                      REPRODUCES
+  t=12 eps (u,v)                     printed (12, 1)                computed (12, 1)                REPRODUCES
+  t=12 N(eps)                        printed 1                      computed 1                      REPRODUCES
+  t=12 S-rec                         printed no                     computed no                     REPRODUCES
+
+(2.13) the symmetric representatives
+  t=3: M=((1, 1), (1, 2))  symmetric=True det=1 tr=3 form=(1, 1, -1) class id 0 reciprocal classes [0]
+  (2.13) at t=3                      printed symmetric, det 1, tr t computed symmetric, det 1, tr t REPRODUCES
+  t=6: M=((1, 2), (2, 5))  symmetric=True det=1 tr=6 form=(2, 4, -2) class id 1 reciprocal classes [1]
+  (2.13) at t=6                      printed symmetric, det 1, tr t computed symmetric, det 1, tr t REPRODUCES
+  t=7: M=((2, 3), (3, 5))  symmetric=True det=1 tr=7 form=(3, 3, -3) class id 1 reciprocal classes [1]
+  (2.13) at t=7                      printed symmetric, det 1, tr t computed symmetric, det 1, tr t REPRODUCES
+  t=11: M=((1, 3), (3, 10))  symmetric=True det=1 tr=11 form=(3, 9, -3) class id 1 reciprocal classes [1]
+  (2.13) at t=11                     printed symmetric, det 1, tr t computed symmetric, det 1, tr t REPRODUCES
+
+  hyperbolic rows (l. 480)           printed 10                     computed 10                     REPRODUCES
+  '32 checks, 32 pass, 0 fail' (l. 481) printed 32/32/0                computed -                      NOT DETERMINED (a record of the original instrument's checks, not a quantity of the table)
+
+internal cross-checks: matrix<->form conjugation equivariance 210 checks asserted; eps by principal cycle == eps by continued fraction at all 10 hyperbolic rows; Thm 7.1 (ii) == (iii) at all 10 hyperbolic rows
+RA-012 impl-a: 114 values · 112 reproduce · 0 differ · 2 undetermined
+runtime: 0.001 s
+wall-clock seconds: 0.038

@@ -2,7 +2,7 @@
 
 - seat: M (statement author), FAN-OUT-PLAN-v1 §4 step 2; brief `Orchestrator/Chat-Design/cc-handoff/projects/reputation-play/lean-scoping/seats/M-U6-2026-10-28.md`
 - authority: RZ served PDF, sha256 `2d5287e7bd039434cfa14324ddb329b745f45aa9649f278fd53252d70f533e54` (digest re-checked with `shasum -a 256` at the seat's opening, 17:13:52Z); loci read by `pdftotext -layout` at PDF pages p26 (§10.2, (10.1); §10.3, Proposition 10.1) and p27 (§10.3 continuation) — the re-keyed pages, confirmed against the served text
-- mathlib pin: `db584cd6d46c92f209a44c0f1c829460d327499d` (lake-manifest `rev`); every name below found by `/usr/bin/grep -rn` under `~/Claude/projects/lean-papers/.lake/packages/mathlib/Mathlib/` (abbrevs and instances included)
+- mathlib pin: `db584cd6d46c92f209a44c0f1c829460d327499d` (lake-manifest `rev`); every name below found by `/usr/bin/grep -rn` under `<repo>/.lake/packages/mathlib/Mathlib/` (abbrevs and instances included)
 - seat opened 2026-10-28T17:13:52Z; first artefact (`RZ-65.md`) 17:19:35Z; summary clock 2026-10-28T17:25:23Z
 - no git, no web, no Lean compiled, nothing under the lab's non-public research trees read
 

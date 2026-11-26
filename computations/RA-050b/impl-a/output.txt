@@ -1,0 +1,57 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-050b/impl-a && nice -n 10 /usr/bin/time -l /opt/homebrew/bin/python3 -I -B compute.py > output.txt (time report: seats/c3a/RA-050b.time) · date -u: Mon Nov 23 10:40:09 UTC 2026
+RA-050b implementation A -- method 1 (the pair's first implementation, re-run)
+python 3.14.4
+
+[1] reused programs, digests asserted equal to the pair's pinned code
+  pair/zphi.py        ded2f4604e62516af5d100ec125270f13e2eb1c93c5f294e5330d063e0d1d906 == pinned
+  pair/census.py      02372dc6639460c0fd05bc3b4fd5d4497ecb7431eca31289568b7fa49bd31ff9 == pinned
+  pair/crosscheck.py  3217d31161777ea12aa84bda752299e51b843ff541f308ef37a3275f0153abed == pinned
+
+[2] re-running the pair's programs (outputs in ./run/)
+  census.py      exit 0, 9.2 s
+  crosscheck.py  exit 0, 29.2 s
+
+[3] third pass: pure-Python enumeration k <= 9 (pair/zphi.py), the trace set itself
+  sequences enumerated: 349524
+  distinct traces k<=9, sign-distinguished: without rotation traces 6136, with 6141
+
+[4] internal cross-checks (three engines)
+  k= 1  census n=2       crosscheck n=2       digests equal  (+ this file's pass)
+  k= 2  census n=6       crosscheck n=6       digests equal  (+ this file's pass)
+  k= 3  census n=10      crosscheck n=10      digests equal  (+ this file's pass)
+  k= 4  census n=30      crosscheck n=30      digests equal  (+ this file's pass)
+  k= 5  census n=59      crosscheck n=59      digests equal  (+ this file's pass)
+  k= 6  census n=195     crosscheck n=195     digests equal  (+ this file's pass)
+  k= 7  census n=460     crosscheck n=460     digests equal  (+ this file's pass)
+  k= 8  census n=1617    crosscheck n=1617    digests equal  (+ this file's pass)
+  k= 9  census n=4156    crosscheck n=4156    digests equal  (+ this file's pass)
+  k=10  census n=14636   crosscheck n=14636   digests equal
+  k=11  census n=39622   crosscheck n=39622   digests equal
+  k=12  census n=139269  crosscheck n=139269  digests equal
+  census.py's own controls: C-i det=1 on 22369620 products: True; reference DFS k<=9 elementwise: True
+
+[4b] the ball -- definition pinned by the orchestrator after the fact (ADDENDUM-c3a-ball.md), not by the page:
+     the distinct elements of PSL(2, .) (matrices up to sign) given by words of length <= L in S, T, T^-1;
+     traces counted up to sign. Breadth-first by word length, exact (pair/zphi.py), det asserted on every product.
+  q=5: n : cumulative elements (incl. identity) / cumulative traces up to sign
+   0:1/1  1:4/2  2:10/3  3:22/4  4:46/7  5:92/9  6:180/14  7:350/18  8:678/30  9:1310/43  10:2528/67  11:4876/100  12:9402/160  13:18126/245  14:34942/408
+  q=5, L=14: 34942 elements (34941 without the identity), 408 traces up to sign, trace +-sqrt5 present: False (0.1 s)
+  q=4 (the same reading; Prop 7.9 / Thm 8.2 print 6,268 at L <= 12 and 21,214 at L <= 14):
+   0:1  1:4  2:10  3:22  4:44  5:84  6:158  7:294  8:544  9:1004  10:1850  11:3406  12:6268  13:11532  14:21214  (0.1 s)
+
+[5] the printed values beside the computed ones
+  Cor 5.6 Verif: distinct trace values, k<=9 (signed, +5 rot)    printed: 6,141                  computed: 6,141                  REPRODUCES  -- CA-12 applied in this edition
+  Cor 5.6 Verif: sqrt5 = -1+2phi occurs (either sign), k<=9      printed: no                     computed: no                     REPRODUCES
+  Cor 5.6 Verif: 3 occurs (either sign), k<=9                    printed: no                     computed: no                     REPRODUCES
+  Cor 5.6 Verif: 2+phi occurs (either sign), k<=9                printed: no                     computed: no                     REPRODUCES
+  ball: elements, length <= 14 in {S,T,T^-1} (pinned def.)       printed: 34,942                 computed: 34,942                 REPRODUCES  -- PSL elements incl. the identity; definition pinned by the orchestrator, not the page
+  ball: distinct traces (up to sign, pinned def.)                printed: 408                    computed: 408                    REPRODUCES
+  ball: an element of trace sqrt5 (either sign)                  printed: none                   computed: none                   REPRODUCES
+  (q=4 check, no verdict counted: 6,268 elements at L <= 12 against the printed 6,268; 21,214 at L <= 14 against 21,214)
+  Rem 5.7: integer traces, k<=12 (with rot, as Rem 5.7)          printed: {0, +-2}               computed: {-2, 0, 2}             REPRODUCES  -- word traces alone: {-2, 2}; 0 is S's (W-F5a)
+  Rem 5.7: words visited, k<=12                                  printed: 22,369,620             computed: 22,369,620             REPRODUCES
+  Rem 5.7: distinct traces, k<=12 (signed, +5 rot)               printed: 182,474                computed: 182,474                REPRODUCES  -- without rot 182,469
+  (census.py's C-iii over all k<=12: sqrt5 present False, 3 present False, count 2<|t|<2phi = 0)
+
+RA-050b impl-a: 10 values · 10 reproduce · 0 differ · 0 undetermined
+wall-clock seconds: 39.1

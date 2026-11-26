@@ -1,0 +1,52 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-107/impl-a && nice -n 10 /usr/bin/time -l /opt/homebrew/bin/python3 -I -B compute.py > output.txt (time report: seats/c3a/RA-107.time) · date -u: Mon Nov 23 10:29:49 UTC 2026
+RA-107 implementation A -- method 1 (depth 12, the pair's first implementation, re-run)
+python 3.14.4, mpmath dps 40 (decimals only)
+
+[1] reused files, digests
+  pair/zphi.py       ded2f4604e62516af5d100ec125270f13e2eb1c93c5f294e5330d063e0d1d906 == source
+  pair/census.py     02372dc6639460c0fd05bc3b4fd5d4497ecb7431eca31289568b7fa49bd31ff9 == source
+  cw/census.py       278a3df45cd7b2e39b8085a370db7512578c366fe75902f7544c6b3c7f8175f4 == source
+  cw/run_census.py   56447f27e82b4fcd5afa0f08c5eb04e0939ef3033f70bf1584018786b8adeeea == source
+  cw/extra.py        8a3990e1f515876689eee7f0b33591d74c4679f9ddf3895cd852641917cdfce7 == source
+
+[2] re-running pair/census.py to k = 12 (outputs in ./run/)
+  census.py exit 0, 9.5 s
+
+[3.10] depth <= 10: 19685 distinct non-integer values, 6817 distinct y
+  minimal distance to Z (exact, (A + B sqrt5)/2): [15127, -6765] = 6.610696e-05
+  values at that distance (from the ten nearest, ranked exactly):
+    4179 + 6765 phi      = 15124.999933893038648  nearest integer 15125  first at k=10  witness [1, 2, 2, 2, 2, 3, 3, 4, 2, 2] (trace recomputed: equal)
+    4183 + 6765 phi      = 15128.999933893038648  nearest integer 15129  first at k=10  witness [1, 2, 2, 2, 2, 3, 3, 4, 3, 3] (trace recomputed: equal)
+  ten nearest distinct |y|: [6765, 4181, 2584, 9349, 1597, 987, 9959, 3571, -610, 6155] ; all Fibonacci: False
+
+[3.12] depth <= 12: 182467 distinct non-integer values, 49993 distinct y
+  minimal distance to Z (exact, (A + B sqrt5)/2): [271443, -121393] = 3.684021e-06
+  values at that distance (from the ten nearest, ranked exactly):
+    75023 + 121393 phi   = 271440.99999631598531  nearest integer 271441  first at k=12  witness [1, 3, 2, 2, 3, 2, 2, 2, 3, 3, 2, 3] (trace recomputed: equal)
+    75027 + 121393 phi   = 271444.99999631598531  nearest integer 271445  first at k=12  witness [1, 3, 2, 2, 3, 3, 3, 2, 3, 3, 2, 3] (trace recomputed: equal)
+  ten nearest distinct |y|: [121393, 75025, 46368, 28657, 17711, 185472, -10946, 39603, 6765, 53133] ; all Fibonacci: False
+
+[4] internal cross-check: cw/extra.py re-run (numpy meet-in-the-middle engine, float distances)
+  exit 0, 0.6 s; its record lines:
+    | depth<=9 record: 609 + 987 phi  dist 0.0004531 (first at depth 8)
+    | depth<=10 record: 4179 + 6765 phi  dist 6.611e-05 (first at depth 10)
+    | depth<=11 record: -6766 + -10946 phi  dist 4.086e-05 (first at depth 11)
+    | depth<=12 record: 75023 + 121393 phi  dist 3.684e-06 (first at depth 12)
+  depth<=10: extra.py's record has y = 6765 ; the census's tied values have y in [6765] : agree
+  depth<=12: extra.py's record has y = 121393 ; the census's tied values have y in [121393] : agree
+
+[5] the printed values beside the computed ones
+  depth 12: 75023 + 121393 phi is a nearest non-integer trace printed: yes                  computed: yes                            REPRODUCES
+  depth 12: its decimal (rounded to the printed 7 places) printed: 271440.9999963...    computed: 271440.9999963                 REPRODUCES
+  depth 12: its phi-coefficient is F_26                  printed: F_26 = 121393        computed: F_26                           REPRODUCES
+  depth 12: number of realized traces at that distance   printed: one ('the ... nearest') computed: 2: 75023+121393phi, 75027+121393phi DIFFERS  -- W-F8 (CC-A1 §3) names the tie
+  depth 10: 4179 + 6765 phi is a nearest non-integer trace printed: yes                  computed: yes                            REPRODUCES
+  depth 10: its decimal (rounded to the printed 6 places) printed: 15124.999934...      computed: 15124.999934                   REPRODUCES  -- the printed last digit is rounded, not truncated (truncated: 15124.999933)
+  depth 10: its phi-coefficient is F_20                  printed: F_20 = 6765          computed: F_20                           REPRODUCES
+  depth 10: number of realized traces at that distance   printed: one ('the ... nearest') computed: 2: 4179+6765phi, 4183+6765phi  DIFFERS  -- W-F8 (CC-A1 §3) names the tie
+  ten nearest values at depth 12 -> (n - x)/y = F_(j+1)/F_j: 75023+121393phi: y=F_26, n-x=196418; 75027+121393phi: y=F_26, n-x=196418; 46371+75025phi: y=F_25, n-x=121393; 28658+46368phi: y=F_24, n-x=75025; 17708+28657phi: y=F_23, n-x=46368; 17711+28657phi: y=F_23, n-x=46368; 17712+28657phi: y=F_23, n-x=46368; 10944+17711phi: y=F_22, n-x=28657; 10945+17711phi: y=F_22, n-x=28657; 10948+17711phi: y=F_22, n-x=28657
+  ten nearest DISTINCT y at depth 12: [121393, 75025, 46368, 28657, 17711, 185472, -10946, 39603, 6765, 53133] -> Fibonacci: 7 of 10 (non-Fibonacci: [185472, 39603, 53133])
+  depth 12: the near misses are convergents of phi       printed: generally            computed: 10/10 nearest values; distinct y 7/10 REPRODUCES  -- 'generally' is not a count: read as the ten nearest values (all) and a majority of the ten nearest distinct y
+
+RA-107 impl-a: 9 values · 7 reproduce · 2 differ · 0 undetermined
+wall-clock seconds: 10.2

@@ -81,6 +81,6 @@ Written by V₁ (the orchestrator commits; V₁ ran no git):
 - `V1:` lines appended to `specs/RZ-N1.md`, `RZ-N2a.md`, `RZ-N2b.md`, `RZ-N3.md`, `RZ-N4b.md`, `MS-N2a.md`, `MS-N3.md`, `MS-N5a.md`
 - `## V₁ read` appended to `specs/_NEW-ROWS-2026-10-28.md`
 
-Scratch: `/private/tmp/claude-501/-Users-qriemannian-Claude-projects-Orchestrator/1cbfdf96-4d96-4fe9-8752-12649b31135b/scratchpad/v1-new/`. It holds the page dumps and `scripts/` (`num1.py`, `mayer_taylor.py`, `selberg_classes.py`, `nodes.py`, and the drifting collocation `mayer.py`, kept as a negative). Seat C may want `scripts/mayer_taylor.py` for RZ-N6; no other stage needs the scratch.
+Scratch: `<scratchpad>/v1-new/`. It holds the page dumps and `scripts/` (`num1.py`, `mayer_taylor.py`, `selberg_classes.py`, `nodes.py`, and the drifting collocation `mayer.py`, kept as a negative). Seat C may want `scripts/mayer_taylor.py` for RZ-N6; no other stage needs the scratch.
 
 *Two hands on every new sentence: one wrote the theorem, one read the page against it. Let's cook.*

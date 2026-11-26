@@ -1,0 +1,62 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-050b/impl-b && nice -n 10 /opt/homebrew/bin/python3 -I -B compute.py · date -u: 2026-11-23T10:29:08Z
+RA-050b implementation B  (exact Z[phi] arithmetic; instrument = No1-G5 phase-0 impl-b)
+python 3.14.4
+
+census k <= 12: 22369620 sequences, det == 1 asserted at every node, 25.7 s
+rotation traces (exact, of S and R^a, a=1..4): ['-1+1φ', '-1φ', '0', '1-1φ', '1φ']
+cross-check A: generic-mmul letter path over 5460 sequences (k <= 6) == census set at k <= 6: PASS
+
+== Cor 5.6 Verification (l. 1625-1628), cumulative syllable count k <= 9 ==
+  [REPRODUCES] distinct realized trace values, k <= 9, sign-distinguished, with the 5 rotation traces
+      printed:  6,141
+      computed: 6141  (= 6136 word traces + 5 rotation traces)
+  [REPRODUCES] sqrt5 (= -1 + 2 phi) occurs (either sign)
+      printed:  no
+      computed: no
+  [REPRODUCES] 3 occurs (either sign)
+      printed:  no
+      computed: no
+  [REPRODUCES] 2 + phi occurs in that sample (either sign)
+      printed:  no (failed to occur)
+      computed: no
+  [REPRODUCES] decimal of 2 + phi (rule: rounded to the printed 12 decimals)
+      printed:  3.618033988750...
+      computed: 3.61803398874989484820  -> rounded to 12 decimals 3.618033988750
+  [REPRODUCES] 2 + phi lies above 2 phi (exact sign of 2 - phi)
+      printed:  above
+      computed: above
+  cross-check B (floats, declared): no k <= 9 trace within 1e-9 of |sqrt5|, |3|, |2+phi|: PASS
+
+== the ball (l. 1629-1631) ==
+  reading (pinned from l. 1630 'syllable length <= 14 in {S, T, T^-1}'): the distinct elements of
+  PSL(2, Z[phi]) (matrices up to sign) at word length <= 14 in the letters S, T, T^-1,
+  grown breadth-first from I; traces counted up to sign (the trace of a PSL element).
+  cumulative ball sizes, word length 0..14: [1, 4, 10, 22, 46, 92, 180, 350, 678, 1310, 2528, 4876, 9402, 18126, 34942]
+  [REPRODUCES] ball size (distinct PSL elements, word length <= 14 in S, T, T^-1)
+      printed:  34,942
+      computed: 34942
+  [REPRODUCES] distinct traces in the ball (up to sign)
+      printed:  408
+      computed: 408
+  [REPRODUCES] an element of trace sqrt5 in the ball
+      printed:  none returned
+      computed: none
+
+== Remark 5.7 (l. 1633-1637), cumulative syllable count k <= 12 ==
+  [REPRODUCES] words visited (all sequences, k = 1..12)
+      printed:  22,369,620
+      computed: 22369620 (closed form sum 4^k = 22369620)
+  [REPRODUCES] distinct traces, k <= 12 (sign-distinguished, with the 5 rotation traces, as at l. 1626)
+      printed:  182,474
+      computed: 182474  (= 182469 word traces + 5 rotation traces)
+  [REPRODUCES] realized integer traces, k <= 12 (rotation traces included)
+      printed:  {0, +-2}
+      computed: {-2, 0, 2}
+      (word traces alone: [-2, 2]; 0 is the trace of S; every sequence of the census is a cyclically
+       reduced word and all rotations of each class are visited, so the census covers every
+       conjugacy class of syllable length <= 12)
+
+RA-050b impl-b: 12 values · 12 reproduce · 0 differ · 0 undetermined
+runtime (in-program): 26.0 s
+# exit status: 0
+# wall-clock seconds: 26.1

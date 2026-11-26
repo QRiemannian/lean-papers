@@ -1,0 +1,107 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-078b/impl-b && nice -n 10 /opt/homebrew/bin/python3 -I -B compute.py   # date -u: Mon Nov 23 12:35:02 UTC 2026
+RA-078b implementation B -- Proposition 7.8(b)'s scan, 3 <= t <= 60, by reduction theory and continued fractions
+python 3.14.4
+
+   t    t^2-4    f    d  classes recipcls recip  r2(n) crit  per(w_d) eps=(x+y sqrt d)/2  N  per(sqrt d) negPell  order-unit N
+    3       5    1     5      1       1   True      8  True      1   (1, 1)               -1       1      True    (1, 1)      -1
+    4      12    2     3      2       0   False     0  False     2   (4, 2)               +1       2      False   (4, 1)      +1
+    5      21    1    21      2       0   False     0  False     2   (5, 1)               +1       6      False   (5, 1)      +1
+    6      32    4     2      3       1   True      4  True      1   (2, 2)               -1       1      True    (6, 1)      +1
+    7      45    3     5      3       1   True      8  True      1   (1, 1)               -1       1      True    (7, 1)      +1
+    8      60    2    15      4       0   False     0  False     2   (8, 2)               +1       2      False   (8, 1)      +1
+    9      77    1    77      2       0   False     0  False     2   (9, 1)               +1       6      False   (9, 1)      +1
+   10      96    4     6      6       0   False     0  False     2   (10, 4)              +1       2      False   (10, 1)     +1
+   11     117    3    13      3       1   True      8  True      1   (3, 1)               -1       5      True    (11, 1)     +1
+   12     140    2    35      4       0   False     0  False     2   (12, 2)              +1       2      False   (12, 1)     +1
+   13     165    1   165      4       0   False     0  False     2   (13, 1)              +1       6      False   (13, 1)     +1
+   14     192    8     3      8       0   False     0  False     2   (4, 2)               +1       2      False   (14, 1)     +1
+   15     221    1   221      4       2   True     16  True      2   (15, 1)              +1       6      False   (15, 1)     +1
+   16     252    6     7      6       0   False     0  False     4   (16, 6)              +1       4      False   (16, 1)     +1
+   17     285    1   285      4       0   False     0  False     2   (17, 1)              +1       6      False   (17, 1)     +1
+   18     320    8     5      8       2   True      8  True      1   (1, 1)               -1       1      True    (18, 1)     +1
+   19     357    1   357      4       0   False     0  False     2   (19, 1)              +1       6      False   (19, 1)     +1
+   20     396    6    11     10       0   False     0  False     2   (20, 6)              +1       2      False   (20, 1)     +1
+   21     437    1   437      2       0   False     0  False     2   (21, 1)              +1       6      False   (21, 1)     +1
+   22     480    4    30     12       0   False     0  False     2   (22, 4)              +1       2      False   (22, 1)     +1
+   23     525    5    21      6       0   False     0  False     2   (5, 1)               +1       6      False   (23, 1)     +1
+   24     572    2   143      4       0   False     0  False     2   (24, 2)              +1       2      False   (24, 1)     +1
+   25     621    3    69      8       0   False     0  False     4   (25, 3)              +1       8      False   (25, 1)     +1
+   26     672    4    42     12       0   False     0  False     2   (26, 4)              +1       2      False   (26, 1)     +1
+   27     725    5    29      5       3   True     24  True      1   (5, 1)               -1       5      True    (27, 1)     +1
+   28     780    2   195      8       0   False     0  False     2   (28, 2)              +1       2      False   (28, 1)     +1
+   29     837    3    93      8       0   False     0  False     2   (29, 3)              +1      10      False   (29, 1)     +1
+   30     896    8    14     14       0   False     0  False     4   (30, 8)              +1       4      False   (30, 1)     +1
+   31     957    1   957      4       0   False     0  False     2   (31, 1)              +1       6      False   (31, 1)     +1
+   32    1020    2   255      8       0   False     0  False     2   (32, 2)              +1       2      False   (32, 1)     +1
+   33    1085    1  1085      4       0   False     0  False     2   (33, 1)              +1       6      False   (33, 1)     +1
+   34    1152   24     2     19       1   True      4  True      1   (2, 2)               -1       1      True    (34, 1)     +1
+   35    1221    1  1221      8       0   False     0  False     2   (35, 1)              +1       6      False   (35, 1)     +1
+   36    1292    2   323      8       0   False     0  False     2   (36, 2)              +1       2      False   (36, 1)     +1
+   37    1365    1  1365      8       0   False     0  False     2   (37, 1)              +1       6      False   (37, 1)     +1
+   38    1440   12    10     18       2   True      8  True      1   (6, 2)               -1       1      True    (38, 1)     +1
+   39    1517    1  1517      4       2   True     16  True      2   (39, 1)              +1       6      False   (39, 1)     +1
+   40    1596    2   399     16       0   False     0  False     2   (40, 2)              +1       2      False   (40, 1)     +1
+   41    1677    1  1677      8       0   False     0  False     2   (41, 1)              +1       6      False   (41, 1)     +1
+   42    1760    4   110     12       0   False     0  False     2   (42, 4)              +1       2      False   (42, 1)     +1
+   43    1845    3   205     12       2   True     16  True      4   (43, 3)              +1       8      False   (43, 1)     +1
+   44    1932    2   483      8       0   False     0  False     2   (44, 2)              +1       2      False   (44, 1)     +1
+   45    2021    1  2021      6       0   False     0  False     2   (45, 1)              +1       6      False   (45, 1)     +1
+   46    2112    8    33     16       0   False     0  False     4   (46, 8)              +1       4      False   (46, 1)     +1
+   47    2205   21     5     13       1   True      8  True      1   (1, 1)               -1       1      True    (47, 1)     +1
+   48    2300   10    23     14       0   False     0  False     4   (48, 10)             +1       4      False   (48, 1)     +1
+   49    2397    1  2397      4       0   False     0  False     2   (49, 1)              +1       6      False   (49, 1)     +1
+   50    2496    8    39     28       0   False     0  False     2   (50, 8)              +1       2      False   (50, 1)     +1
+   51    2597    7    53      7       1   True      8  True      1   (7, 1)               -1       5      True    (51, 1)     +1
+   52    2700   30     3     20       0   False     0  False     2   (4, 2)               +1       2      False   (52, 1)     +1
+   53    2805    1  2805      8       0   False     0  False     2   (53, 1)              +1       6      False   (53, 1)     +1
+   54    2912    4   182     12       0   False     0  False     2   (54, 4)              +1       2      False   (54, 1)     +1
+   55    3021    1  3021     12       0   False     0  False     2   (55, 1)              +1       6      False   (55, 1)     +1
+   56    3132    6    87     16       0   False     0  False     2   (56, 6)              +1       2      False   (56, 1)     +1
+   57    3245    1  3245      8       0   False     0  False     2   (57, 1)              +1       6      False   (57, 1)     +1
+   58    3360    4   210     24       0   False     0  False     2   (58, 4)              +1       2      False   (58, 1)     +1
+   59    3477    1  3477      8       0   False     0  False     2   (59, 1)              +1       6      False   (59, 1)     +1
+   60    3596    2   899     12       0   False     0  False     2   (60, 2)              +1       2      False   (60, 1)     +1
+
+  reciprocal traces 3..60, by classes (13): [3, 6, 7, 11, 15, 18, 27, 34, 38, 39, 43, 47, 51]
+  control: reciprocal traces <= 40 = [3, 6, 7, 11, 15, 18, 27, 34, 38, 39] (the set printed at l. 2354 and l. 2390)
+  criterion failures (class-level reciprocity vs Jacobi r2): []
+  equivalence failures, reciprocal vs x^2 - d y^2 = -1 solvable (field, d squarefree): [15, 39, 43]
+  norm -1 and not reciprocal (would contradict (a)): []
+  Legendre parity (sqrt d) and the omega_d period parity agree at all 58 traces (asserted)
+
+verdicts
+  the scan's range                                           printed (3, 60)                    computed (3, 60)                    REPRODUCES
+  criterion of Thm 7.4: number of failures over the scan     printed 0                          computed 0                          REPRODUCES
+  equivalence with negative Pell fails at t = 15             printed True                       computed True                       REPRODUCES
+  equivalence with negative Pell fails at t = 39             printed True                       computed True                       REPRODUCES
+  equivalence with negative Pell fails at t = 43             printed True                       computed True                       REPRODUCES
+  no fourth failing trace in 3..60 (the set is exactly)      printed [15, 39, 43]               computed [15, 39, 43]               REPRODUCES
+  t = 15 is the first trace where they come apart (l. 205, 2440) printed 15                         computed 15                         REPRODUCES
+  (7.19) 221 = 13*17                                         printed 221                        computed 221                        REPRODUCES
+  (7.19) 221 = 5^2 + 14^2                                    printed 221                        computed 221                        REPRODUCES
+  (7.19) 221 = 11^2 + 10^2                                   printed 221                        computed 221                        REPRODUCES
+  (7.19) two representations, by Jacobi r2(221)/8            printed 2                          computed 2                          REPRODUCES
+  (7.20) det M = 26 - 25 = 1                                 printed (26, 25, 1)                computed (26, 25, 1)                REPRODUCES
+  (7.20) M has trace 15 and S M S^-1 = M^-1                  printed (15, True)                 computed (15, True)                 REPRODUCES
+  (7.20) M realised through the second rep. (2a-t)^2+(2b)^2  printed (121, 100)                 computed (121, 100)                 REPRODUCES
+  t = 15 is reciprocal (a class equal to its inverse)        printed True                       computed True                       REPRODUCES
+  (7.21) eps_221 = (15 + sqrt 221)/2  [(x, y)]               printed (15, 1)                    computed (15, 1)                    REPRODUCES
+  (7.21) N(eps_221) = (225 - 221)/4 = +1                     printed (225, 221, 1)              computed (225, 221, 1)              REPRODUCES
+  (7.21) its sign from the CF period, (-1)^period            printed 1                          computed 1                          REPRODUCES
+  (7.21) x^2 - 221 y^2 = -1 not solvable (period of sqrt 221 odd?) printed False                      computed False                      REPRODUCES
+  both prime factors of 221 are = 1 mod 4                    printed [(13, 1), (17, 1)]         computed [(13, 1), (17, 1)]         REPRODUCES
+
+information beside the verdicts (not printed values)
+  M = ((2, 5), (5, 13)) <-> form (5, 11, -5); its reduced cycle at D = 221: [[(-7, 9, 5), (5, 11, -5), (-5, 9, 7), (7, 5, -7)]] (nu-fixed: True)
+  cycles at D = 221 (4): [[(-13, 13, 1), (1, 13, -13)], [(-7, 5, 7), (7, 9, -5), (-5, 11, 5), (5, 9, -7)], [(-7, 9, 5), (5, 11, -5), (-5, 9, 7), (7, 5, -7)], [(-1, 13, 13), (13, 13, -1)]]
+  t = 15: t^2 - 4 = 221 = 1^2 * 221; 4 classes of trace t, 2 reciprocal; CF period of omega_d = 2, eps = (15 + 1 sqrt 221)/2, N = +1; period of sqrt d = 6
+  t = 39: t^2 - 4 = 1517 = 1^2 * 1517; 4 classes of trace t, 2 reciprocal; CF period of omega_d = 2, eps = (39 + 1 sqrt 1517)/2, N = +1; period of sqrt d = 6
+  t = 43: t^2 - 4 = 1845 = 3^2 * 205; 12 classes of trace t, 2 reciprocal; CF period of omega_d = 4, eps = (43 + 3 sqrt 205)/2, N = +1; period of sqrt d = 8
+  NEIGHBOURING READING -- the order Z[(t + sqrt(t^2-4))/2] (discriminant t^2 - 4), unit from the CF of its principal irrational:
+    norm -1 at t in [3]; the order's unit is (t + sqrt(t^2-4))/2 at every other t: True
+    equivalence 'reciprocal <=> N(order unit) = -1' fails at 12 traces: [6, 7, 11, 15, 18, 27, 34, 38, 39, 43, 47, 51]
+    -> the three-trace claim holds for the maximal order of Q(sqrt d); on the order it would read 12 failures
+RA-078b impl-b: 20 values · 20 reproduce · 0 differ · 0 undetermined
+runtime: 0.009 s
+exit status: 0
+wall-clock seconds: 0.041

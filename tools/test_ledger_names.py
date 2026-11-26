@@ -83,6 +83,13 @@ abbrev IsElliptic : Prop := True
 end GeneralLinearGroup
 end Matrix
 """,
+    # UPGRADE-694, governor-agent sitting 77 (2026-10-30): an attribute group between keyword and name
+    "Mathlib/Data/Cast/Prio.lean": """\
+@[nolint unusedArguments]
+instance (priority := 100) instPrioCast {n : Nat} [Inhabited Nat] : Inhabited (Fin (n + 1)) where
+  default := 0
+instance (n : Nat) : Nonempty (Fin (n + 1)) := ⟨0⟩
+""",
 }
 
 LEDGER = """\
@@ -248,6 +255,54 @@ class RealMathlib(unittest.TestCase):
     def test_not_found(self):
         self.assertEqual(self.verdict("Complex.abs"), "NOT FOUND")
         self.assertEqual(self.verdict("bernoulli_power_series"), "NOT FOUND")
+
+    # UPGRADE-687, governor-agent sitting 73 (2026-10-29): the three cases the deposit names for the implementer.
+    def test_687_tprod_irreducible_def_FOUND_and_tsum_notes_its_source(self):
+        self.assertEqual(self.verdict("tprod"),
+                         "FOUND _root_ Mathlib/Topology/Algebra/InfiniteSum/Defs.lean:142")
+        v, _sites, note = ln.classify(self.ml, "tsum")
+        self.assertEqual(v, "NOT FOUND")
+        self.assertIn("@[to_additive] source tprod at Mathlib/Topology/Algebra/InfiniteSum/Defs.lean:142", note)
+
+    def test_687_completedRiemannZeta_reads_its_own_site_only(self):
+        v, sites, _ = ln.classify(self.ml, "completedRiemannZeta")
+        self.assertEqual(v, "FOUND")
+        self.assertEqual({h[2] for h in sites}, {"completedRiemannZeta"})
+        self.assertEqual(self.verdict("completedRiemannZeta"),
+                         "FOUND _root_ Mathlib/NumberTheory/LSeries/RiemannZeta.lean:68")
+
+    def test_687_end_with_comment_keeps_Metric_namespace(self):
+        self.assertEqual(self.verdict("Metric.NonemptyCompacts.dist_eq"),
+                         "FOUND Metric.NonemptyCompacts Mathlib/Topology/MetricSpace/Closeds.lean:355")
+
+
+class AttributeGroup(unittest.TestCase):
+    """UPGRADE-694, governor-agent sitting 77 (2026-10-30): `instance (priority := 100) name` reads as the name."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.tmp = tempfile.mkdtemp(prefix="ledger-names-694-", dir=SCRATCH)
+        assert not os.path.abspath(cls.tmp).startswith(REPO + os.sep)
+        for rel, text in FIXTURE.items():
+            write(os.path.join(cls.tmp, "ml", rel), text)
+        cls.ml = ln.Mathlib(os.path.join(cls.tmp, "ml"))
+
+    @classmethod
+    def tearDownClass(cls):
+        shutil.rmtree(cls.tmp, ignore_errors=True)
+
+    def test_694_priority_group_then_name_FOUND(self):
+        self.assertEqual(ln.render(*ln.classify(self.ml, "instPrioCast")),
+                         "FOUND _root_ Mathlib/Data/Cast/Prio.lean:2")
+
+    def test_694_anonymous_instance_binder_is_not_a_declaration_of_its_class(self):
+        self.assertEqual(ln.classify(self.ml, "Nonempty")[0], "NOT FOUND")
+
+    @unittest.skipUnless(os.path.isdir(os.path.join(MATHLIB, "Mathlib")), "pinned mathlib checkout absent")
+    def test_694_instOfNatAtLeastTwo_FOUND_at_the_pin(self):
+        ml = ln.Mathlib(MATHLIB)
+        self.assertEqual(ln.render(*ln.classify(ml, "instOfNatAtLeastTwo")),
+                         "FOUND _root_ Mathlib/Data/Nat/Cast/Defs.lean:42")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,30 @@
+# date -u: Mon Nov 23 10:55:20 UTC 2026 · command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-112b/impl-b && nice -n 10 /opt/homebrew/bin/python3 -I compute.py
+RA-112b implementation B  (distance scan of the order-5 orbit to the axis; exact Z[phi])
+python 3.14.4, mpmath 1.3.0
+
+  ball <= 15:    67356 elements; least |A - phi C| = -1 + 1 phi; attained by 48 elements; d = 0.40235947810852509365
+  ball <= 16:   129836 elements; least |A - phi C| = -1 + 1 phi; attained by 52 elements; d = 0.40235947810852509365
+  ball <= 17:   250270 elements; least |A - phi C| = -1 + 1 phi; attained by 55 elements; d = 0.40235947810852509365
+  ball <= 18:   482414 elements; least |A - phi C| = -1 + 1 phi; attained by 58 elements; d = 0.40235947810852509365
+  ball <= 20:  1792416 elements; least |A - phi C| = -1 + 1 phi; attained by 65 elements; d = 0.40235947810852509365
+
+  distinct orbit points at the minimum (ball <= 20): 14; the home point e^(i pi/5) among them: True
+
+Against the print:
+  computed d = 0.402359478108525093650189833307;  truncated at 18 decimals 0.402359478108525093;  rounded 0.402359478108525094
+  closest approach, 18 decimals (truncation; rounding gives ...094) printed 0.402359478108525093   computed 0.402359478108525093   -> REPRODUCES
+  attained at the home point e^(i pi/5)                          printed True                   computed True                   -> REPRODUCES
+  (11.10): sinh d = (phi - 1)/(2 sqrt(phi) sin(pi/5)) (35 digits) printed True                   computed True                   -> REPRODUCES
+  (11.10): = 1/(2 phi^(3/2) sin(pi/5)) (35 digits)               printed True                   computed True                   -> REPRODUCES
+  the minimum |A - phi C| is phi - 1 exactly (g = I)             printed (-1, 1)                computed (-1, 1)                -> REPRODUCES
+  no orbit point closer, in the scanned balls (<= 17 and <= 20)  printed True                   computed True                   -> REPRODUCES
+
+  ADDENDUM D3 (pinned after the fact by the orchestrator from the lab's record; not on the page):
+    ball size (identity excluded): 247,039   (0.8 s)
+    least |A - phi C| over it: -1 + 1 phi, attained by 48 elements; d = 0.40235947810852509365
+  D3: the ball holds 247,039 elements                            printed 247039                 computed 247039                 -> REPRODUCES
+  D3: no orbit point closer than (11.10) in that ball            printed True                   computed True                   -> REPRODUCES
+
+elapsed in program: 5.96 s
+RA-112b impl-b: 8 values · 8 reproduce · 0 differ · 0 undetermined
+wall-clock seconds: 6.2

@@ -1,0 +1,14 @@
+{
+    "challenge_module": "RootAtlas.Reduction.Challenge",
+    "solution_module": "RootAtlas.Reduction.Solution",
+    "theorem_names": [
+        "RootAtlas.Reduction.ra_105a_trace_pow",
+        "RootAtlas.Reduction.ra_105b_finite",
+        "RootAtlas.Reduction.ra_105b_count_two",
+        "RootAtlas.Reduction.ra_105b_form_classes_finite",
+        "RootAtlas.Reduction.ra_105b_total_finite",
+        "RootAtlas.Reduction.ra_105b_le_total"
+    ],
+    "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+    "enable_nanoda": false
+}

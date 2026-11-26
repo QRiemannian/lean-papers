@@ -1,0 +1,35 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-087b/impl-a && nice -n 10 /opt/homebrew/bin/python3 -I -B compute.py   # date -u: Mon Nov 23 10:38:10 UTC 2026
+RA-087b implementation A -- the class census t = 3..6 by reduced forms of discriminant t^2 - 4
+python 3.14.4
+
+t = 3: D = 5
+    class 0: cycle [(-1, 1, 1), (1, 1, -1)]  word LR  inverse class 0
+  t=3: cyclic words                    printed ['LR']                             computed ['LR']                             REPRODUCES
+  t=3: classes                         printed 1                                  computed 1                                  REPRODUCES
+  t=3: unoriented closed geodesics     printed 1                                  computed 1                                  REPRODUCES
+  t=3: their kinds                     printed ['reciprocal']                     computed ['reciprocal']                     REPRODUCES
+t = 4: D = 12
+    class 0: cycle [(-2, 2, 1), (1, 2, -2)]  word LR^2  inverse class 1
+    class 1: cycle [(-1, 2, 2), (2, 2, -1)]  word L^2R  inverse class 0
+  t=4: cyclic words                    printed ['LLR', 'LRR']                     computed ['LLR', 'LRR']                     REPRODUCES
+  t=4: classes                         printed 2                                  computed 2                                  REPRODUCES
+  t=4: unoriented closed geodesics     printed 1                                  computed 1                                  REPRODUCES
+  t=4: their kinds                     printed ['inverse pair']                   computed ['inverse pair']                   REPRODUCES
+t = 5: D = 21
+    class 0: cycle [(-3, 3, 1), (1, 3, -3)]  word LR^3  inverse class 1
+    class 1: cycle [(-1, 3, 3), (3, 3, -1)]  word L^3R  inverse class 0
+  t=5: cyclic words                    printed ['LLLR', 'LRRR']                   computed ['LLLR', 'LRRR']                   REPRODUCES
+  t=5: classes                         printed 2                                  computed 2                                  REPRODUCES
+  t=5: unoriented closed geodesics     printed 1                                  computed 1                                  REPRODUCES
+  t=5: their kinds                     printed ['inverse pair']                   computed ['inverse pair']                   REPRODUCES
+t = 6: D = 32
+    class 0: cycle [(-4, 4, 1), (1, 4, -4)]  word LR^4  inverse class 2
+    class 1: cycle [(-2, 4, 2), (2, 4, -2)]  word L^2R^2  inverse class 1
+    class 2: cycle [(-1, 4, 4), (4, 4, -1)]  word L^4R  inverse class 0
+  t=6: cyclic words                    printed ['LLLLR', 'LLRR', 'LRRRR']         computed ['LLLLR', 'LLRR', 'LRRRR']         REPRODUCES
+  t=6: classes                         printed 3                                  computed 3                                  REPRODUCES
+  t=6: unoriented closed geodesics     printed 2                                  computed 2                                  REPRODUCES
+  t=6: their kinds                     printed ['inverse pair', 'reciprocal']     computed ['inverse pair', 'reciprocal']     REPRODUCES
+RA-087b impl-a: 16 values · 16 reproduce · 0 differ · 0 undetermined
+runtime: 0.000 s
+wall-clock seconds: 0.039

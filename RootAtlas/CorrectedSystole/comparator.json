@@ -1,0 +1,9 @@
+{
+    "challenge_module": "RootAtlas.CorrectedSystole.Challenge",
+    "solution_module": "RootAtlas.CorrectedSystole.Solution",
+    "theorem_names": [
+        "RootAtlas.CorrectedSystole.ra_066b_ce_rung_systole"
+    ],
+    "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+    "enable_nanoda": false
+}

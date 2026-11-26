@@ -1,0 +1,15 @@
+{
+    "challenge_module": "RootAtlas.Generation.Challenge",
+    "solution_module": "RootAtlas.Generation.Solution",
+    "theorem_names": [
+        "RootAtlas.Generation.ra_039b_level_one",
+        "RootAtlas.Generation.ra_039b_level_two",
+        "RootAtlas.Generation.ra_039b_level_three",
+        "RootAtlas.Generation.ra_015b_g4_eq",
+        "RootAtlas.Generation.ra_039a_not_hecke",
+        "RootAtlas.Generation.ra_039e1_order_five",
+        "RootAtlas.Generation.ra_042b_first_rung"
+    ],
+    "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+    "enable_nanoda": false
+}

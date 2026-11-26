@@ -1,0 +1,76 @@
+# Unit RA-CorrectedCosets (RootAtlas/CorrectedCosets) — per-unit record
+unit: "RA-CorrectedCosets"
+module_path: "RootAtlas/CorrectedCosets"
+namespace: "RootAtlas.CorrectedCosets"
+paper: "The Root Atlas of the Modular Neighborhood"
+edition: "corrected, served since 2026-11-24"
+pdf_sha256: "cd949595e58ae4332828abff010b6f45c5867ebcedbcaa3d999d43cd2117f29a"
+pdf_note: "served file qriemannian-site/public/pdfs/root-atlas-modular-neighborhood.pdf, read 2026-11-24T13:11:33Z by shasum -a 256, equal to the brief's digest"
+source_sha256: "4d107d3373891121afc8f5eeeeaf55d674928aefb41732d579668986316ea741"
+source_read_at: "live path Orchestrator/Papers/B1/draft/B1-PUB.md, read by digest 2026-11-24T13:11:33Z (shasum -a 256, equal to the brief's); no frozen copy of this edition under atlas-lean/editions/"
+mathlib_rev: "db584cd6d46c92f209a44c0f1c829460d327499d"
+toolchain: "leanprover/lean4:v4.33.0"
+answers: "specs/RA-002b.md (stopped, RC-20) — the corrected edition's sentence"
+definitions:
+  - name: "RootAtlas.CorrectedCosets.gamma0R"
+    key: "Fr"
+    form: "(CongruenceSubgroup.Gamma0 p).map (Matrix.SpecialLinearGroup.map (Int.castRingHom ℝ)) : Subgroup SL(2, ℝ)"
+    locus: "Γ0(p) in SL(2, ℝ), (1.2), B1-PUB.md l. 36-41; §3.1 l. 730-731 (corrected source 4d107d33)"
+    restated_from: "RootAtlas.Floors.gamma0R, body byte-identical"
+    users: ["L:RA-002b-ce"]
+    spec: "specs/RA-002b-ce.md §3"
+  - name: "RootAtlas.CorrectedCosets.wMat"
+    key: "Fr"
+    form: "(Real.sqrt p)⁻¹ • !![0, -1; (p : ℝ), 0] : Matrix (Fin 2) (Fin 2) ℝ"
+    locus: "the Fricke involution w_p = (1/√p)[[0, −1], [p, 0]], (1.2), B1-PUB.md l. 40; (3.1), l. 733 (corrected source 4d107d33)"
+    restated_from: "RootAtlas.Floors.wMat, body byte-identical"
+    users: ["L:RA-002b-ce"]
+    spec: "specs/RA-002b-ce.md §3"
+  - name: "RootAtlas.CorrectedCosets.gamma0Plus"
+    key: "Fr"
+    form: "Subgroup.closure ((gamma0R p : Set SL(2, ℝ)) ∪ {g | (g : Matrix (Fin 2) (Fin 2) ℝ) = wMat p}) — the generated subgroup, not the coset union"
+    locus: "Γ0(p)⁺ = ⟨Γ0(p), w_p⟩, (1.2), B1-PUB.md l. 41; (3.2), l. 737 (corrected source 4d107d33)"
+    restated_from: "RootAtlas.Floors.gamma0Plus, body byte-identical"
+    users: ["L:RA-002b-ce"]
+    spec: "specs/RA-002b-ce.md §3"
+rows:
+  - row: "L:RA-002b-ce"
+    theorems:
+      - "RootAtlas.CorrectedCosets.ra_002b_ce_disjoint_union"
+      - "RootAtlas.CorrectedCosets.ra_002b_ce_level_one"
+    status: "PROVED"
+    route: "other"
+    v3_mark: "V3: not the printed argument — the page prints no argument for the sentence and cites [7] for the decomposition; the Lean proves disjointness by entries; specs/_V3-RA-CorrectedCosets.md, 2026-11-24"
+    beyond: false
+    grade: "A-local"
+    spec: "specs/RA-002b-ce.md"
+    note: "§1.1, the sentence after (1.2), B1-PUB.md l. 43-44 ('For $p > 1$ the group … is the disjoint union of the two cosets'), with (1.2) l. 40-41 and the scope 'for squarefree $p$' of l. 36; the witness theorem at p = 1 answers l. 43 and Prop 4.1 l. 1173-1175. Conventions (specs/RA-002b-ce.md §3): the statement lives in SL(2, ℝ); Γ0(p) is mathlib's CongruenceSubgroup.Gamma0 p cast in (gamma0R); Γ0(p)⁺ is the generated subgroup (gamma0Plus); 'disjoint' is read as matrices, which is PSL disjointness because −I ∈ Γ0(p). Statement text is specs/RA-002b-ce.md §5 byte for byte; no SURFACE-CHANGE. The two theorem docstrings add the leg id L:RA-002b-ce, the locus and the pdf prefix cd949595 after the spec's docstring text; that is not a statement change."
+authors:
+  - "Andri Sigurgeirsson Vidalin"
+automation:
+  methods:
+    - "Claude models (Anthropic), as agents"
+statement_sha256_draft: "9b5582298d8a427a2fddd84140026a2beeaff28f8725da0bb23d40645d332b77"
+statement_sha256: "9b5582298d8a427a2fddd84140026a2beeaff28f8725da0bb23d40645d332b77"
+v2_signed: "2026-11-24T13:18:46Z"
+proofs_phase:
+  closed: "2026-11-24T13:25:45Z"
+  prelude_rule: "PRELUDE-RULE RA-CorrectedCosets: Solution imports Mathlib, RootAtlas.Floors.Solution — 2026-11-24T13:21:43Z"
+  floors_theorems_used: ["RootAtlas.Floors.ra_002a_two_cosets", "RootAtlas.Floors.fl_mem_gamma0R", "RootAtlas.Floors.fl_gamma0_dvd", "RootAtlas.Floors.fl_coe_map", "RootAtlas.Floors.fl_map_mul", "RootAtlas.Floors.fl_gamma0_one"]
+  helpers: ["cc_not_isSquare", "cc_irrational_sqrt", "cc_int_mul_sqrt", "cc_disjoint", "cc_wMat_one"]
+  build: "lake build RootAtlas.CorrectedCosets.Solution exit 0, 2026-11-24T13:24:27Z-13:24:45Z; sorry warnings 0"
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  comparator: "exit 0, Your solution is okay! (landrun shim, not sandboxed), 2026-11-24T13:25:04Z-13:25:37Z"
+  challenge_sha256_at_end: "9b5582298d8a427a2fddd84140026a2beeaff28f8725da0bb23d40645d332b77"
+  rows:
+    - row: "L:RA-002b-ce"
+      theorems:
+        - name: "RootAtlas.CorrectedCosets.ra_002b_ce_disjoint_union"
+          status: "PROVED"
+        - name: "RootAtlas.CorrectedCosets.ra_002b_ce_level_one"
+          status: "PROVED"
+      status: "PROVED"
+      route: "other"
+      beyond: false
+theorems_stated_open: []
+rows_open: []

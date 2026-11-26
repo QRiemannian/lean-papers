@@ -1,0 +1,71 @@
+# Mon Nov 23 10:44:37 UTC 2026 · command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-067/impl-a && nice -n 10 /opt/homebrew/bin/python3 -I compute.py
+# interpreter: Python 3.14.4 at /opt/homebrew/opt/python@3.14/bin/python3.14 · mpmath 1.3.0
+RA-067 implementation A  (Prop 6.10 criterion: residuosity + CRT, exact integers)
+python 3.14.4
+
+population: fundamental D in [5, 204] with N(eps_D) = -1: 28
+
+   D      u    v         t    p   n  n0 tmin   n sqrt p  truth  crit  rung-only  witness for tmin
+   5      1    1         3    5   1   1    3     2.2361      Y     Y          Y  (4, -1, 5, -1)
+   8      2    1         6    2   2   2    4     2.8284      Y     Y          Y  (1, 1, 2, 3)
+  13      3    1        11   13   1   1    4     3.6056      Y     Y          Y  (6, -1, 13, -2)
+  17      8    2        66   17   2   1    5     8.2462      -     -          -  (12, -5, 17, -7)
+  29      5    1        27   29   1   1    3     5.3852      -     -          Y  (25, -19, 29, -22)
+  37     12    2       146   37   2   1    4    12.1655      -     -          -  (24, -13, 37, -20)
+  40      6    1        38   10   2   1    8     6.3246      -     -          -  (9, -1, 10, -1)
+  41     64   10      4098   41  10   1    3    64.0312      -     -          -  (36, -29, 41, -33)
+  53      7    1        51   53   1   1    8     7.2801      Y     Y          Y  (15, -2, 53, -7)
+  61     39    5      1523   61   5   1    3    39.0512      -     -          -  (19, -5, 61, -16)
+  65     16    2       258   65   2   1   12    16.1245      -     -          -  (16, -1, 65, -4)
+  73   2136  250   4562498   73 250   1    4  2136.0009      -     -          -  (23, -6, 73, -19)
+  85      9    1        83   85   1   1    5     9.2195      -     -          Y  (63, -43, 85, -58)
+  89   1000  106   1000002   89 106   1    3  1000.0020      -     -          -  (81, -71, 89, -78)
+  97  11208 1138 125619266   97 1138   1    4  11208.0002      -     -          -  (89, -78, 97, -85)
+ 101     20    2       402  101   2   1    3    20.0998      -     -          -  (80, -61, 101, -77)
+ 104     10    1       102   26   2   1    4    10.1980      -     -          -  (19, -11, 26, -15)
+ 109    261   25     68123  109  25   1    3   261.0077      -     -          -  (12, -1, 109, -9)
+ 113   1552  146   2408706  113 146   1    6  1552.0013      -     -          -  (105, -92, 113, -99)
+ 137   3488  298  12166146  137 298   1    6  3488.0006      -     -          -  (65, -28, 137, -59)
+ 145     24    2       578  145   2   1    3    24.0832      -     -          -  (54, -19, 145, -51)
+ 149     61    5      3723  149   5   1    3    61.0328      -     -          -  (42, -11, 149, -39)
+ 157    213   17     45371  157  17   1    4   213.0094      -     -          -  (74, -33, 157, -70)
+ 173     13    1       171  173   1   1    5    13.1529      -     -          Y  (32, -5, 173, -27)
+ 181   1305   97   1703027  181  97   1    3  1305.0015      -     -          -  (15, -1, 181, -12)
+ 185    136   10     18498  185  10   1    5   136.0147      -     -          -  (83, -35, 185, -78)
+ 193 3528264 253970 12448646853698  193 253970   1    4  3528264.0000      -     -          -  (16, -1, 193, -12)
+ 197     28    2       786  197   2   1    8    28.0713      -     -          -  (143, -98, 197, -135)
+
+confusion against the witnessed-trace truth: TP 4  FP 0  FN 0  TN 24;  positives [5, 8, 13, 53]
+admitted by the rung-geometry clause n = n0 alone, rejected by n0 sqrt p < tmin: [29, 85, 173]
+  D = 29: p = 29, tmin = 3 (witness (25, -19, 29, -22)), sqrt p = 5.3851648071, tmin < sqrt p: True
+  D = 85: p = 85, tmin = 5 (witness (63, -43, 85, -58)), sqrt p = 9.2195444573, tmin < sqrt p: True
+  D = 173: p = 173, tmin = 5 (witness (32, -5, 173, -27)), sqrt p = 13.1529464380, tmin < sqrt p: True
+  D = 29: t = 3 gives t^2 - 4 = 5; 5^14 mod 29 = 1; square roots of 5 mod 29: [11, 18]
+
+levels: squarefree p, 2 <= p <= 20000 (12159 of them), where n0(p) sqrt p < tmin(p): 25
+  [2, 3, 5, 6, 7, 10, 13, 14, 15, 17, 21, 30, 34, 38, 42, 53, 58, 65, 130, 186, 246, 370, 390, 966, 2046]
+  (each level's tmin certified by its CRT lift; scan 0.1 s)
+residuosity tests made: 3,631,789; Euler's criterion and the Jacobi symbol agreed on every one
+
+  VALUE: l.2161 true positives                            printed: 4            computed: 4                                        -> REPRODUCES
+  VALUE: l.2161-62 false positives                        printed: 0            computed: 0                                        -> REPRODUCES
+  VALUE: l.2162 false negatives                           printed: 0            computed: 0                                        -> REPRODUCES
+  VALUE: l.2162 true negatives                            printed: 24           computed: 24                                       -> REPRODUCES
+  VALUE: l.2163 the positives                             printed: {5,8,13,53}  computed: [5, 8, 13, 53]                           -> REPRODUCES
+  VALUE: l.2164-65 admitted by the rung-geometry test alone printed: {29,85,173}  computed: [29, 85, 173]                            -> REPRODUCES
+  VALUE: l.2165 each rejected by the second clause        printed: yes          computed: yes                                      -> REPRODUCES
+  VALUE: l.2165-66 D=29: Gamma_0(29) has a trace-3 element printed: yes          computed: tmin(29) = 3, witness (25, -19, 29, -22) -> REPRODUCES
+  VALUE: l.2166 D=29: because 5 is a QR mod 29            printed: yes          computed: 5^14 = 1 mod 29                          -> REPRODUCES
+  VALUE: l.2167 sqrt 29                                   printed: 5.3852       computed: 5.3851648071 (rounding)                  -> REPRODUCES
+  VALUE: l.2167 D=85: the integer trace 5 beats sqrt 85   printed: yes          computed: tmin(85) = 5, witness (63, -43, 85, -58) -> REPRODUCES
+  VALUE: l.2167 sqrt 85                                   printed: 9.2195       computed: 9.2195444573 (both)                      -> REPRODUCES
+  VALUE: l.2168 D=173: 5 beats sqrt 173                   printed: yes          computed: tmin(173) = 5, witness (32, -5, 173, -27) -> REPRODUCES
+  VALUE: l.2168 sqrt 173                                  printed: 13.1529      computed: 13.1529464380 (both)                     -> REPRODUCES
+  VALUE: l.2169-70 number of levels, 2 <= p <= 20,000     printed: 25           computed: 25                                       -> REPRODUCES
+  VALUE: (6.26) the list of levels                        printed: (6.26)       computed: = (6.26)                                 -> REPRODUCES
+  VALUE: l.2175 the largest level                         printed: 2046         computed: 2046                                     -> REPRODUCES
+
+runtime: 5.79 s
+RA-067 impl-a: 17 values · 17 reproduce · 0 differ · 0 undetermined
+# exit status: 0
+# wall-clock seconds: 5.82

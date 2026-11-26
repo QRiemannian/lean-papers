@@ -1,0 +1,60 @@
+# command: cd /Users/qriemannian/Claude/projects/lean-papers/computations/RA-105c/impl-b && nice -n 10 /opt/homebrew/bin/python3 -I compute.py   |   date -u: Mon Nov 23 10:36:26 UTC 2026
+RA-105c implementation B  (method 2: the power-trace recursion with matrix enumeration)
+python 3.14.4
+
+check: p_k(s) from (10.5) equals the trace of the k-th matrix power, s = 3..7, k = 0..5
+solutions of t = p_k(s), s >= 3, k >= 2, t <= 12: [(7, 3, 2)]  (t, s, k)
+  t= 3 classes ['LR'] ; non-primitive []
+  t= 4 classes ['LLR', 'LRR'] ; non-primitive []
+  t= 5 classes ['LLLR', 'LRRR'] ; non-primitive []
+  t= 6 classes ['LLLLR', 'LLRR', 'LRRRR'] ; non-primitive []
+  t= 7 classes ['LLLLLR', 'LRLR', 'LRRRRR'] ; non-primitive ['LRLR']
+  t= 8 classes ['LLLLLLR', 'LLLRR', 'LLRRR', 'LRRRRRR'] ; non-primitive []
+  t= 9 classes ['LLLLLLLR', 'LRRRRRRR'] ; non-primitive []
+  t=10 classes ['LLLLLLLLR', 'LLLLRR', 'LLRLR', 'LLRRRR', 'LRLRR', 'LRRRRRRRR'] ; non-primitive []
+  t=11 classes ['LLLLLLLLLR', 'LLLRRR', 'LRRRRRRRRR'] ; non-primitive []
+  t=12 classes ['LLLLLLLLLLR', 'LLLLLRR', 'LLRRRRR', 'LRRRRRRRRRR'] ; non-primitive []
+cross-check: the non-primitive classes from the recursion are exactly the classes with a periodic word
+
+Theorem 10.5 table, printed beside computed:
+  t= 3 h+(t^2-4)                                             printed: 1                            computed: 1                            REPRODUCES
+  t= 4 h+(t^2-4)                                             printed: 2                            computed: 2                            REPRODUCES
+  t= 5 h+(t^2-4)                                             printed: 2                            computed: 2                            REPRODUCES
+  t= 6 h+(t^2-4)                                             printed: 2                            computed: 2                            REPRODUCES
+  t= 7 h+(t^2-4)                                             printed: 2                            computed: 2                            REPRODUCES
+  t= 8 h+(t^2-4)                                             printed: 4                            computed: 4                            REPRODUCES
+  t= 9 h+(t^2-4)                                             printed: 2                            computed: 2                            REPRODUCES
+  t=10 h+(t^2-4)                                             printed: 4                            computed: 4                            REPRODUCES
+  t=11 h+(t^2-4)                                             printed: 2                            computed: 2                            REPRODUCES
+  t=12 h+(t^2-4)                                             printed: 4                            computed: 4                            REPRODUCES
+  t= 3 all classes                                           printed: 1                            computed: 1                            REPRODUCES
+  t= 4 all classes                                           printed: 2                            computed: 2                            REPRODUCES
+  t= 5 all classes                                           printed: 2                            computed: 2                            REPRODUCES
+  t= 6 all classes                                           printed: 3                            computed: 3                            REPRODUCES
+  t= 7 all classes                                           printed: 3                            computed: 3                            REPRODUCES
+  t= 8 all classes                                           printed: 4                            computed: 4                            REPRODUCES
+  t= 9 all classes                                           printed: 2                            computed: 2                            REPRODUCES
+  t=10 all classes                                           printed: 6                            computed: 6                            REPRODUCES
+  t=11 all classes                                           printed: 3                            computed: 3                            REPRODUCES
+  t=12 all classes                                           printed: 4                            computed: 4                            REPRODUCES
+  t= 3 primitive                                             printed: 1                            computed: 1                            REPRODUCES
+  t= 4 primitive                                             printed: 2                            computed: 2                            REPRODUCES
+  t= 5 primitive                                             printed: 2                            computed: 2                            REPRODUCES
+  t= 6 primitive                                             printed: 3                            computed: 3                            REPRODUCES
+  t= 7 primitive                                             printed: 2                            computed: 2                            REPRODUCES
+  t= 8 primitive                                             printed: 4                            computed: 4                            REPRODUCES
+  t= 9 primitive                                             printed: 2                            computed: 2                            REPRODUCES
+  t=10 primitive                                             printed: 6                            computed: 6                            REPRODUCES
+  t=11 primitive                                             printed: 3                            computed: 3                            REPRODUCES
+  t=12 primitive                                             printed: 4                            computed: 4                            REPRODUCES
+  primitive differs from the total at exactly one trace      printed: one trace                    computed: 1 trace(s): [7]              REPRODUCES
+  Rem 10.4: h+ and primitive counts disagree at              printed: 6, 10, 11                    computed: 6, 10, 11                    REPRODUCES
+  Rem 10.6: the traces carrying a non-primitive class        printed: 7                            computed: 7                            REPRODUCES
+  Rem 10.6: that class is the square of the trace-3 (systolic) class printed: A^2, tr A = 3                computed: A^2, tr A = 3                REPRODUCES
+  (10.7) tr(A^2) = 3^2 - 2                                   printed: 7                            computed: 7                            REPRODUCES
+  (10.8) t^2 - 4 = 45 = 3^2 * 5                              printed: 45 = 3^2*5                   computed: 45 = 3^2*5                   REPRODUCES
+  (10.8) D0                                                  printed: 5                            computed: 5                            REPRODUCES
+  (10.8) f                                                   printed: 3                            computed: 3                            REPRODUCES
+
+RA-105c impl-b: 38 values · 38 reproduce · 0 differ · 0 undetermined
+# exit status 0   |   wall-clock seconds: 0.038

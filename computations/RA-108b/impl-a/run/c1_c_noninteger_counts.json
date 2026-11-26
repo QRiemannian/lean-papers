@@ -1,0 +1,139 @@
+{
+ "cumulative": [
+  {
+   "distinct_noninteger_up_to_sign": 1,
+   "distinct_noninteger_values": 1,
+   "k<=": 1
+  },
+  {
+   "distinct_noninteger_up_to_sign": 6,
+   "distinct_noninteger_values": 6,
+   "k<=": 2
+  },
+  {
+   "distinct_noninteger_up_to_sign": 14,
+   "distinct_noninteger_values": 15,
+   "k<=": 3
+  },
+  {
+   "distinct_noninteger_up_to_sign": 42,
+   "distinct_noninteger_values": 44,
+   "k<=": 4
+  },
+  {
+   "distinct_noninteger_up_to_sign": 93,
+   "distinct_noninteger_values": 99,
+   "k<=": 5
+  },
+  {
+   "distinct_noninteger_up_to_sign": 273,
+   "distinct_noninteger_values": 286,
+   "k<=": 6
+  },
+  {
+   "distinct_noninteger_up_to_sign": 681,
+   "distinct_noninteger_values": 721,
+   "k<=": 7
+  },
+  {
+   "distinct_noninteger_up_to_sign": 2162,
+   "distinct_noninteger_values": 2258,
+   "k<=": 8
+  },
+  {
+   "distinct_noninteger_up_to_sign": 5828,
+   "distinct_noninteger_values": 6134,
+   "k<=": 9
+  },
+  {
+   "distinct_noninteger_up_to_sign": 18760,
+   "distinct_noninteger_values": 19685,
+   "k<=": 10
+  },
+  {
+   "distinct_noninteger_up_to_sign": 53088,
+   "distinct_noninteger_values": 55842,
+   "k<=": 11
+  },
+  {
+   "distinct_noninteger_up_to_sign": 173536,
+   "distinct_noninteger_values": 182467,
+   "k<=": 12
+  }
+ ],
+ "definition": "number of distinct non-integer (y != 0) trace values, per k and cumulatively (sign-distinguished; cumulative also up to sign); without rotation traces (with: add 4 values, sign-distinguished, 2 up to sign)",
+ "per_k": [
+  {
+   "distinct_mixed_values": 0,
+   "distinct_noninteger_values": 1,
+   "distinct_pure_phi_multiple_values": 1,
+   "k": 1
+  },
+  {
+   "distinct_mixed_values": 4,
+   "distinct_noninteger_values": 5,
+   "distinct_pure_phi_multiple_values": 1,
+   "k": 2
+  },
+  {
+   "distinct_mixed_values": 8,
+   "distinct_noninteger_values": 9,
+   "distinct_pure_phi_multiple_values": 1,
+   "k": 3
+  },
+  {
+   "distinct_mixed_values": 28,
+   "distinct_noninteger_values": 29,
+   "distinct_pure_phi_multiple_values": 1,
+   "k": 4
+  },
+  {
+   "distinct_mixed_values": 57,
+   "distinct_noninteger_values": 58,
+   "distinct_pure_phi_multiple_values": 1,
+   "k": 5
+  },
+  {
+   "distinct_mixed_values": 193,
+   "distinct_noninteger_values": 194,
+   "distinct_pure_phi_multiple_values": 1,
+   "k": 6
+  },
+  {
+   "distinct_mixed_values": 458,
+   "distinct_noninteger_values": 459,
+   "distinct_pure_phi_multiple_values": 1,
+   "k": 7
+  },
+  {
+   "distinct_mixed_values": 1615,
+   "distinct_noninteger_values": 1616,
+   "distinct_pure_phi_multiple_values": 1,
+   "k": 8
+  },
+  {
+   "distinct_mixed_values": 4154,
+   "distinct_noninteger_values": 4155,
+   "distinct_pure_phi_multiple_values": 1,
+   "k": 9
+  },
+  {
+   "distinct_mixed_values": 14634,
+   "distinct_noninteger_values": 14635,
+   "distinct_pure_phi_multiple_values": 1,
+   "k": 10
+  },
+  {
+   "distinct_mixed_values": 39620,
+   "distinct_noninteger_values": 39621,
+   "distinct_pure_phi_multiple_values": 1,
+   "k": 11
+  },
+  {
+   "distinct_mixed_values": 139267,
+   "distinct_noninteger_values": 139268,
+   "distinct_pure_phi_multiple_values": 1,
+   "k": 12
+  }
+ ]
+}
