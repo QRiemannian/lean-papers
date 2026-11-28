@@ -1,0 +1,19 @@
+name: Software Heritage Save
+
+# Archive-on-push: every state of main is preserved in the Software Heritage
+# archive (softwareheritage.org), which issues intrinsic SWHIDs per snapshot,
+# commit, directory and file. The first saves of this repository were made
+# 2026-11-27 by Save Code Now; this workflow keeps them current without hands.
+
+on:
+  push:
+    branches: ['main']
+  workflow_dispatch:
+
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Save Code Now
+        run: |
+          curl -sf -X POST "https://archive.softwareheritage.org/api/1/origin/save/git/url/https://github.com/${{ github.repository }}/"
